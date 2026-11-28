@@ -3,15 +3,15 @@ title: "Wiki Index"
 category: meta
 tags: [index, catalog]
 created: 2026-04-06
-updated: 2026-11-27
-total_pages: 457
+updated: 2026-11-28
+total_pages: 463
 sources: []
 status: active
 ---
 
 # ai-native-mind Wiki Index
 
-> 457 managed pages total | Last updated: 2026-11-27 (daily ingest: 6 AI news sources collected + ko/en wiki refinement) — most pages include a **Start here** block.
+> 463 managed pages total | Last updated: 2026-11-28 (daily ingest: 6 AI news sources collected + ko/en wiki refinement) — most pages include a **Start here** block.
 
 ## Start here
 
@@ -26,7 +26,7 @@ If you want to move through the wiki like a game, open [[campaign-map|Campaign M
 - **Practice (Chapters 3–5)**: [[concepts/ai-orchestration]], [[patterns/agent-planning-to-implementation]], [[patterns/agent-server-harness]]
 - **Endgame (Chapters 6–7)**: [[concepts/llm-evaluation]], [[concepts/gen-ai-observability]], [[patterns/git-ai-workflow]]
 
-## Concepts (326)
+## Concepts (331)
 
 ### Growth map & philosophy
 - [[concepts/ai-native-programmer]] — a developer who uses AI as teammates to achieve team-scale outcomes solo; growth map
@@ -367,6 +367,11 @@ If you want to move through the wiki like a game, open [[campaign-map|Campaign M
 - [[concepts/deepl-aure-v2-speech-to-speech]] — DeepL Aure v2: end-to-end speech-to-speech translation, median latency down 50% (vendor claim), 3.3 seconds (2026-11-26)
 - [[concepts/cloudflare-search-for-agents]] — Cloudflare Search for Agents beta: websites expose a search API for AI agents via .well-known/search, billing from December 1 (2026-11-25)
 - [[concepts/gemini-live-guided-vision-ios]] — Gemini Live Guided Vision comes to iOS: spoken camera guidance, developed with blind and low-vision users (2026-11-25)
+- [[concepts/deepmind-agents-compute-allocation]] — DeepMind hands agents part of its Gemini experiment compute: no reward on CoT, recursive self-improvement still far away (2026-11-25)
+- [[concepts/swiss-ncsc-ai-agent-cyberattacks]] — Switzerland confirms first AI-agent cyberattacks: 4 of 5 breached, ARTEX tools doubled since October (2026-11-27)
+- [[concepts/gpt-6-astra-quantum-gravity]] — a quantum gravity preprint written with GPT-6 Astra: 54 pages, months of collaboration over roughly 400 million tokens (2026-11-25)
+- [[concepts/gemini-4-hadwiger-proof]] — Gemini 4 Carbon proves the three-dimensional Hadwiger conjecture: 13,725 lines of Lean verification (2026-11-24, Nov 25)
+- [[concepts/amodei-axios-free-will-rebuttal]] — Amodei rebuts the Axios 'surrender free will' report: automation vs governance (2026-11-25)
 
 ## Tools (16)
 
@@ -427,8 +432,9 @@ If you want to move through the wiki like a game, open [[campaign-map|Campaign M
 - [[patterns/agent-mvp-stack-2026]] — solo MVP stack: 5 areas × 4 stages + decision tree (2026-05)
 - [[patterns/vibe-coding-antipatterns]] — seven major anti-patterns in vibe coding and how to avoid them
 
-## Journal (83)
+## Journal (84)
 
+- [[journal/2026-11-28]] — Saturday daily: DeepMind's agent compute allocation · Switzerland's confirmed AI-agent attacks · GPT-6 Astra quantum gravity · Gemini 4's Hadwiger proof · Amodei's rebuttal · the Character.AI chat-record auction objection
 - [[journal/2026-11-27]] — Friday daily: Samsung SPAC private AI cloud · OpenAI Private Inference alpha · DeepL Aure v2 · Claude Duet's four-country expansion · Cloudflare Search for Agents · Gemini Live Guided Vision on iOS
 
 - [[journal/2026-11-26]] — Thursday daily: Google Cogentic's six math proofs · OpenAI's nine math manuscripts · PrismML Bonsai 2.5 · Claude Artifacts app install · GPT-6.2 usage correction · sandboxed-model covert channel

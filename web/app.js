@@ -32,6 +32,7 @@ const i18n = {
     noResults: "검색 결과가 없습니다.",
     noResultsHint: "다른 말로 검색해 보세요. 초성만 쳐도 돼요.",
     loadError: "이야기를 불러오지 못했어요. 잠깐 뒤에 새로고침해 보세요.",
+    docLoading: "이야기를 불러오는 중…",
     renderError: "화면을 그리는 중에 문제가 생겼어요. 새로고침해 보세요.",
     relatedDocs: "연관 지식 링크",
     originalSources: "참고 및 출처 소스",
@@ -87,6 +88,7 @@ const i18n = {
     noResults: "No results found.",
     noResultsHint: "Try different words — Korean initial consonants work too.",
     loadError: "Couldn't load the stories. Please refresh and try again in a moment.",
+    docLoading: "Loading the story…",
     renderError: "Something went wrong while drawing the page. Please refresh and try again.",
     relatedDocs: "Related Knowledge Links",
     originalSources: "Sources & References",
@@ -931,6 +933,8 @@ async function handleRouting() {
   }
   
   if (doc) {
+    // 본문이 아직 없으면(지연 로드 대상) fetch되는 동안 로딩 표시를 먼저 보여준다
+    if (doc.body === undefined) showDocLoading(doc);
     await ensureDocBody(doc);
     // 본문을 받는 사이 해시가 바뀌었으면 최신 라우팅에 양보
     if (window.location.hash.slice(1) !== hash) return;
@@ -950,6 +954,53 @@ async function handleRouting() {
       <p><a href="#">${currentLanguage === 'ko' ? '홈으로 돌아가기' : 'Back to home'}</a></p>
     `;
   }
+}
+
+// 문서 본문 로딩 표시 (2026-11-28): 본문 fetch 동안 이전 문서·빈 화면 대신
+// 제목·메타(인덱스에 이미 있음)와 스켈레톤 본문을 먼저 보여준다.
+// 본문이 이미 있는 경우(검색 코퍼스·캐시)에는 호출하지 않아 깜빡임을 막는다.
+function showDocLoading(doc) {
+  const placeholder = document.getElementById("reading-placeholder");
+  const reader = document.getElementById("reading-content");
+  if (placeholder) placeholder.classList.add("hidden");
+  if (!reader) return;
+  reader.classList.remove("hidden");
+
+  // 헤더는 인덱스 데이터로 바로 채운다
+  document.getElementById("doc-category").textContent = doc.category.toUpperCase();
+  document.getElementById("reading-panel").setAttribute("data-category", doc.category);
+  document.getElementById("doc-title").textContent = doc.title;
+  document.getElementById("doc-confidence").querySelector("span").textContent = doc.confidence.toUpperCase();
+  document.getElementById("doc-status").querySelector("span").textContent = doc.status.toUpperCase();
+  document.getElementById("doc-created").textContent = doc.created;
+  document.getElementById("doc-updated").textContent = doc.updated || doc.created;
+  const tagsContainer = document.getElementById("doc-tags");
+  if (tagsContainer) tagsContainer.innerHTML = (doc.tags || []).map(t => `<span class="doc-tag">#${t}</span>`).join("");
+
+  // 이전 문서의 쉽게 읽기·연관·출처·다음 돌은 새 본문이 올 때까지 숨긴다
+  const easyReadPanel = document.getElementById("easy-read-panel");
+  if (easyReadPanel) easyReadPanel.classList.add("hidden");
+  const relContainer = document.getElementById("doc-related-links");
+  if (relContainer && relContainer.parentElement) relContainer.parentElement.classList.add("hidden");
+  const sourcesContainer = document.getElementById("doc-sources-list");
+  if (sourcesContainer && sourcesContainer.parentElement) sourcesContainer.parentElement.classList.add("hidden");
+  const nextStone = document.getElementById("doc-next-stone");
+  if (nextStone) nextStone.classList.add("hidden");
+
+  // 본문 자리에는 로딩 문구 + 스켈레톤 줄
+  const bodyViewer = document.getElementById("markdown-viewer");
+  if (bodyViewer) {
+    bodyViewer.innerHTML = `
+      <div class="doc-loading" role="status">
+        <p class="doc-loading-text">${i18n[currentLanguage].docLoading}</p>
+        <div class="skeleton-line skeleton-title"></div>
+        <div class="skeleton-line skeleton-text"></div>
+        <div class="skeleton-line skeleton-text"></div>
+        <div class="skeleton-line skeleton-text-short"></div>
+      </div>`;
+  }
+  const readingPanel = document.getElementById("reading-panel");
+  if (readingPanel) readingPanel.scrollTop = 0;
 }
 
 function loadDocument(doc, isFallback = false) {

@@ -3,15 +3,15 @@ title: "Wiki Index"
 category: meta
 tags: [index, catalog]
 created: 2026-04-06
-updated: 2026-11-27
-total_pages: 457
+updated: 2026-11-28
+total_pages: 463
 sources: []
 status: active
 ---
 
 # ai-native-mind Wiki Index
 
-> 전체 457개 페이지 | 최종 업데이트: 2026-11-27 (데일리 ingest: AI 뉴스 6건 수집 + ko 위키 정제) — 대부분 페이지에 **쉽게 읽기** 블록 있음
+> 전체 463개 페이지 | 최종 업데이트: 2026-11-28 (데일리 ingest: AI 뉴스 6건 수집 + ko 위키 정제) — 대부분 페이지에 **쉽게 읽기** 블록 있음
 
 ## 쉽게 읽기
 
@@ -26,7 +26,7 @@ status: active
 - **실전(Chapter 3~5)**: [[concepts/ai-orchestration]], [[patterns/agent-planning-to-implementation]], [[patterns/agent-server-harness]]
 - **엔드게임(Chapter 6~7)**: [[concepts/llm-evaluation]], [[concepts/gen-ai-observability]], [[patterns/git-ai-workflow]]
 
-## Concepts (326개)
+## Concepts (331개)
 
 ### 성장 맵 & 철학
 - [[concepts/ai-native-programmer]] — AI를 팀원으로 활용하여 1인이 팀 규모 결과를 내는 개발자, 성장 맵
@@ -367,6 +367,11 @@ status: active
 - [[concepts/deepl-aure-v2-speech-to-speech]] — DeepL Aure v2, 엔드투엔드 음성→음성 번역·지연 50% 감소 주장 (2026-11-26)
 - [[concepts/cloudflare-search-for-agents]] — Cloudflare Search for Agents 베타, .well-known/search·12월 1일 과금 (2026-11-25)
 - [[concepts/gemini-live-guided-vision-ios]] — Gemini Live Guided Vision iOS, 카메라 음성 안내·Aira 협업 (2026-11-25)
+- [[concepts/deepmind-agents-compute-allocation]] — DeepMind, 에이전트에 Gemini 실험 컴퓨트 배분·CoT 비보상·재귀적 자기개선 선 긋기 (2026-11-25)
+- [[concepts/swiss-ncsc-ai-agent-cyberattacks]] — 스위스 NCSC, AI 에이전트 사이버공격 첫 확인·5건 중 4건 침입·ARTEX 확산 (2026-11-27)
+- [[concepts/gpt-6-astra-quantum-gravity]] — GPT-6 Astra와 함께 쓴 양자중력 프리프린트, 54쪽·수개월 약 4억 토큰 협업 (2026-11-25)
+- [[concepts/gemini-4-hadwiger-proof]] — Gemini 4 Carbon, 하드비거 3차원 증명·Lean 13,725줄 검증 (2026-11-24·11-25)
+- [[concepts/amodei-axios-free-will-rebuttal]] — Amodei, Axios '자유의지 양도' 보도 반박·자동화와 통치 구분 (2026-11-25)
 
 ## Tools (16개)
 
@@ -427,8 +432,9 @@ status: active
 - [[patterns/agent-mvp-stack-2026]] — 1인 MVP 스택 5대 영역 × 4 단계 + 의사결정 트리 (2026-05)
 - [[patterns/vibe-coding-antipatterns]] — Vibe Coding의 7대 안티패턴과 회피법
 
-## Journal (83개)
+## Journal (84개)
 
+- [[journal/2026-11-28]] — 토요 데일리: DeepMind 에이전트 컴퓨트 배분·스위스 NCSC AI 공격 확인·GPT-6 Astra 양자중력·Gemini 4 하드비거 증명·Amodei 반박·Character.AI 대화 기록 경매 저지
 - [[journal/2026-11-27]] — 금요 데일리: 삼성 SPAC·OpenAI Private Inference·DeepL Aure v2·Claude Duet 4개국 확대·Cloudflare Search for Agents·Gemini Live Guided Vision iOS
 
 - [[journal/2026-11-26]] — 목요 데일리: Google Cogentic 수학 증명 6편·OpenAI 수학 원고 9편·PrismML Bonsai 2.5·Claude Artifacts 앱 설치·GPT-6.2 사용량 정정·샌드박스 은밀 채널

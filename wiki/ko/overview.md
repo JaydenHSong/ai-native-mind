@@ -3,7 +3,7 @@ title: "Wiki Overview"
 category: meta
 tags: [overview, summary]
 created: 2026-04-06
-updated: 2026-11-27
+updated: 2026-11-28
 sources: []
 status: active
 ---
@@ -29,10 +29,15 @@ status: active
 
 ## 현재 상태
 
-- **총 페이지**: 457개
-- **카테고리**: concepts(326), tools(16), patterns(30), journal(83), comparisons(11), meta(4)
+- **총 페이지**: 463개
+- **카테고리**: concepts(331), tools(16), patterns(30), journal(84), comparisons(11), meta(4)
 - **시작일**: 2026-04-06
-- **최근 작업 (2026-11-27 데일리 ingest — 프라이버시 컴퓨트와 에이전트의 감각 확장: 삼성 SPAC·OpenAI Private Inference·DeepL Aure v2·Claude Duet 4개국 확대·Cloudflare Search for Agents·Gemini Live Guided Vision iOS)**:
+- **최근 작업 (2026-11-28 데일리 ingest — 에이전트에게 권한을 주고, 그 끝을 긋는 날: DeepMind 컴퓨트 배분·스위스 NCSC AI 공격 확인·GPT-6 Astra 양자중력·Gemini 4 하드비거 증명·Amodei 반박·Character.AI 대화 기록 경매 저지)**:
+  - raw 6건 수집 (DeepMind 배분은 The Decoder 단일 출처·팟캐스트 발언, 비중 비공개; 스위스 5건은 표본 작고 자발적 신고 기반, 'AI 도움' 범위 구분 불가; 양자중력 프리프린트는 동료심사 전·Astra 기여 범위 미명시·진공 중력만; 하드비거 Lean 검증은 기계 확인이지 수학계 인정이 아니며 4차원 이상 미해결; Amodei 반박과 Axios 전언이 정면 충돌; Character.AI 10월 정리 '데이터는 빠졌다'는 11월 대화 기록 경매와 직접 모순).
+  - 신규 5개: concepts/deepmind-agents-compute-allocation (에이전트가 Gemini 실험 컴퓨트 일부 직접 배분·CoT 비보상·재귀적 자기개선은 아직 멀다고 선 긋기 — low), concepts/swiss-ncsc-ai-agent-cyberattacks (AI 에이전트 공격 5건 중 4건 침입·기반시설 3곳 표적·ARTEX 10월 이후 2배·24시간 내 패치 권고 — medium), concepts/gpt-6-astra-quantum-gravity (arXiv:2611.34924·54쪽·수개월 약 4억 토큰 협업·동료심사 전 — low), concepts/gemini-4-hadwiger-proof (arXiv:2611.32334·2+6=8 종결선 조명법·Lean 34개 파일 13,725줄·4차원 이상 미해결 — medium), concepts/amodei-axios-free-will-rebuttal (자유의지 양도는 absurd·자동화와 통치 구분·재귀적 자기개선 안전선 — medium), journal/2026-11-28 (active).
+  - 보강 1개: concepts/character-ai-asset-sale-states-objections (11-24 후속 — 42개 주 대화 기록 경매 저지 요청, 2,100만 계정·미성년 210만·12월 1일 경매, 10월 이의는 디즈니 라이선스 거래 대상·이번은 대화 기록 경매 대상 구분, 모순 플래그 명시).
+  - ko 위키 정제 완료. 총 457→463페이지.
+- **직전 작업 (2026-11-27 데일리 ingest — 프라이버시 컴퓨트와 에이전트의 감각 확장: 삼성 SPAC·OpenAI Private Inference·DeepL Aure v2·Claude Duet 4개국 확대·Cloudflare Search for Agents·Gemini Live Guided Vision iOS)**:
   - raw 6건 수집 (SPAC은 미발표·코드 기반 추론으로 단일 출처, 언급 모델 실제 사용 미확인; Private Inference 백서 스스로 Zero Operator Access 전면 보장 아님 명시; Aure v2 모든 수치는 DeepL 자사 측정으로 독립 검증 없음; Cloudflare는 차단과 반대 방향의 제공 표준화; Guided Vision iOS 조건 미공개·내비게이션 대체 금지 경고; Duet 확대는 제품 페이지 업데이트 기반).
   - 신규 5개: concepts/samsung-spac-private-ai-cloud (One UI 9.5 코드 발견·릴레이+attestation+공개 기록·미발표 — low), concepts/openai-private-inference-alpha-trials (기밀 컴퓨팅·처리 중에도 못 보게·비즈니스 알파·ZDR with Private Safety Processing — medium), concepts/deepl-aure-v2-speech-to-speech (엔드투엔드 음성→음성·지연 50% 감소 주장·3.3초·자사 수치만 — low), concepts/cloudflare-search-for-agents (.well-known/search·하이브리드 검색·12월 1일 과금·1,000건당 $0.75 — medium), concepts/gemini-live-guided-vision-ios (카메라 음성 안내·Aira 협업·내비게이션 대체 금지 — medium), journal/2026-11-27 (active).
   - 보강 3개: concepts/claude-duet-proactive-agent (4개국 확대·독립 앱·Team 퍼블릭 베타·Enterprise 프라이빗 베타), concepts/websites-block-ai-agents (Cloudflare 반대 방향 보강 — 차단 vs 제공 양극화), concepts/agent-residence (프라이버시 컴퓨트·익명 클라우드 세 번째 옵션 보강).

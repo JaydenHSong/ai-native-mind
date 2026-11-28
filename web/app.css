@@ -606,6 +606,16 @@ body {
   100% { background-position: -200% 0; }
 }
 
+/* 본문 로딩 표시 (2026-11-28) — 로딩 문구 + 스켈레톤 줄 간격 */
+.doc-loading-text {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin: 0 0 16px;
+}
+.doc-loading .skeleton-line {
+  margin-bottom: 10px;
+}
+
 /* ==========================================================================
    MAIN WORKSPACE (중앙 판넬)
    ========================================================================== */
