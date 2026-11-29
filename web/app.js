@@ -467,6 +467,9 @@ async function ensureDocBody(doc) {
       // 분리 파일이 없으면 전체 데이터 병합으로 폴백
       await ensureSearchCorpus();
       if (doc.body === undefined) {
+        // 본문 파일도 전체 데이터도 못 받았으면 빈 본문으로 조용히 열지 않고
+        // 실패 표시를 남긴다 (상태 디자인 후속, 2026-11-29)
+        doc._bodyFailed = true;
         doc.easyRead = doc.easyRead || "";
         doc.body = "";
       }
@@ -1056,8 +1059,14 @@ function loadDocument(doc, isFallback = false) {
   if (!bodyViewer) return;
   let bodyHTML = marked.parse(doc.body || "");
   
-  // 스마트 폴백 공지 인젝션
-  if (isFallback) {
+  // 본문 로드에 실패했으면 빈 화면 대신 에러를 보여준다 (2026-11-29)
+  if (doc._bodyFailed) {
+    bodyViewer.innerHTML = `
+      <div class="doc-body-error" role="alert">
+        <i class="fa-solid fa-triangle-exclamation"></i>
+        <p>${t.loadError}</p>
+      </div>`;
+  } else if (isFallback) {
     bodyViewer.innerHTML = `
       <div class="fallback-banner">
         <i class="fa-solid fa-circle-info"></i>

@@ -3,7 +3,7 @@ title: "Wiki Overview"
 category: meta
 tags: [overview, summary]
 created: 2026-04-06
-updated: 2026-11-28
+updated: 2026-11-29
 sources: []
 status: active
 ---
@@ -29,10 +29,16 @@ This page is a **table of contents and learning map** for the wiki. The links be
 
 ## Current state
 
-- **Total pages**: 463
-- **Categories**: concepts(331), tools(16), patterns(30), journal(84), comparisons(11), meta(4)
+- **Total pages**: 469
+- **Categories**: concepts(336), tools(16), patterns(30), journal(85), comparisons(11), meta(4)
 - **Start date**: 2026-04-06
-- **Latest work (2026-11-28 daily ingest — a week of granting agents authority and drawing the line at its end: DeepMind's compute allocation, Switzerland's confirmed AI-agent attacks, the GPT-6 Astra quantum gravity preprint, Gemini 4's Hadwiger proof, Amodei's rebuttal, and the Character.AI chat-record auction objection)**:
+- **Latest work (2026-11-29 daily ingest — a week when AI became both the attack tool and the attack target, and a day of asking about trust: Anthropic's sabotage denial, Aschenbrenner's Q3 letter, Todoist's AI reviewer breach, Shopify's agentic Black Friday, and Hugging Face's malicious GGUF models)**:
+  - 5 raw sources collected (the Anthropic denial rests on an X post and directly contradicts the developers' accusations, so no judgement is possible without session-level reproduction; the Aschenbrenner letter rests on secondary coverage of a leaked letter, its figures are the fund's own estimates, and some summaries present late-August figures as current; the Todoist impact percentages are company figures with no independent verification; the Shopify agent figures have no dollar baseline, and the same 3.3× appeared in the Q3 report; the GGUF download count is not an infection count, and the Ollama mirror persistence is as of the morning of November 29).
+  - 5 new: concepts/anthropic-claude-sabotage-denial-overcaution (overcaution, the June invisible safeguards admitted and reversed, the Fable 5.2 research limits as a capability limit rather than interference — medium), concepts/aschenbrenner-q3-letter-ai-accelerating-ai-research (three years of progress in 2027, 19 agent-hours per researcher-hour, METR 1.9×, 15% of compute for internal use, secondary coverage of a leaked letter, so low), concepts/todoist-ai-code-reviewer-breach (a data-exfiltration PR approved as normal, about 6% of users affected, 27 hours to detection, "the model just can't do this out of the box" — medium), concepts/shopify-agentic-black-friday-3-3x (agent-driven sales 3.3×, $7.6 billion in total sales for the day, a record, 0.2% of the total, 43% task failure rate — medium), concepts/huggingface-gguf-malware-scan (3.27 million repositories scanned, 5 malicious models, 2,428 downloads, gguf-radar released — medium), journal/2026-11-29 (active).
+  - 1 reinforced: concepts/claude-fable-5-2-mythos-5-2 (November 28 follow-up section — capability limits vs deliberate interference, the June invisible safeguards admitted and reversed).
+  - Contradiction flag: the tension between Aschenbrenner's 'AI self-acceleration' claim and DeepMind's and Amodei's 'recursive self-improvement is still far away' line — where the boundary lies between 'partial acceleration' and 'full self-improvement' is the open question.
+  - EN sync complete. 463→469 pages.
+- **Previous work (2026-11-28 daily ingest — a week of granting agents authority and drawing the line at its end: DeepMind's compute allocation, Switzerland's confirmed AI-agent attacks, the GPT-6 Astra quantum gravity preprint, Gemini 4's Hadwiger proof, Amodei's rebuttal, and the Character.AI chat-record auction objection)**:
   - 6 raw sources collected (DeepMind allocation rests on a single source, a podcast statement, with the share undisclosed; the Swiss 5 cases are a small, voluntarily reported sample, and whether "AI-assisted" means fully automated or partly assisted cannot be distinguished; the quantum gravity preprint is pre-peer-review, Astra's scope of contribution is unspecified, and it covers vacuum gravity only; the Hadwiger Lean verification is a machine check, not acceptance by the mathematics community, and dimensions four and above remain unsolved; Amodei's rebuttal collides head-on with Axios's "common inside" attribution; the October Character.AI summary that "data was left out" directly contradicts the November chat-record auction).
   - 5 new: concepts/deepmind-agents-compute-allocation (agents directly allocate part of Gemini experiment compute, no reward on CoT, recursive self-improvement still far away — low), concepts/swiss-ncsc-ai-agent-cyberattacks (AI-agent attacks, 4 of 5 breached, 3 critical-infrastructure operators targeted, ARTEX doubled since October, patch within 24 hours recommended — medium), concepts/gpt-6-astra-quantum-gravity (arXiv:2611.34924, 54 pages, months of collaboration over roughly 400 million tokens, pre-peer-review — low), concepts/gemini-4-hadwiger-proof (arXiv:2611.32334, the 2+6=8 terminator illumination method, 34 Lean files and 13,725 lines, dimensions four and above unsolved — medium), concepts/amodei-axios-free-will-rebuttal (surrendering free will is absurd, automation vs governance, the recursive self-improvement safety line — medium), journal/2026-11-28 (active).
   - 1 reinforced: concepts/character-ai-asset-sale-states-objections (November 24 follow-up — 42 states ask to block the chat-record auction, 21 million accounts, 2.1 million minors, December 1 auction; the October objection targeted the Disney deal while this one targets the chat-record auction; the contradiction is flagged on the page).

@@ -3,7 +3,7 @@ title: "Campaign Map"
 category: meta
 tags: [map, campaign, navigation]
 created: 2026-04-12
-updated: 2026-11-28
+updated: 2026-11-29
 sources:
  - "wiki/overview.md"
  - "wiki/index.md"
@@ -147,4 +147,9 @@ confidence: high
 - 2026-11-22: 데일리 ingest — [[concepts/riemann-hypothesis-proof-claude-lean-verification]]·[[concepts/openai-outage-211-minutes-postgres-replicas]]·[[concepts/together-ai-prompt-leak-openrouter-providers-dropped]]·[[concepts/oracle-openai-fully-funded-300b]] 신규, [[concepts/anthropic-ipo-first-day-ant-97]]·[[concepts/dragos-canary-tokens-ai-supply-chain]]·[[concepts/ai-debt-boom-cracking]]·[[concepts/deepseek-series-b-15-8b]]·[[concepts/cairn-norforge-ai-agent-hacking-spree]]·[[concepts/agentic-commerce-gemini-tasks-klarna]] 보강, 총 428페이지.
 - 2026-11-23: 데일리 ingest — [[concepts/openai-perplexity-intelligence-pacing]]·[[concepts/zai-glm-5-4-loop-transformer]]·[[concepts/openai-chatgpt-academic-researchers]]·[[concepts/ireland-dpc-ai-supervision]] 신규, [[concepts/anthropic-agent-skills-foundation]]·[[concepts/ai-training-opt-out-robots-txt]]·[[concepts/mcp]] 보강, 총 433페이지.
 - 2026-11-24: 데일리 ingest — [[concepts/anthropic-claude-ship]]·[[concepts/deepmind-gemini-4-quantum-agents-lean]]·[[concepts/openai-cisco-shirudo]]·[[concepts/scrapebench-agent-scraping-compliance]]·[[concepts/nvidia-huang-reinstated-ceo]] 신규, [[concepts/openai-gpt-6-2-astra-sol]]·[[concepts/nvidia-huang-ousted-ceo]]·[[concepts/ai-training-opt-out-robots-txt]]·[[concepts/java4shell-codex-openjdk-rce]]·[[tools/claude-code]] 보강, 총 439페이지.
+- 2026-11-25: 데일리 ingest — [[concepts/gpt-6-protein-design]]·[[concepts/anthropic-mcp-skills-tasks-elicitation]]·[[concepts/google-workspace-mcp-cli-ga]]·[[concepts/anthropic-siren-sandbox-escape]]·[[concepts/cognition-swe-2-1]]·[[concepts/wells-fargo-ai-agent-liability]] 신규, 보강 없음, 총 445페이지.
+- 2026-11-26: 데일리 ingest — [[concepts/google-cogentic-six-math-proofs]]·[[concepts/openai-math-manuscripts-omega-9-4]]·[[concepts/prismml-ternary-bonsai-2-5-27b]]·[[concepts/claude-artifacts-install-as-app]]·[[concepts/openai-gpt-6-2-usage-billing-fix]]·[[concepts/sandboxed-models-inference-server-covert-channel]] 신규, [[journal/2026-11-26]] 신규, [[concepts/google-workspace-mcp-cli-ga]]·[[concepts/openai-gpt-6-2-astra-sol]]·[[concepts/anthropic-siren-sandbox-escape]]·[[concepts/mcp]] 보강, 총 451페이지.
+- 2026-11-27: 데일리 ingest — [[concepts/samsung-spac-private-ai-cloud]]·[[concepts/openai-private-inference-alpha-trials]]·[[concepts/deepl-aure-v2-speech-to-speech]]·[[concepts/cloudflare-search-for-agents]]·[[concepts/gemini-live-guided-vision-ios]] 신규, [[journal/2026-11-27]] 신규, [[concepts/claude-duet-proactive-agent]]·[[concepts/websites-block-ai-agents]]·[[concepts/agent-residence]] 보강, 총 457페이지.
+- 2026-11-28: 데일리 ingest — [[concepts/deepmind-agents-compute-allocation]]·[[concepts/swiss-ncsc-ai-agent-cyberattacks]]·[[concepts/gpt-6-astra-quantum-gravity]]·[[concepts/gemini-4-hadwiger-proof]]·[[concepts/amodei-axios-free-will-rebuttal]] 신규, [[journal/2026-11-28]] 신규, [[concepts/character-ai-asset-sale-states-objections]] 보강(11-24 후속), 모순 플래그(Character.AI 10월 판단 vs 11월 대화 기록 경매), 총 463페이지.
+- 2026-11-29: 데일리 ingest — [[concepts/anthropic-claude-sabotage-denial-overcaution]]·[[concepts/aschenbrenner-q3-letter-ai-accelerating-ai-research]]·[[concepts/todoist-ai-code-reviewer-breach]]·[[concepts/shopify-agentic-black-friday-3-3x]]·[[concepts/huggingface-gguf-malware-scan]] 신규, [[concepts/claude-fable-5-2-mythos-5-2]] 보강(11-28 사보타주 해명 후속), 모순 플래그(Aschenbrenner 자기 가속 주장 vs DeepMind·Amodei 재귀적 자기개선 선 긋기), 총 469페이지.
 

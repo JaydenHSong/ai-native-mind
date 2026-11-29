@@ -616,6 +616,27 @@ body {
   margin-bottom: 10px;
 }
 
+/* 본문 로드 실패 표시 (2026-11-29) — 빈 본문 대신 에러 문구, 기존 토큰만 사용 */
+.doc-body-error {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  padding: 14px 16px;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  background: var(--bg-surface-hover);
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+.doc-body-error i {
+  margin-top: 3px;
+  color: var(--text-muted);
+}
+.doc-body-error p {
+  margin: 0;
+}
+
 /* ==========================================================================
    MAIN WORKSPACE (중앙 판넬)
    ========================================================================== */

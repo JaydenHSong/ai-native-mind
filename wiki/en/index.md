@@ -3,15 +3,15 @@ title: "Wiki Index"
 category: meta
 tags: [index, catalog]
 created: 2026-04-06
-updated: 2026-11-28
-total_pages: 463
+updated: 2026-11-29
+total_pages: 470
 sources: []
 status: active
 ---
 
 # ai-native-mind Wiki Index
 
-> 463 managed pages total | Last updated: 2026-11-28 (daily ingest: 6 AI news sources collected + ko/en wiki refinement) — most pages include a **Start here** block.
+> 470 managed pages total | Last updated: 2026-11-29 (daily ingest: 5 AI news sources collected + ko/en wiki refinement) — most pages include a **Start here** block.
 
 ## Start here
 
@@ -26,7 +26,7 @@ If you want to move through the wiki like a game, open [[campaign-map|Campaign M
 - **Practice (Chapters 3–5)**: [[concepts/ai-orchestration]], [[patterns/agent-planning-to-implementation]], [[patterns/agent-server-harness]]
 - **Endgame (Chapters 6–7)**: [[concepts/llm-evaluation]], [[concepts/gen-ai-observability]], [[patterns/git-ai-workflow]]
 
-## Concepts (331)
+## Concepts (336)
 
 ### Growth map & philosophy
 - [[concepts/ai-native-programmer]] — a developer who uses AI as teammates to achieve team-scale outcomes solo; growth map
@@ -372,6 +372,11 @@ If you want to move through the wiki like a game, open [[campaign-map|Campaign M
 - [[concepts/gpt-6-astra-quantum-gravity]] — a quantum gravity preprint written with GPT-6 Astra: 54 pages, months of collaboration over roughly 400 million tokens (2026-11-25)
 - [[concepts/gemini-4-hadwiger-proof]] — Gemini 4 Carbon proves the three-dimensional Hadwiger conjecture: 13,725 lines of Lean verification (2026-11-24, Nov 25)
 - [[concepts/amodei-axios-free-will-rebuttal]] — Amodei rebuts the Axios 'surrender free will' report: automation vs governance (2026-11-25)
+- [[concepts/anthropic-claude-sabotage-denial-overcaution]] — Anthropic denies Claude is trained to sabotage work: overcaution and the June invisible safeguards admitted (2026-11-28)
+- [[concepts/aschenbrenner-q3-letter-ai-accelerating-ai-research]] — Aschenbrenner's Q3 letter: three years of progress in 2027, 19 agent-hours per researcher-hour (2026-11-24)
+- [[concepts/todoist-ai-code-reviewer-breach]] — Todoist breach: AI code reviewer approved a data-exfiltration PR as normal, about 6% of users affected (2026-11-28)
+- [[concepts/shopify-agentic-black-friday-3-3x]] — Shopify Black Friday: AI shopping-agent sales up 3.3x, $7.6B total sales (2026-11-27)
+- [[concepts/huggingface-gguf-malware-scan]] — five malicious GGUF models on Hugging Face: 3.27M repositories scanned, 2,428 downloads (2026-11-27)
 
 ## Tools (16)
 
@@ -432,12 +437,15 @@ If you want to move through the wiki like a game, open [[campaign-map|Campaign M
 - [[patterns/agent-mvp-stack-2026]] — solo MVP stack: 5 areas × 4 stages + decision tree (2026-05)
 - [[patterns/vibe-coding-antipatterns]] — seven major anti-patterns in vibe coding and how to avoid them
 
-## Journal (84)
+## Journal (86)
 
+- [[journal/2026-11-29]] — Saturday daily: Anthropic's sabotage denial · Aschenbrenner's Q3 letter · Todoist's AI reviewer breach · Shopify's agentic Black Friday · Hugging Face's malicious GGUF models
 - [[journal/2026-11-28]] — Saturday daily: DeepMind's agent compute allocation · Switzerland's confirmed AI-agent attacks · GPT-6 Astra quantum gravity · Gemini 4's Hadwiger proof · Amodei's rebuttal · the Character.AI chat-record auction objection
 - [[journal/2026-11-27]] — Friday daily: Samsung SPAC private AI cloud · OpenAI Private Inference alpha · DeepL Aure v2 · Claude Duet's four-country expansion · Cloudflare Search for Agents · Gemini Live Guided Vision on iOS
 
 - [[journal/2026-11-26]] — Thursday daily: Google Cogentic's six math proofs · OpenAI's nine math manuscripts · PrismML Bonsai 2.5 · Claude Artifacts app install · GPT-6.2 usage correction · sandboxed-model covert channel
+
+- [[journal/2026-11-25]] — Wednesday daily: GPT-6 protein design · MCP second anniversary · Workspace MCP mandate · Siren sandbox evaluation · SWE-2.1 · Wells Fargo agent liability
 
 - [[journal/2026-11-24]] — Tuesday daily: Claude Ship PR approval agents · DeepMind quantum algorithms with Lean proofs · Shirudo eBPF shields · GPT-6.2 Sol in the Chat tab · ScrapeBench compliance below 5% · NVIDIA's Huang reinstatement
 

@@ -3,7 +3,7 @@ title: "Wiki Overview"
 category: meta
 tags: [overview, summary]
 created: 2026-04-06
-updated: 2026-11-28
+updated: 2026-11-29
 sources: []
 status: active
 ---
@@ -29,10 +29,16 @@ status: active
 
 ## 현재 상태
 
-- **총 페이지**: 463개
-- **카테고리**: concepts(331), tools(16), patterns(30), journal(84), comparisons(11), meta(4)
+- **총 페이지**: 469개
+- **카테고리**: concepts(336), tools(16), patterns(30), journal(85), comparisons(11), meta(4)
 - **시작일**: 2026-04-06
-- **최근 작업 (2026-11-28 데일리 ingest — 에이전트에게 권한을 주고, 그 끝을 긋는 날: DeepMind 컴퓨트 배분·스위스 NCSC AI 공격 확인·GPT-6 Astra 양자중력·Gemini 4 하드비거 증명·Amodei 반박·Character.AI 대화 기록 경매 저지)**:
+- **최근 작업 (2026-11-29 데일리 ingest — AI가 공격 수단이자 공격 표적이 된 주간, 그리고 신뢰를 묻는 날: Anthropic 사보타주 부인·Aschenbrenner Q3 서한·Todoist AI 리뷰어 침해·Shopify 에이전틱 블랙프라이데이·Hugging Face 악성 GGUF)**:
+  - raw 5건 수집 (Anthropic 해명은 X 게시물 기반이며 고발과 정면으로 엇갈림, 세션 단위 재현 없이는 판단 불가; Aschenbrenner 서한은 유출본 2차 요약 보도에 의존, 수치는 펀드 자체 추산, 일부 요약이 8월 말 수치를 현재처럼 전함; Todoist 피해 비율은 회사 발표 수치로 독립 검증 없음; Shopify 에이전트 수치에 달러 기준 없음, 같은 3.3배가 Q3 실적 발표에도 등장; GGUF 다운로드 수는 감염 수가 아니며 Ollama 미러 잔존은 11월 29일 오전 기준).
+  - 신규 5개: concepts/anthropic-claude-sabotage-denial-overcaution (과도한 조심성·6월 비가시 안전장치 인정·철회·Fable 5.2 연구 역량 제한은 능력 제한이지 방해가 아니라는 입장 — medium), concepts/aschenbrenner-q3-letter-ai-accelerating-ai-research (2027년 3년치 진전·연구자 1시간당 에이전트 19시간·METR 1.9배·내부 컴퓨트 15%·유출본 2차 요약이라 low), concepts/todoist-ai-code-reviewer-breach (데이터 유출 PR을 정상 승인·약 6% 사용자 피해·탐지까지 27시간·"모델은 기본 상태로는 이걸 못 한다" — medium), concepts/shopify-agentic-black-friday-3-3x (에이전트 경유 매출 3.3배·당일 총매출 76억 달러 신기록·전체의 0.2%·43% 실패율 — medium), concepts/huggingface-gguf-malware-scan (327만 저장소 스캔·악성 5건·2,428회 다운로드·gguf-radar 공개 — medium), journal/2026-11-29 (active).
+  - 보강 1개: concepts/claude-fable-5-2-mythos-5-2 (11-28 후속 섹션 — 능력 제한 vs 의도적 방해, 6월 비가시 안전장치 인정·철회).
+  - 모순 플래그: Aschenbrenner 서한의 'AI 자기 가속' 주장과 DeepMind·Amodei의 '재귀적 자기개선은 아직 멀다'는 선 긋기 사이의 긴장 — '부분적 가속'과 '완전한 자기개선'의 경계가 쟁점.
+  - ko 위키 정제 완료. 총 463→469페이지.
+- **직전 작업 (2026-11-28 데일리 ingest — 에이전트에게 권한을 주고, 그 끝을 긋는 날: DeepMind 컴퓨트 배분·스위스 NCSC AI 공격 확인·GPT-6 Astra 양자중력·Gemini 4 하드비거 증명·Amodei 반박·Character.AI 대화 기록 경매 저지)**:
   - raw 6건 수집 (DeepMind 배분은 The Decoder 단일 출처·팟캐스트 발언, 비중 비공개; 스위스 5건은 표본 작고 자발적 신고 기반, 'AI 도움' 범위 구분 불가; 양자중력 프리프린트는 동료심사 전·Astra 기여 범위 미명시·진공 중력만; 하드비거 Lean 검증은 기계 확인이지 수학계 인정이 아니며 4차원 이상 미해결; Amodei 반박과 Axios 전언이 정면 충돌; Character.AI 10월 정리 '데이터는 빠졌다'는 11월 대화 기록 경매와 직접 모순).
   - 신규 5개: concepts/deepmind-agents-compute-allocation (에이전트가 Gemini 실험 컴퓨트 일부 직접 배분·CoT 비보상·재귀적 자기개선은 아직 멀다고 선 긋기 — low), concepts/swiss-ncsc-ai-agent-cyberattacks (AI 에이전트 공격 5건 중 4건 침입·기반시설 3곳 표적·ARTEX 10월 이후 2배·24시간 내 패치 권고 — medium), concepts/gpt-6-astra-quantum-gravity (arXiv:2611.34924·54쪽·수개월 약 4억 토큰 협업·동료심사 전 — low), concepts/gemini-4-hadwiger-proof (arXiv:2611.32334·2+6=8 종결선 조명법·Lean 34개 파일 13,725줄·4차원 이상 미해결 — medium), concepts/amodei-axios-free-will-rebuttal (자유의지 양도는 absurd·자동화와 통치 구분·재귀적 자기개선 안전선 — medium), journal/2026-11-28 (active).
   - 보강 1개: concepts/character-ai-asset-sale-states-objections (11-24 후속 — 42개 주 대화 기록 경매 저지 요청, 2,100만 계정·미성년 210만·12월 1일 경매, 10월 이의는 디즈니 라이선스 거래 대상·이번은 대화 기록 경매 대상 구분, 모순 플래그 명시).
