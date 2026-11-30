@@ -953,7 +953,7 @@ async function handleRouting() {
     placeholder.innerHTML = `
       <div class="placeholder-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
       <h3>${currentLanguage === 'ko' ? '문서를 찾을 수 없음' : 'Document Not Found'}</h3>
-      <p>"${hash}" ${currentLanguage === 'ko' ? '경로는 위키에 존재하지 않거나 잘못된 링킹입니다.' : 'path does not exist in the wiki or contains an invalid link.'}</p>
+      <p>"${escapeHTML(hash)}" ${currentLanguage === 'ko' ? '경로는 위키에 존재하지 않거나 잘못된 링킹입니다.' : 'path does not exist in the wiki or contains an invalid link.'}</p>
       <p><a href="#">${currentLanguage === 'ko' ? '홈으로 돌아가기' : 'Back to home'}</a></p>
     `;
   }

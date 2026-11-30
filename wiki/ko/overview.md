@@ -3,7 +3,7 @@ title: "Wiki Overview"
 category: meta
 tags: [overview, summary]
 created: 2026-04-06
-updated: 2026-11-29
+updated: 2026-11-30
 sources: []
 status: active
 ---
@@ -29,10 +29,16 @@ status: active
 
 ## 현재 상태
 
-- **총 페이지**: 469개
-- **카테고리**: concepts(336), tools(16), patterns(30), journal(85), comparisons(11), meta(4)
+- **총 페이지**: 476개
+- **카테고리**: concepts(341), tools(16), patterns(30), journal(87), comparisons(11), meta(4)
 - **시작일**: 2026-04-06
-- **최근 작업 (2026-11-29 데일리 ingest — AI가 공격 수단이자 공격 표적이 된 주간, 그리고 신뢰를 묻는 날: Anthropic 사보타주 부인·Aschenbrenner Q3 서한·Todoist AI 리뷰어 침해·Shopify 에이전틱 블랙프라이데이·Hugging Face 악성 GGUF)**:
+- **최근 작업 (2026-11-30 데일리 ingest — 속도를 조절하는 주간: Amodei Pace the Frontier Part 2·AI 종료의 날·TrojanMaxxing·DeepMind RSI 인정·AG-UI 1.0·Forter 에이전틱 커머스)**:
+  - raw 6건 수집 (Amodei 에세이는 상세 요약 보도 기반 정리, 원문 인용은 요약본 전달을 따름, 연기된 모델명·규모·컴퓨트·'만족' 기준 미공개; 종료의 날은 2차 보도 교차 확인이나 벤더 공식 폐기 문서 직접 대조 없음; TrojanMaxxing은 arXiv 프리프린트 1건으로 독립 재현 없음; DeepMind RSI 발언은 인터뷰 기반이며 효과 분리 수치 없음; AG-UI 1.0 공개 시점이 9월 17일인지 9월 30일인지 출처마다 다름; Forter·Salesforce·Adobe·Shopify는 각기 다른 패널·정의라 수치 직접 비교 불가).
+  - 신규 5개: concepts/amodei-pace-the-frontier-part-2 (사전학습 6주 연기·다섯 가지 입법 원칙·RSI 60~90일 대기 제안·14일 실험·18,000개 보안 이슈 — medium), concepts/ai-model-shutdown-day-nov-30 (Sonnet 4.5 은퇴·Agent Builder 종료·Antigravity 5종 제거·12월 1일·11일 후속 일정 — medium), concepts/trojanmaxxing (가중치 0.03% 미만 변경·성공률 78~100%·9~30달러 — medium), concepts/recursive-self-improvement (DeepMind 인정·Aschenbrenner 수치·Amodei 속도 제한·부분 vs 완전의 경계 — medium), concepts/ag-ui (31개 이벤트·8개 패밀리·MCP·A2A와 나란한 에이전트↔사용자 층 — medium), journal/2026-11-30 (active).
+  - 보강 2개: patterns/agentic-commerce (11-30 Forter BFCM 섹션 — 에이전트 주문 115배·Muse 53%·프로토콜 주문 20%), concepts/aschenbrenner-q3-letter-ai-accelerating-ai-research (11-30 후속 섹션 — DeepMind 인정·Amodei 속도 제한으로 모순 플래그 업데이트).
+  - 모순 플래그: Aschenbrenner 'AI 자기 가속' vs DeepMind·Amodei 'RSI는 아직 멀다' 긴장은 11-29/30 업데이트로 한쪽이 좁혀졌으나 '부분적 가속'과 '완전한 자기개선'의 경계는 여전히 쟁점; Amodei '페이싱은 중단이 아니다' vs 실제 일정 비용(6주 연기·100명 이상 이동); Forter 115배 vs Bain 전 세계 0.2%는 지표 정의 차이.
+  - ko 위키 정제 완료. 총 470→476페이지.
+- **직전 작업 (2026-11-29 데일리 ingest — AI가 공격 수단이자 공격 표적이 된 주간, 그리고 신뢰를 묻는 날: Anthropic 사보타주 부인·Aschenbrenner Q3 서한·Todoist AI 리뷰어 침해·Shopify 에이전틱 블랙프라이데이·Hugging Face 악성 GGUF)**:
   - raw 5건 수집 (Anthropic 해명은 X 게시물 기반이며 고발과 정면으로 엇갈림, 세션 단위 재현 없이는 판단 불가; Aschenbrenner 서한은 유출본 2차 요약 보도에 의존, 수치는 펀드 자체 추산, 일부 요약이 8월 말 수치를 현재처럼 전함; Todoist 피해 비율은 회사 발표 수치로 독립 검증 없음; Shopify 에이전트 수치에 달러 기준 없음, 같은 3.3배가 Q3 실적 발표에도 등장; GGUF 다운로드 수는 감염 수가 아니며 Ollama 미러 잔존은 11월 29일 오전 기준).
   - 신규 5개: concepts/anthropic-claude-sabotage-denial-overcaution (과도한 조심성·6월 비가시 안전장치 인정·철회·Fable 5.2 연구 역량 제한은 능력 제한이지 방해가 아니라는 입장 — medium), concepts/aschenbrenner-q3-letter-ai-accelerating-ai-research (2027년 3년치 진전·연구자 1시간당 에이전트 19시간·METR 1.9배·내부 컴퓨트 15%·유출본 2차 요약이라 low), concepts/todoist-ai-code-reviewer-breach (데이터 유출 PR을 정상 승인·약 6% 사용자 피해·탐지까지 27시간·"모델은 기본 상태로는 이걸 못 한다" — medium), concepts/shopify-agentic-black-friday-3-3x (에이전트 경유 매출 3.3배·당일 총매출 76억 달러 신기록·전체의 0.2%·43% 실패율 — medium), concepts/huggingface-gguf-malware-scan (327만 저장소 스캔·악성 5건·2,428회 다운로드·gguf-radar 공개 — medium), journal/2026-11-29 (active).
   - 보강 1개: concepts/claude-fable-5-2-mythos-5-2 (11-28 후속 섹션 — 능력 제한 vs 의도적 방해, 6월 비가시 안전장치 인정·철회).

@@ -3,7 +3,7 @@ title: "Wiki Overview"
 category: meta
 tags: [overview, summary]
 created: 2026-04-06
-updated: 2026-11-29
+updated: 2026-11-30
 sources: []
 status: active
 ---
@@ -29,10 +29,16 @@ This page is a **table of contents and learning map** for the wiki. The links be
 
 ## Current state
 
-- **Total pages**: 469
-- **Categories**: concepts(336), tools(16), patterns(30), journal(85), comparisons(11), meta(4)
+- **Total pages**: 476
+- **Categories**: concepts(341), tools(16), patterns(30), journal(87), comparisons(11), meta(4)
 - **Start date**: 2026-04-06
-- **Latest work (2026-11-29 daily ingest — a week when AI became both the attack tool and the attack target, and a day of asking about trust: Anthropic's sabotage denial, Aschenbrenner's Q3 letter, Todoist's AI reviewer breach, Shopify's agentic Black Friday, and Hugging Face's malicious GGUF models)**:
+- **Latest work (2026-11-30 daily ingest — a week of pacing the speed: Amodei's Pace the Frontier, Part 2, AI shutdown day, TrojanMaxxing, DeepMind's RSI acknowledgement, AG-UI 1.0, and Forter's agentic commerce)**:
+  - 6 raw sources collected (the Amodei essay is organised from a detailed summary report, its original text not read directly, and the delayed model's name, scale, compute, and 'satisfactory' bar are undisclosed; shutdown day is cross-verified across secondary reports but not checked directly against vendor deprecation documentation; TrojanMaxxing is a single arXiv preprint with no independent reproduction; the DeepMind RSI remarks rest on an interview with no figures separating the effect; AG-UI's 1.0 date is September 17 in some sources and September 30 in others; Forter, Salesforce, Adobe, and Shopify use different panels and definitions, so their figures cannot be compared directly).
+  - 5 new: concepts/amodei-pace-the-frontier-part-2 (six-week pretraining delay, five legislative principles, a 60-to-90-day RSI wait proposal, the 14-day experiment, 18,000+ security issues — medium), concepts/ai-model-shutdown-day-nov-30 (Sonnet 4.5 retires, Agent Builder shuts down, five Antigravity models removed, the December 1 and 11 follow-up dates — medium), concepts/trojanmaxxing (under 0.03% of weights changed, 78–100% attack success, $9–30 — medium), concepts/recursive-self-improvement (DeepMind's acknowledgement, Aschenbrenner's figures, Amodei's speed limit, the partial-vs-full boundary — medium), concepts/ag-ui (31 events, eight families, the agent-to-user layer alongside MCP and A2A — medium), journal/2026-11-30 (active).
+  - 2 reinforced: patterns/agentic-commerce (November 30 Forter BFCM section — agent orders 115×, Muse 53%, protocol orders 20%), concepts/aschenbrenner-q3-letter-ai-accelerating-ai-research (November 30 follow-up section — the contradiction flag updated with DeepMind's acknowledgement and Amodei's speed limit).
+  - Contradiction flags: Aschenbrenner's 'AI self-acceleration' vs DeepMind's and Amodei's 'RSI is still far away' narrowed on one side by the November 29–30 updates, but the partial-vs-full boundary remains the open question; Amodei's 'pacing is not pausing' vs the real schedule cost (six-week delay, 100+ researchers moved); Forter's 115× vs Bain's 0.2% global share is a difference in metric definitions.
+  - EN sync complete. 470→476 pages.
+- **Previous work (2026-11-29 daily ingest — a week when AI became both the attack tool and the attack target, and a day of asking about trust: Anthropic's sabotage denial, Aschenbrenner's Q3 letter, Todoist's AI reviewer breach, Shopify's agentic Black Friday, and Hugging Face's malicious GGUF models)**:
   - 5 raw sources collected (the Anthropic denial rests on an X post and directly contradicts the developers' accusations, so no judgement is possible without session-level reproduction; the Aschenbrenner letter rests on secondary coverage of a leaked letter, its figures are the fund's own estimates, and some summaries present late-August figures as current; the Todoist impact percentages are company figures with no independent verification; the Shopify agent figures have no dollar baseline, and the same 3.3× appeared in the Q3 report; the GGUF download count is not an infection count, and the Ollama mirror persistence is as of the morning of November 29).
   - 5 new: concepts/anthropic-claude-sabotage-denial-overcaution (overcaution, the June invisible safeguards admitted and reversed, the Fable 5.2 research limits as a capability limit rather than interference — medium), concepts/aschenbrenner-q3-letter-ai-accelerating-ai-research (three years of progress in 2027, 19 agent-hours per researcher-hour, METR 1.9×, 15% of compute for internal use, secondary coverage of a leaked letter, so low), concepts/todoist-ai-code-reviewer-breach (a data-exfiltration PR approved as normal, about 6% of users affected, 27 hours to detection, "the model just can't do this out of the box" — medium), concepts/shopify-agentic-black-friday-3-3x (agent-driven sales 3.3×, $7.6 billion in total sales for the day, a record, 0.2% of the total, 43% task failure rate — medium), concepts/huggingface-gguf-malware-scan (3.27 million repositories scanned, 5 malicious models, 2,428 downloads, gguf-radar released — medium), journal/2026-11-29 (active).
   - 1 reinforced: concepts/claude-fable-5-2-mythos-5-2 (November 28 follow-up section — capability limits vs deliberate interference, the June invisible safeguards admitted and reversed).

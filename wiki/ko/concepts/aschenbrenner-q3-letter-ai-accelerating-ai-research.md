@@ -3,13 +3,17 @@ title: "Aschenbrenner Q3 서한 — AI가 AI 연구를 가속, 2027년에 3년�
 category: concepts
 tags: [aschenbrenner, situational-awareness, recursive-self-improvement, compute, 2027-forecast]
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-11-30
 sources:
   - "raw/articles/2026-11-29-aschenbrenner-q3-letter-ai-accelerating-ai-research.md"
+  - "raw/articles/2026-11-30-deepmind-recursive-self-improvement-ft.md"
+  - "raw/articles/2026-11-30-amodei-pace-the-frontier-part-2.md"
 related:
   - "[[concepts/deepmind-agents-compute-allocation]]"
   - "[[concepts/amodei-axios-free-will-rebuttal]]"
   - "[[concepts/metr-anthropic-ai-rd-acceleration]]"
+  - "[[concepts/recursive-self-improvement]]"
+  - "[[concepts/amodei-pace-the-frontier-part-2]]"
 status: draft
 confidence: low
 ---
@@ -48,6 +52,12 @@ confidence: low
 ## 모순 플래그 (긴장)
 
 - **Aschenbrenner의 'AI 자기 가속' 주장 vs DeepMind·Amodei의 '재귀적 자기개선은 아직 멀다'는 선 긋기**: Aschenbrenner는 2027년 한 해에 3년치 진전이 일어날 수 있다고 보지만, DeepMind 연구 부사장은 완전한 재귀적 자기개선이 아직 멀다고 했고([[concepts/deepmind-agents-compute-allocation]]), Amodei는 인간 감독 없는 연속 프론티어 모델 자기 생성은 안전하지 않다고 선을 그었다([[concepts/amodei-axios-free-will-rebuttal]]). 같은 '자기 가속'이라는 말을 두고, 한쪽은 이미 진행 중인 추세로, 다른 쪽은 아직 오지 않은 단계로 본다. '부분적 가속'(연구 보조·컴퓨트 배분)과 '완전한 자기개선'(닫힌 고리)의 경계가 어디인지가 쟁점이다.
+
+## 2026-11-30 후속 — DeepMind 인정·Amodei 속도 제한, 모순 플래그 업데이트
+
+- **DeepMind의 인정 (11-29, FT 인터뷰)**: DeepMind 수석 부사장 Koray Kavukcuoglu가 Gemini 4세대 4종의 성과와 더 빠른 출시 속도가 AI 시스템이 스스로를 개선하는 데 도움을 받은 결과라고 말했다. 한 랩의 수석이 재귀적 자기개선을 이처럼 직접적으로 인정한 것은 처음에 가깝다. 다만 인간 감독을 AI에 완전히 넘기지는 않겠다고 약속했고, 효과를 컴퓨트 증가·일반 엔지니어링과 분리한 수치는 공개하지 않았다.
+- **Amodei의 속도 제한 (11-30 에세이)**: 새 프론티어 모델을 능력 연구에 쓰기 전 14일 대기(자발적 실험), 입법안으로 60~90일 대기 제안. RSI를 켜짐·꺼짐이 아니라 스펙트럼으로 본다. 차기 모델 사전학습 6주 연기와 함께 나왔다.
+- **모순 플래그 업데이트**: 11-29에 기록한 긴장('AI 자기 가속' vs 'RSI는 아직 멀다')은 11-29/30 소식으로 한쪽이 좁혀졌다. DeepMind가 AI의 자기 개선 기여를 직접 인정했고, Amodei가 구체적인 속도 제한 숫자를 내놨다. 다만 '도움'과 '닫힌 고리'는 다른 단계이고, DeepMind는 효과 분리 수치를 내놓지 않았다. 쟁점은 여전히 '부분적 가속'과 '완전한 자기개선'의 경계다. 상세: [[concepts/recursive-self-improvement]]
 
 ## 한계 (명시)
 

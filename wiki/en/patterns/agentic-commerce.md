@@ -3,7 +3,7 @@ title: "Agentic Commerce"
 category: patterns
 tags: [agentic-commerce, shopping-agents, benchmarks, principal-agent, computer-use, steering, voice-agent, gemini, accessibility, stt, platform-blocks, yelp, delta]
 created: 2026-09-24
-updated: 2026-11-18
+updated: 2026-11-30
 sources:
   - "raw/articles/2026-09-24-agentic-commerce-benchmark-booking.md"
   - "raw/articles/2026-09-25-gemini-live-avatar-business-calling-suncatcher.md"
@@ -15,6 +15,7 @@ sources:
   - "raw/articles/2026-10-16-datadome-ai-traffic-q3-2026.md"
   - "raw/articles/2026-10-18-websites-block-ai-agents.md"
   - "raw/articles/2026-11-18-agentic-commerce-gemini-tasks-klarna.md"
+  - "raw/articles/2026-11-30-forter-agentic-commerce-black-friday.md"
 related:
   - "[[concepts/llm-evaluation]]"
   - "[[comparisons/agent-eval-frameworks]]"
@@ -24,6 +25,7 @@ related:
   - "[[concepts/datadome-ai-traffic-q3-2026]]"
   - "[[concepts/websites-block-ai-agents]]"
   - "[[concepts/agentic-commerce-gemini-tasks-klarna]]"
+  - "[[concepts/shopify-agentic-black-friday-3-3x]]"
 status: draft
 confidence: low
 ---
@@ -162,6 +164,17 @@ Google made Gemini Tasks free and added calling and payment features (Nov 17; US
 
 - Read through this page's framing: (1) the 9/25 update's "calling businesses directly" moved from a paid subscription feature to a free mass-market product — voice-channel steering and confirmation are now default-UX problems. (2) "Whose side is the agent on" gains a control axis — "how much may the agent spend" (spending limits) — and Klarna's "you don't pay until it arrives" is the same control framing in different words. (3) Payment protocols (AP2) pair with Poppy's identity-and-permissions rails (10/13 update) to form the infrastructure layer of agentic commerce.
 - Details: [[concepts/agentic-commerce-gemini-tasks-klarna]]
+
+## 2026-11-30 update — Forter BFCM 2026: counting, for the first time, which agent placed the order
+
+Forter updated its live Agentic BFCM 2026 data on November 29. For the first time, agent share by agent was published for Black Friday week.
+
+- **Agent share** (November 22–28, Forter's merchant network): Meta's Muse 53%, xAI's Grok 19%, ChatGPT (via OpenAI's Agentic Commerce Protocol) 18%, Instinct 6%, ChatGPT Agent 2%, Google (via the Universal Commerce Protocol) 2%. Forter classifies Muse, Grok, Instinct, and ChatGPT Agent as AI agents that operate merchant store pages, and ChatGPT and Google as protocol agents.
+- **Scale**: agent orders from Thanksgiving through Sunday (November 26–29) ran 115× the level of the same days in 2025. About 80% of the week's agent orders went through checkout pages built for people; protocol orders were 20%.
+- **Other panels' figures**: Salesforce (KTVU report) — US Black Friday online orders up about 5%, AI-driven traffic up 67% year over year, one in five shoppers starting a product search in an AI tool, about 8% with experience of an AI agent buying on their behalf. Adobe — AI traffic up 100% (a different panel, so the figure differs from Salesforce's). Shopify — Black Friday global sales of $7.6 billion (+21%), AI-referred traffic up nearly 5.7×, new buyers ordering through AI channels at almost double the rate of other online channels, agent-sourced sales through Shop up about 3.3× year over year.
+- Read through this page's framing: (1) "whose side is the agent on" (steering) gains a measured axis — "which agent placed the order" (share) — and Muse's 53% single-agent concentration is a new variable in the steering and blocking debate. (2) Protocol orders at 20% means "official channels" such as ACP and UCP are not yet mainstream — the commodification of official channels from the 10/18 update is still early. (3) The 80% going through people-built checkouts connects directly to the 10/16 update's "unidentified large-scale traffic" — without identity-and-permissions rails (Poppy), merchants take orders without knowing who bought.
+- Limits: Forter, Salesforce, Adobe, and Shopify use different panels and definitions — the figures cannot be compared directly. Bain's estimate that agents are about 0.2% of global e-commerce orders is not in conflict with Forter's 115× — the first is global share, the second is year-over-year growth on Forter's network. A difference in metric definitions, not a contradiction.
+- Details: [[concepts/shopify-agentic-black-friday-3-3x]]
 
 ## Sources
 

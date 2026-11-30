@@ -3,13 +3,17 @@ title: "Aschenbrenner's Q3 Letter — AI Is Accelerating AI Research, Three Year
 category: concepts
 tags: [aschenbrenner, situational-awareness, recursive-self-improvement, compute, 2027-forecast]
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-11-30
 sources:
   - "raw/articles/2026-11-29-aschenbrenner-q3-letter-ai-accelerating-ai-research.md"
+  - "raw/articles/2026-11-30-deepmind-recursive-self-improvement-ft.md"
+  - "raw/articles/2026-11-30-amodei-pace-the-frontier-part-2.md"
 related:
   - "[[concepts/deepmind-agents-compute-allocation]]"
   - "[[concepts/amodei-axios-free-will-rebuttal]]"
   - "[[concepts/metr-anthropic-ai-rd-acceleration]]"
+  - "[[concepts/recursive-self-improvement]]"
+  - "[[concepts/amodei-pace-the-frontier-part-2]]"
 status: draft
 confidence: low
 ---
@@ -48,6 +52,12 @@ On 2026-11-24, Leopold Aschenbrenner's Q3 investor letter for his AI-focused hed
 ## Contradiction flag (tension)
 
 - **Aschenbrenner's 'AI self-acceleration' claim vs DeepMind's and Amodei's 'recursive self-improvement is still far away' line**: Aschenbrenner sees three years of progress arriving in a single year in 2027, while DeepMind's research VP said full recursive self-improvement is still far away ([[concepts/deepmind-agents-compute-allocation]]), and Amodei drew a line against successive frontier models being created without meaningful human oversight ([[concepts/amodei-axios-free-will-rebuttal]]). Both sides use the same words — 'self-acceleration' — but one treats it as a trend already under way and the other as a stage that has not arrived. Where the boundary lies between 'partial acceleration' (research assistance, compute allocation) and 'full self-improvement' (a closed loop) is the open question.
+
+## 2026-11-30 follow-up — DeepMind's acknowledgement and Amodei's speed limit; contradiction flag updated
+
+- **DeepMind's acknowledgement (Nov 29, FT interview)**: DeepMind senior VP Koray Kavukcuoglu said the Gemini 4 generation's results and faster release pace came partly from AI systems helping improve themselves. It is close to the first time a lab senior has acknowledged recursive self-improvement this directly. He also promised Google would never fully hand oversight of that process to AI, and published no figures separating the effect from more compute or ordinary engineering.
+- **Amodei's speed limit (Nov 30 essay)**: a 14-day wait before a new frontier model is used for capabilities research (voluntary experiment), and a 60-to-90-day wait proposed as legislation. RSI is treated as a spectrum, not an on-off switch. It arrived together with a six-week pretraining delay.
+- **Contradiction flag updated**: the tension recorded on November 29 ('AI self-acceleration' vs 'RSI is still far away') narrowed on one side with the November 29–30 news. DeepMind directly acknowledged AI's contribution to self-improvement, and Amodei proposed a concrete speed limit. But 'help' and 'a closed loop' are different stages, and DeepMind published no figures separating the effect. The boundary between 'partial acceleration' and 'full self-improvement' remains the open question. Details: [[concepts/recursive-self-improvement]]
 
 ## Limitations (stated)
 

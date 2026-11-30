@@ -3,7 +3,7 @@ title: "Agentic Commerce"
 category: patterns
 tags: [agentic-commerce, shopping-agents, benchmarks, principal-agent, computer-use, steering, voice-agent, gemini, accessibility, stt, platform-blocks, yelp, delta]
 created: 2026-09-24
-updated: 2026-11-18
+updated: 2026-11-30
 sources:
   - "raw/articles/2026-09-24-agentic-commerce-benchmark-booking.md"
   - "raw/articles/2026-09-25-gemini-live-avatar-business-calling-suncatcher.md"
@@ -15,6 +15,7 @@ sources:
   - "raw/articles/2026-10-16-datadome-ai-traffic-q3-2026.md"
   - "raw/articles/2026-10-18-websites-block-ai-agents.md"
   - "raw/articles/2026-11-18-agentic-commerce-gemini-tasks-klarna.md"
+  - "raw/articles/2026-11-30-forter-agentic-commerce-black-friday.md"
 related:
   - "[[concepts/llm-evaluation]]"
   - "[[comparisons/agent-eval-frameworks]]"
@@ -24,6 +25,7 @@ related:
   - "[[concepts/datadome-ai-traffic-q3-2026]]"
   - "[[concepts/websites-block-ai-agents]]"
   - "[[concepts/agentic-commerce-gemini-tasks-klarna]]"
+  - "[[concepts/shopify-agentic-black-friday-3-3x]]"
 status: draft
 confidence: low
 ---
@@ -184,6 +186,17 @@ Google이 Gemini Tasks를 무료로 풀고 전화·결제 기능을 붙였다(11
 
 - 이 페이지의 프레이밍으로 읽으면: (1) 9/25 보강의 "사업자에 직접 전화"가 유료 구독 기능에서 무료 대중 제품이 됐다 — 음성 채널의 스티어링·확인 절차가 이제 기본 UX의 문제다. (2) "에이전트가 누구 편인가"에 "에이전트가 얼마까지 쓸 수 있는가"(지출 한도)가 통제 축으로 추가됐다 — Klarna의 "도착 전에는 결제하지 않는다"는 같은 통제 프레이밍의 다른 표현이다. (3) 결제 프로토콜(AP2)이 Poppy(10/13 보강)의 신원·권한 레일과 짝을 이뤄 에이전트 커머스의 인프라 층이 된다.
 - 상세: [[concepts/agentic-commerce-gemini-tasks-klarna]]
+
+## 2026-11-30 보강 — Forter BFCM 2026: 에이전트 주문의 주인을 처음으로 세다
+
+Forter가 11월 29일 Agentic BFCM 2026 실시간 데이터를 업데이트했다. 블랙프라이데이 주간에 어떤 AI 에이전트가 실제로 주문을 넣었는지 처음으로 에이전트별 점유율이 나왔다.
+
+- **에이전트별 점유율** (11월 22~28일, Forter 가맹점 네트워크): Meta Muse 53%, xAI Grok 19%, ChatGPT(OpenAI Agentic Commerce Protocol 경유) 18%, Instinct 6%, ChatGPT Agent 2%, Google(Universal Commerce Protocol) 2%. Forter는 Muse·Grok·Instinct·ChatGPT Agent를 상점 페이지를 직접 조작하는 AI 에이전트로, ChatGPT·Google을 프로토콜 에이전트로 구분한다.
+- **규모**: 추수감사절~일요일(11월 26~29일) 에이전트 주문이 2025년 같은 기간의 115배. 주간 에이전트 주문의 약 80%는 사람을 위해 만든 체크아웃 페이지를 경유했고 프로토콜 주문은 20%였다.
+- **다른 패널의 수치**: Salesforce(KTVU 보도) — 미국 블랙프라이데이 온라인 주문 약 5% 증가, AI 주도 트래픽 전년 대비 67% 증가, 5명 중 1명은 AI 도구에서 상품 검색 시작, 약 8%가 AI 에이전트에 대리 구매 경험. Adobe — AI 트래픽 100% 증가(측정 패널이 달라 Salesforce와 수치 다름). Shopify — 블랙프라이데이 전 세계 매출 76억 달러(+21%), AI 추천 트래픽 약 5.7배, AI 채널 신규 구매자 주문률 타 채널의 약 2배, Shop 경유 에이전트 매출 전년 대비 약 3.3배.
+- 이 페이지의 프레이밍으로 읽으면: (1) "에이전트가 누구 편인가"(스티어링)에 "어떤 에이전트가 주문했는가"(점유율)가 실측으로 추가됐다 — Muse 53%라는 단일 에이전트 집중이 스티어링·차단 논쟁의 새 변수다. (2) 프로토콜 주문이 20%에 그친다는 점은 ACP·UCP 같은 "공식 통로"가 아직 주류가 아니라는 뜻 — 10/18 보강의 "공식 통로의 상품화"가 아직 초기 단계다. (3) 80%가 사람용 체크아웃을 경유한다는 점은 10/16 보강의 "신원 미표시 대규모 트래픽"과 직결 — 신원·권한 레일(Poppy)이 없으면 상점은 "누가 샀는지" 모른 채 주문을 받는다.
+- 한계: Forter·Salesforce·Adobe·Shopify는 각기 다른 패널과 정의를 쓴다 — 수치를 직접 비교하면 안 된다. Bain 추산 '에이전트는 전 세계 전자상거래 주문의 약 0.2%'와 Forter의 '115배'도 같은 지표가 아니다(전자는 전 세계 점유율, 후자는 Forter 네트워크의 전년 대비 증가율). 모순이 아니라 지표 정의 차이다.
+- 상세: [[concepts/shopify-agentic-black-friday-3-3x]]
 
 ## 참고 소스
 

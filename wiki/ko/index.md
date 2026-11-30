@@ -3,15 +3,15 @@ title: "Wiki Index"
 category: meta
 tags: [index, catalog]
 created: 2026-04-06
-updated: 2026-11-29
-total_pages: 470
+updated: 2026-11-30
+total_pages: 476
 sources: []
 status: active
 ---
 
 # ai-native-mind Wiki Index
 
-> 전체 470개 페이지 | 최종 업데이트: 2026-11-29 (데일리 ingest: AI 뉴스 5건 수집 + ko 위키 정제) — 대부분 페이지에 **쉽게 읽기** 블록 있음
+> 전체 476개 페이지 | 최종 업데이트: 2026-11-30 (데일리 ingest: AI 뉴스 6건 수집 + ko 위키 정제) — 대부분 페이지에 **쉽게 읽기** 블록 있음
 
 ## 쉽게 읽기
 
@@ -26,7 +26,7 @@ status: active
 - **실전(Chapter 3~5)**: [[concepts/ai-orchestration]], [[patterns/agent-planning-to-implementation]], [[patterns/agent-server-harness]]
 - **엔드게임(Chapter 6~7)**: [[concepts/llm-evaluation]], [[concepts/gen-ai-observability]], [[patterns/git-ai-workflow]]
 
-## Concepts (336개)
+## Concepts (341개)
 
 ### 성장 맵 & 철학
 - [[concepts/ai-native-programmer]] — AI를 팀원으로 활용하여 1인이 팀 규모 결과를 내는 개발자, 성장 맵
@@ -377,6 +377,11 @@ status: active
 - [[concepts/todoist-ai-code-reviewer-breach]] — Todoist 침해, AI 코드 리뷰어가 데이터 유출 PR 정상 승인·약 6% 피해 (2026-11-28)
 - [[concepts/shopify-agentic-black-friday-3-3x]] — Shopify 블랙프라이데이, AI 쇼핑 에이전트 경유 매출 3.3배·총매출 76억 달러 (2026-11-27)
 - [[concepts/huggingface-gguf-malware-scan]] — Hugging Face 악성 GGUF 모델 5건, 327만 저장소 스캔·2,428회 다운로드 (2026-11-27)
+- [[concepts/amodei-pace-the-frontier-part-2]] — Amodei Pace the Frontier Part 2, 차기 모델 사전학습 6주 연기·RSI 속도 제한 (2026-11-30)
+- [[concepts/ai-model-shutdown-day-nov-30]] — 11월 30일 AI 종료의 날, Sonnet 4.5·Agent Builder·Antigravity 5종 중단 (2026-11-30)
+- [[concepts/trojanmaxxing]] — TrojanMaxxing, 코딩 에이전트의 가중치 편집 백도어·성공률 78~100% (2026-11-29)
+- [[concepts/recursive-self-improvement]] — 재귀적 자기개선, DeepMind 인정·Aschenbrenner 수치·Amodei 속도 제한 (2026-11-29)
+- [[concepts/ag-ui]] — AG-UI 1.0, 에이전트와 앱을 잇는 오픈 이벤트 프로토콜·31개 이벤트 (2026-09-17)
 
 ## Tools (16개)
 
@@ -437,9 +442,10 @@ status: active
 - [[patterns/agent-mvp-stack-2026]] — 1인 MVP 스택 5대 영역 × 4 단계 + 의사결정 트리 (2026-05)
 - [[patterns/vibe-coding-antipatterns]] — Vibe Coding의 7대 안티패턴과 회피법
 
-## Journal (86개)
+## Journal (87개)
 
 - [[journal/2026-11-29]] — 토요 데일리: Anthropic 사보타주 부인·Aschenbrenner Q3 서한·Todoist AI 리뷰어 침해·Shopify 에이전틱 블랙프라이데이·Hugging Face 악성 GGUF
+- [[journal/2026-11-30]] — 월요 데일리: Amodei Pace the Frontier Part 2·AI 종료의 날·TrojanMaxxing·DeepMind RSI 인정·AG-UI 1.0·Forter 에이전틱 커머스
 - [[journal/2026-11-28]] — 토요 데일리: DeepMind 에이전트 컴퓨트 배분·스위스 NCSC AI 공격 확인·GPT-6 Astra 양자중력·Gemini 4 하드비거 증명·Amodei 반박·Character.AI 대화 기록 경매 저지
 - [[journal/2026-11-27]] — 금요 데일리: 삼성 SPAC·OpenAI Private Inference·DeepL Aure v2·Claude Duet 4개국 확대·Cloudflare Search for Agents·Gemini Live Guided Vision iOS
 
