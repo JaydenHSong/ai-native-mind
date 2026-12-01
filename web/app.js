@@ -529,6 +529,23 @@ function renderHomePlaceholder() {
     </li>`).join("");
 }
 
+// 화살표 키 이동 (2026-12-01): 긴 목록의 Tab 정류장을 줄이는 roving tabindex.
+// 목록 안에서 화살표 키로만 이동하고, Tab은 목록당 한 번만 멈춘다.
+// items는 같은 목록의 포커스 가능 항목 배열, current는 현재 항목이다.
+function moveRovingFocus(items, current, direction) {
+  const idx = items.indexOf(current);
+  if (idx === -1 || items.length === 0) return;
+  let next = direction === "home" ? 0
+    : direction === "end" ? items.length - 1
+    : idx + direction;
+  if (next < 0) next = 0;
+  if (next >= items.length) next = items.length - 1;
+  if (next === idx) return;
+  items[idx].setAttribute("tabindex", "-1");
+  items[next].setAttribute("tabindex", "0");
+  items[next].focus();
+}
+
 // 왼쪽 문서 사이드바 리스트 렌더링
 function renderDocumentList(data) {
   const listElement = document.getElementById("document-list");
@@ -541,7 +558,10 @@ function renderDocumentList(data) {
     return;
   }
 
-  data.forEach(doc => {
+  // 화살표 키 이동 (2026-12-01): Tab 정류장은 목록당 하나만 둔다.
+  // 열린 문서가 있으면 그 항목이, 없으면 첫 항목이 Tab 정류장이다.
+  const rovingStart = data.findIndex(d => currentDoc && currentDoc.id === d.id);
+  data.forEach((doc, index) => {
     const li = document.createElement("li");
     li.className = `doc-item ${currentDoc && currentDoc.id === doc.id ? 'active' : ''}`;
     li.setAttribute("data-id", doc.id);
@@ -549,7 +569,7 @@ function renderDocumentList(data) {
     // 포커스 순서 점검 (2026-11-24): 목록 항목이 클릭 전용 <li>라 키보드로는 문서를
     // 열 수 없었다. 징검다리 돌·신간 카드와 같은 패턴으로 키보드 접근을 추가한다.
     li.setAttribute("role", "button");
-    li.setAttribute("tabindex", "0");
+    li.setAttribute("tabindex", index === (rovingStart === -1 ? 0 : rovingStart) ? "0" : "-1");
     
     // 3단계: 본문/요약 매칭 시 스니펫 + 하이라이트
     let snippetHTML = "";
@@ -573,6 +593,10 @@ function renderDocumentList(data) {
       if (e.key === "Enter" || e.key === " ") {
         e.preventDefault();
         window.location.hash = doc.id;
+      } else if (e.key === "ArrowDown" || e.key === "ArrowUp" || e.key === "Home" || e.key === "End") {
+        e.preventDefault();
+        const items = Array.from(listElement.querySelectorAll(".doc-item"));
+        moveRovingFocus(items, li, e.key === "ArrowDown" ? 1 : e.key === "ArrowUp" ? -1 : e.key === "Home" ? "home" : "end");
       }
     });
     listElement.appendChild(li);
@@ -619,10 +643,11 @@ function renderLibraryIndex() {
     `;
 
     // 클릭 이벤트 바인딩
-    card.querySelectorAll(".lib-page-item").forEach(item => {
+    card.querySelectorAll(".lib-page-item").forEach((item, index) => {
       // 포커스 순서 점검 (2026-11-24): 사이드바 목록과 같은 이유로 키보드 접근 추가.
       item.setAttribute("role", "button");
-      item.setAttribute("tabindex", "0");
+      // 화살표 키 이동 (2026-12-01): 서가별 목록도 Tab 정류장은 첫 항목 하나만 둔다.
+      item.setAttribute("tabindex", index === 0 ? "0" : "-1");
       const openDoc = () => {
         window.location.hash = item.getAttribute("data-id");
       };
@@ -631,6 +656,10 @@ function renderLibraryIndex() {
         if (e.key === "Enter" || e.key === " ") {
           e.preventDefault();
           openDoc();
+        } else if (e.key === "ArrowDown" || e.key === "ArrowUp" || e.key === "Home" || e.key === "End") {
+          e.preventDefault();
+          const items = Array.from(card.querySelectorAll(".lib-page-item"));
+          moveRovingFocus(items, item, e.key === "ArrowDown" ? 1 : e.key === "ArrowUp" ? -1 : e.key === "Home" ? "home" : "end");
         }
       });
     });
@@ -1013,14 +1042,23 @@ function loadDocument(doc, isFallback = false) {
   // 문서를 열면 읽은 기록에 남긴다 (리벰프 2단계: 실제 읽음 기반)
   markDocAsRead(doc.id);
   
-  // 사이드바 활성 아이템 강조
-  document.querySelectorAll(".doc-item").forEach(item => {
+  // 사이드바 활성 아이템 강조 + 화살표 키 이동 (2026-12-01): 열린 문서가 Tab 정류장.
+  // 열린 문서가 목록에 없으면(검색 필터 등) 첫 항목이 정류장이 된다.
+  const docItems = document.querySelectorAll(".doc-item");
+  let hasRovingStop = false;
+  docItems.forEach(item => {
     if (item.getAttribute("data-id") === doc.id) {
       item.classList.add("active");
+      item.setAttribute("tabindex", "0");
+      hasRovingStop = true;
     } else {
       item.classList.remove("active");
+      item.setAttribute("tabindex", "-1");
     }
   });
+  if (!hasRovingStop && docItems.length > 0) {
+    docItems[0].setAttribute("tabindex", "0");
+  }
 
   // 우측 리더 뷰 채우기
   const placeholder = document.getElementById("reading-placeholder");

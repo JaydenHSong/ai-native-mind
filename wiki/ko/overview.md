@@ -3,7 +3,7 @@ title: "Wiki Overview"
 category: meta
 tags: [overview, summary]
 created: 2026-04-06
-updated: 2026-11-30
+updated: 2026-12-01
 sources: []
 status: active
 ---
@@ -29,10 +29,16 @@ status: active
 
 ## 현재 상태
 
-- **총 페이지**: 476개
-- **카테고리**: concepts(341), tools(16), patterns(30), journal(87), comparisons(11), meta(4)
+- **총 페이지**: 481개
+- **카테고리**: concepts(345), tools(16), patterns(30), journal(88), comparisons(11), meta(4)
 - **시작일**: 2026-04-06
-- **최근 작업 (2026-11-30 데일리 ingest — 속도를 조절하는 주간: Amodei Pace the Frontier Part 2·AI 종료의 날·TrojanMaxxing·DeepMind RSI 인정·AG-UI 1.0·Forter 에이전틱 커머스)**:
+- **최근 작업 (2026-12-01 데일리 ingest — 속도를 조절하는 주간의 둘째 날: Claude 격자 암호 양자 공격·OpenAI 공유 안전 기준·Google 학습 옵트아웃 분리·NVIDIA 에이전트 인프라·AWS Quick Docs·Mistral Clipstral)**:
+  - raw 6건 수집 (격자 암호는 2차 보도 교차 확인, Lean 정리의 형식 명제와 논문 주장의 대응은 독자 판단에 맡김; OpenAI 제안은 수치·기한·집행책 없고 perplexity 수치는 내부 기준이라 외부 검증 불가; Google 옵트아웃은 향후 활동만 적용되고 기본값 미공개; NVIDIA 수치는 회사 발표 기준; AWS Quick Sheets·Slides는 2027년 1월 출시 전; Clipstral은 자사 측정·독립 검증 없음).
+  - 신규 4개: concepts/claude-lattice-crypto-quantum-attack (격자 암호 양자 공격·ML-KEM·ML-DSA 이론적 약점·실용 위협 없음·CIRG "galactic" — medium), concepts/openai-shared-safety-standards (초지능 상한·퍼플렉서티 임계값·9월 일시정지·Amodei안과 비교표 — medium), concepts/google-ai-training-opt-out (검색 기록 유지 + 학습 거부 분리·향후 활동만·기본값 미공개 — medium), concepts/nvidia-gtc-washington-agent-infrastructure (에이전트 스킬 60%·Vera 200배·OpenShell 확대·Groq 3 LPX 20배 — medium), journal/2026-12-01 (active).
+  - 보강 3개: patterns/agentic-commerce (12-01 AWS Quick Docs·Connect Resolutions 섹션 — 승인 한도가 통제 축으로 추가), concepts/vector-db-embeddings (12-01 Clipstral 섹션 — 멀티모달 임베딩 확장), concepts/amodei-pace-the-frontier-part-2 (11-30 후속 섹션 — OpenAI 대응 제안·입법안 vs 자발안).
+  - 모순 플래그: 'AI가 암호를 깼다' 헤드라인 vs '실용 위협 없음' 본문(점근적 결과와 실용적 공격의 간극); OpenAI '공유 기준' vs 수치 검증 불가; Google '더 세밀한 통제' vs 기본값 미공개 + 과거 데이터 4년 보관; NVIDIA 수치의 조건부 비교; Amodei 입법안 vs OpenAI 자발안의 강제력 간극.
+  - ko 위키 정제 완료. 총 476→481페이지.
+- **직전 작업 (2026-11-30 데일리 ingest — 속도를 조절하는 주간: Amodei Pace the Frontier Part 2·AI 종료의 날·TrojanMaxxing·DeepMind RSI 인정·AG-UI 1.0·Forter 에이전틱 커머스)**:
   - raw 6건 수집 (Amodei 에세이는 상세 요약 보도 기반 정리, 원문 인용은 요약본 전달을 따름, 연기된 모델명·규모·컴퓨트·'만족' 기준 미공개; 종료의 날은 2차 보도 교차 확인이나 벤더 공식 폐기 문서 직접 대조 없음; TrojanMaxxing은 arXiv 프리프린트 1건으로 독립 재현 없음; DeepMind RSI 발언은 인터뷰 기반이며 효과 분리 수치 없음; AG-UI 1.0 공개 시점이 9월 17일인지 9월 30일인지 출처마다 다름; Forter·Salesforce·Adobe·Shopify는 각기 다른 패널·정의라 수치 직접 비교 불가).
   - 신규 5개: concepts/amodei-pace-the-frontier-part-2 (사전학습 6주 연기·다섯 가지 입법 원칙·RSI 60~90일 대기 제안·14일 실험·18,000개 보안 이슈 — medium), concepts/ai-model-shutdown-day-nov-30 (Sonnet 4.5 은퇴·Agent Builder 종료·Antigravity 5종 제거·12월 1일·11일 후속 일정 — medium), concepts/trojanmaxxing (가중치 0.03% 미만 변경·성공률 78~100%·9~30달러 — medium), concepts/recursive-self-improvement (DeepMind 인정·Aschenbrenner 수치·Amodei 속도 제한·부분 vs 완전의 경계 — medium), concepts/ag-ui (31개 이벤트·8개 패밀리·MCP·A2A와 나란한 에이전트↔사용자 층 — medium), journal/2026-11-30 (active).
   - 보강 2개: patterns/agentic-commerce (11-30 Forter BFCM 섹션 — 에이전트 주문 115배·Muse 53%·프로토콜 주문 20%), concepts/aschenbrenner-q3-letter-ai-accelerating-ai-research (11-30 후속 섹션 — DeepMind 인정·Amodei 속도 제한으로 모순 플래그 업데이트).

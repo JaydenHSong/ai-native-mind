@@ -3,15 +3,15 @@ title: "Wiki Index"
 category: meta
 tags: [index, catalog]
 created: 2026-04-06
-updated: 2026-11-30
-total_pages: 476
+updated: 2026-12-01
+total_pages: 481
 sources: []
 status: active
 ---
 
 # ai-native-mind Wiki Index
 
-> 476 managed pages total | Last updated: 2026-11-30 (daily ingest: 6 AI news sources collected + ko/en wiki refinement) — most pages include a **Start here** block.
+> 481 managed pages total | Last updated: 2026-12-01 (daily ingest: 6 AI news sources collected + ko/en wiki refinement) — most pages include a **Start here** block.
 
 ## Start here
 
@@ -26,7 +26,7 @@ If you want to move through the wiki like a game, open [[campaign-map|Campaign M
 - **Practice (Chapters 3–5)**: [[concepts/ai-orchestration]], [[patterns/agent-planning-to-implementation]], [[patterns/agent-server-harness]]
 - **Endgame (Chapters 6–7)**: [[concepts/llm-evaluation]], [[concepts/gen-ai-observability]], [[patterns/git-ai-workflow]]
 
-## Concepts (341)
+## Concepts (345)
 
 ### Growth map & philosophy
 - [[concepts/ai-native-programmer]] — a developer who uses AI as teammates to achieve team-scale outcomes solo; growth map
@@ -382,6 +382,10 @@ If you want to move through the wiki like a game, open [[campaign-map|Campaign M
 - [[concepts/trojanmaxxing]] — TrojanMaxxing: a coding agent's weight-editing backdoor, 78–100% attack success (2026-11-29)
 - [[concepts/recursive-self-improvement]] — recursive self-improvement: DeepMind's acknowledgement, Aschenbrenner's figures, Amodei's speed limit (2026-11-29)
 - [[concepts/ag-ui]] — AG-UI 1.0: the open event protocol between agents and apps, 31 events (2026-09-17)
+- [[concepts/claude-lattice-crypto-quantum-attack]] — Claude's lattice-crypto quantum attack: a theoretical weakness in ML-KEM and ML-DSA, no practical threat (2026-11-30)
+- [[concepts/openai-shared-safety-standards]] — OpenAI's shared safety-standards proposal: a superintelligence ceiling, perplexity thresholds, a September training pause (2026-11-30)
+- [[concepts/google-ai-training-opt-out]] — Google splits its AI-training opt-out from Search history: keep history on, refuse training, future activity only (2026-11-30)
+- [[concepts/nvidia-gtc-washington-agent-infrastructure]] — NVIDIA at GTC Washington: agent skills up to 60% more accurate, Vera RTX PRO Server 200× faster, OpenShell expanded (2026-12-01)
 
 ## Tools (16)
 
@@ -442,8 +446,9 @@ If you want to move through the wiki like a game, open [[campaign-map|Campaign M
 - [[patterns/agent-mvp-stack-2026]] — solo MVP stack: 5 areas × 4 stages + decision tree (2026-05)
 - [[patterns/vibe-coding-antipatterns]] — seven major anti-patterns in vibe coding and how to avoid them
 
-## Journal (87)
+## Journal (88)
 
+- [[journal/2026-12-01]] — Tuesday daily: Claude's lattice-crypto quantum attack · OpenAI's shared safety standards · Google's training opt-out split · NVIDIA's agent infrastructure · AWS Quick Docs · Mistral Clipstral
 - [[journal/2026-11-29]] — Saturday daily: Anthropic's sabotage denial · Aschenbrenner's Q3 letter · Todoist's AI reviewer breach · Shopify's agentic Black Friday · Hugging Face's malicious GGUF models
 - [[journal/2026-11-30]] — Monday daily: Amodei's Pace the Frontier, Part 2 · AI shutdown day · TrojanMaxxing · DeepMind's RSI acknowledgement · AG-UI 1.0 · Forter's agentic commerce
 - [[journal/2026-11-28]] — Saturday daily: DeepMind's agent compute allocation · Switzerland's confirmed AI-agent attacks · GPT-6 Astra quantum gravity · Gemini 4's Hadwiger proof · Amodei's rebuttal · the Character.AI chat-record auction objection

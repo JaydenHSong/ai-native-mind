@@ -3,8 +3,9 @@ title: "Agentic Commerce"
 category: patterns
 tags: [agentic-commerce, shopping-agents, benchmarks, principal-agent, computer-use, steering, voice-agent, gemini, accessibility, stt, platform-blocks, yelp, delta]
 created: 2026-09-24
-updated: 2026-11-30
+updated: 2026-12-01
 sources:
+  - "raw/articles/2026-12-01-aws-reinvent-quick-docs-connect-resolutions.md"
   - "raw/articles/2026-09-24-agentic-commerce-benchmark-booking.md"
   - "raw/articles/2026-09-25-gemini-live-avatar-business-calling-suncatcher.md"
   - "raw/articles/2026-09-26-audioeye-agent-accessibility-study.md"
@@ -198,6 +199,18 @@ Forter가 11월 29일 Agentic BFCM 2026 실시간 데이터를 업데이트했�
 - 한계: Forter·Salesforce·Adobe·Shopify는 각기 다른 패널과 정의를 쓴다 — 수치를 직접 비교하면 안 된다. Bain 추산 '에이전트는 전 세계 전자상거래 주문의 약 0.2%'와 Forter의 '115배'도 같은 지표가 아니다(전자는 전 세계 점유율, 후자는 Forter 네트워크의 전년 대비 증가율). 모순이 아니라 지표 정의 차이다.
 - 상세: [[concepts/shopify-agentic-black-friday-3-3x]]
 
+## 2026-12-01 보강 — AWS Quick Docs·Connect Resolutions: 에이전트가 문서와 케이스를 직접 처리한다
+
+11월 30일 AWS re:Invent 개막일 발표 — 에이전트를 '답하는' 단계에서 '처리하는' 단계로 옮기는 묶음이다.
+
+- **Amazon Connect Resolutions**: 고객 서비스 케이스를 기록 조회·정책 확인·환불까지 에이전트가 이어서 처리한다. 승인 한도를 넘을 때만 사람이 개입한다.
+- **AWS Quick Docs·Sheets·Slides**: 문서·스프레드시트·프레젠테이션의 AI 네이티브 대안. 에이전트가 파일 안에서 정보를 업데이트하고, 댓글을 달고, 피드백에 답하고, 변경을 추적한다. Quick Docs는 12월 프리뷰, Quick Sheets·Slides는 2027년 1월.
+- **Salesforce × AWS**: AWS Quick용 Salesforce 플러그인(베타, AgentExchange 경유) — 고객 통화를 요약·이메일·Slack 업데이트·Salesforce 기록 업데이트로 바꾼다. 기존 Salesforce 권한 안에서 동작한다.
+- **Informatica**: Cloud Data Governance·Catalog·Master Data Management 서비스를 Bedrock AgentCore·AWS Agent Registry·AWS Quick에 headless MCP 서버로 제공, 11월 30일 기준 일반 제공(GA).
+- **상거래 수치**: Adobe 집계 — 사이버먼데이 미국 온라인 지출이 오후 5시 ET까지 87억 달러(전년 대비 +8.7%), AI 유입 트래픽 당일 +88% 전망, 종일 전망 152억~156억 달러. 11-30 Forter 섹션의 블랙프라이데이 AI 트래픽 +100%와 같은 흐름이다.
+- 이 페이지의 프레이밍으로 읽으면: (1) "에이전트가 누구 편인가"(스티어링)에 "에이전트에게 어디까지 바꿀 권한을 줄 것인가"(승인 한도)가 통제 축으로 추가됐다 — 11-18 보강의 Gemini Tasks 지출 한도($1,000·14일)와 같은 선이다. (2) 에이전트가 환불·CRM 기록·데이터 파이프라인을 '쓴다'는 점에서, Poppy(10/13 보강)의 신원·권한 레일이 없으면 기업은 "누가 바꿨는지" 모른 채 변경을 받는다. (3) 문서 안에서 일하는 에이전트는 9/25 보강의 "사업자에 직접 전화"와 짝 — 에이전트의 일터가 웹·전화에서 문서로 넓어졌다.
+- 한계: Adobe 수치는 집계사 기준, AWS 발표 수치는 회사 기준이다. Quick Sheets·Slides는 아직 출시 전(2027년 1월)이라 동작 방식은 발표 기준이다.
+
 ## 참고 소스
 
 - [Agentic commerce reality check: Booking Holdings says LLM traffic is 'significantly below 1%' of bookings](raw/articles/2026-09-24-agentic-commerce-benchmark-booking.md)
@@ -209,3 +222,4 @@ Forter가 11월 29일 Agentic BFCM 2026 실시간 데이터를 업데이트했�
 - [DataDome Q3 2026 AI 트래픽 보고서 — 250억 에이전트 요청·Muse 미신고 99.3% (DataDome 공식·PPC Land, 10/15)](raw/articles/2026-10-16-datadome-ai-traffic-q3-2026.md)
 - [플랫폼의 에이전트 차단 — Yelp·Delta·은행 (The Verge 10/17, mylistingo·techbuzz.ai·inshorts, 10/17–18)](raw/articles/2026-10-18-websites-block-ai-agents.md)
 - [에이전트 커머스, 주류로 — Gemini Tasks 무료화·전화·결제 + Klarna 어시스턴트 (Google, 11-17)](raw/articles/2026-11-18-agentic-commerce-gemini-tasks-klarna.md)
+- [AWS re:Invent 개막일 — Quick Docs·Connect Resolutions, 에이전트가 문서·케이스를 직접 처리 (11-30)](raw/articles/2026-12-01-aws-reinvent-quick-docs-connect-resolutions.md)

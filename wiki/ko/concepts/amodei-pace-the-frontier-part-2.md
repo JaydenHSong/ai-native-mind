@@ -3,14 +3,16 @@ title: "Amodei 'Pace the Frontier Part 2' — 차기 모델 사전학습 6주 �
 category: concepts
 tags: [amodei, anthropic, pace-the-frontier, recursive-self-improvement, ai-governance, pretraining]
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-01
 sources:
   - "raw/articles/2026-11-30-amodei-pace-the-frontier-part-2.md"
+  - "raw/articles/2026-12-01-openai-shared-safety-standards-superintelligence.md"
 related:
   - "[[concepts/amodei-axios-free-will-rebuttal]]"
   - "[[concepts/recursive-self-improvement]]"
   - "[[concepts/aschenbrenner-q3-letter-ai-accelerating-ai-research]]"
   - "[[concepts/deepmind-agents-compute-allocation]]"
+  - "[[concepts/openai-shared-safety-standards]]"
 status: draft
 confidence: medium
 ---
@@ -48,6 +50,15 @@ confidence: medium
 3. **가중치 보안이 프론티어 개발의 전제 조건이 됐다**: 제한 클러스터·의존성 축소·AI 보조 취약점 스윕이 "보너스 강화"가 아니라 "출시 전제"로 격상됐다. 모델을 호스팅·운영하는 쪽의 체크리스트로 그대로 쓸 수 있다.
 4. **안전 언어가 아니라 일정 비용으로 증명됐다**: 6주 연기는 말뿐인 안전 서사가 아니라 실제 스케줄 비용이다. IPO 직후라는 시점과 합쳐 읽으면, 안전 서사와 출시 속도의 간극을 재는 잣대가 된다.
 
+## 2026-11-30 후속 — OpenAI의 대응 제안: 같은 방향, 느슨한 강도
+
+Amodei 에세이 공개 몇 시간 뒤, OpenAI 공동창업자 Sam Altman·Greg Brockman이 입장문 'People must remain in control of the future'를 냈다. 방향은 같고 강도는 다르다.
+
+- **두 원칙**: (1) 초지능이 사람보다 얼마나 똑똑해질 수 있는지에 대한 진화하는 상한. (2) 능력 임계값을 넘기 전 충분한 안전장치 입증. 척도는 perplexity(모델 IQ 대용치), 첫 관문은 monitorability(감시 가능성)다.
+- **차이점**: Amodei가 의회 입법·60~90일 RSI 대기 의무·신설 기관의 차단 권한을 요구한 반면, OpenAI안은 자발적 업계 합의에 가깝고 수치·기한·집행책이 없다. Pachocki 본인도 perplexity는 랩 간 비교가 어렵다고 인정했다.
+- **공개된 사실**: OpenAI는 9월에 최상위 모델의 학습·평가를 안전·보안 작업 위해 일시정지했다고 밝혔다. Amodei의 6주 연기와 같은 '멈춤'의 공개 사례다.
+- 상세: [[concepts/openai-shared-safety-standards]]
+
 ## 모순 플래그 (긴장)
 
 - **'페이싱은 중단이 아니다' vs 실제 일정 비용**: Amodei는 중단을 지지하지 않는다고 하면서도, 사전학습 6주 연기와 100명 이상의 연구자 이동이라는 실질적 비용을 치렀다. 비판자들은 "6주는 상징적"이라고 하고, 지지자들은 "일정 비용을 치른 첫 사례"라고 본다. 어느 쪽인지는 1월에 연기가 풀리는지로 가려진다.
@@ -65,7 +76,9 @@ confidence: medium
 - [[concepts/recursive-self-improvement]] — RSI 속도 제한(60~90일·14일 대기)의 개념 축
 - [[concepts/aschenbrenner-q3-letter-ai-accelerating-ai-research]] — 2027년 3년치 진전 전망, 같은 주간의 반대쪽 주장
 - [[concepts/deepmind-agents-compute-allocation]] — DeepMind의 RSI 선 긋기, Amodei와 같은 방향의 다른 표현
+- [[concepts/openai-shared-safety-standards]] — 같은 날 나온 OpenAI의 대응 제안, 입법안 vs 자발안 비교
 
 ## 참고 소스
 
 - [Amodei 'Pace the Frontier Part 2' — 차기 모델 사전학습 6주 연기, RSI 14일 대기 (11-30)](raw/articles/2026-11-30-amodei-pace-the-frontier-part-2.md)
+- [OpenAI 'People must remain in control' — 초지능 공유 안전 기준 제안, 9월 학습 일시정지 공개 (11-30)](raw/articles/2026-12-01-openai-shared-safety-standards-superintelligence.md)

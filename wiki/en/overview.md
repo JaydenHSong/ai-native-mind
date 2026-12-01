@@ -3,7 +3,7 @@ title: "Wiki Overview"
 category: meta
 tags: [overview, summary]
 created: 2026-04-06
-updated: 2026-11-30
+updated: 2026-12-01
 sources: []
 status: active
 ---
@@ -29,10 +29,16 @@ This page is a **table of contents and learning map** for the wiki. The links be
 
 ## Current state
 
-- **Total pages**: 476
-- **Categories**: concepts(341), tools(16), patterns(30), journal(87), comparisons(11), meta(4)
+- **Total pages**: 481
+- **Categories**: concepts(345), tools(16), patterns(30), journal(88), comparisons(11), meta(4)
 - **Start date**: 2026-04-06
-- **Latest work (2026-11-30 daily ingest — a week of pacing the speed: Amodei's Pace the Frontier, Part 2, AI shutdown day, TrojanMaxxing, DeepMind's RSI acknowledgement, AG-UI 1.0, and Forter's agentic commerce)**:
+- **Latest work (2026-12-01 daily ingest — day two of the 'pacing the speed' week: Claude's lattice-crypto quantum attack, OpenAI's shared safety standards, Google's training opt-out split, NVIDIA's agent infrastructure, AWS Quick Docs, and Mistral Clipstral)**:
+  - 6 raw sources collected (the lattice attack is organised from cross-checked secondary reports, and how faithfully the Lean theorems' formal statements match the papers' claims is left to readers to judge; OpenAI's proposal has no numbers, timelines, or enforcement, and its perplexity figures come from the internal codebase and cannot be verified externally; Google's opt-out applies to future activity only and its default is undisclosed; NVIDIA's figures are company-reported; AWS Quick Sheets and Slides are pre-release until January 2027; Clipstral is vendor-measured with no independent verification).
+  - 4 new: concepts/claude-lattice-crypto-quantum-attack (lattice-crypto quantum attack, theoretical weakness in ML-KEM/ML-DSA, no practical threat, CIRG's "galactic" — medium), concepts/openai-shared-safety-standards (superintelligence ceiling, perplexity thresholds, September pause, comparison table with Amodei's proposal — medium), concepts/google-ai-training-opt-out (history kept on plus training refused, future activity only, default undisclosed — medium), concepts/nvidia-gtc-washington-agent-infrastructure (agent skills 60%, Vera 200×, OpenShell expanded, Groq 3 LPX 20× — medium), journal/2026-12-01 (active).
+  - 3 reinforced: patterns/agentic-commerce (December 1 AWS Quick Docs and Connect Resolutions section — approval limits added as a control axis), concepts/vector-db-embeddings (December 1 Clipstral section — multimodal embedding expansion), concepts/amodei-pace-the-frontier-part-2 (November 30 follow-up section — OpenAI's answer, legislation vs voluntary agreement).
+  - Contradiction flags: 'AI broke the encryption' headlines vs 'no practical threat' in the body (the gap between asymptotic results and practical attacks); OpenAI's 'shared standards' vs unverifiable numbers; Google's 'more granular control' vs an undisclosed default plus four-year retention of past data; NVIDIA's figures as conditional comparisons; Amodei's legislative proposal vs OpenAI's voluntary one and the enforceability gap.
+  - EN sync complete. 476→481 pages.
+- **Previous work (2026-11-30 daily ingest — a week of pacing the speed: Amodei's Pace the Frontier, Part 2, AI shutdown day, TrojanMaxxing, DeepMind's RSI acknowledgement, AG-UI 1.0, and Forter's agentic commerce)**:
   - 6 raw sources collected (the Amodei essay is organised from a detailed summary report, its original text not read directly, and the delayed model's name, scale, compute, and 'satisfactory' bar are undisclosed; shutdown day is cross-verified across secondary reports but not checked directly against vendor deprecation documentation; TrojanMaxxing is a single arXiv preprint with no independent reproduction; the DeepMind RSI remarks rest on an interview with no figures separating the effect; AG-UI's 1.0 date is September 17 in some sources and September 30 in others; Forter, Salesforce, Adobe, and Shopify use different panels and definitions, so their figures cannot be compared directly).
   - 5 new: concepts/amodei-pace-the-frontier-part-2 (six-week pretraining delay, five legislative principles, a 60-to-90-day RSI wait proposal, the 14-day experiment, 18,000+ security issues — medium), concepts/ai-model-shutdown-day-nov-30 (Sonnet 4.5 retires, Agent Builder shuts down, five Antigravity models removed, the December 1 and 11 follow-up dates — medium), concepts/trojanmaxxing (under 0.03% of weights changed, 78–100% attack success, $9–30 — medium), concepts/recursive-self-improvement (DeepMind's acknowledgement, Aschenbrenner's figures, Amodei's speed limit, the partial-vs-full boundary — medium), concepts/ag-ui (31 events, eight families, the agent-to-user layer alongside MCP and A2A — medium), journal/2026-11-30 (active).
   - 2 reinforced: patterns/agentic-commerce (November 30 Forter BFCM section — agent orders 115×, Muse 53%, protocol orders 20%), concepts/aschenbrenner-q3-letter-ai-accelerating-ai-research (November 30 follow-up section — the contradiction flag updated with DeepMind's acknowledgement and Amodei's speed limit).

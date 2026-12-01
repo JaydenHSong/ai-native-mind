@@ -3,14 +3,16 @@ title: "Amodei's 'Pace the Frontier, Part 2' — six-week pretraining delay and 
 category: concepts
 tags: [amodei, anthropic, pace-the-frontier, recursive-self-improvement, ai-governance, pretraining]
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-01
 sources:
   - "raw/articles/2026-11-30-amodei-pace-the-frontier-part-2.md"
+  - "raw/articles/2026-12-01-openai-shared-safety-standards-superintelligence.md"
 related:
   - "[[concepts/amodei-axios-free-will-rebuttal]]"
   - "[[concepts/recursive-self-improvement]]"
   - "[[concepts/aschenbrenner-q3-letter-ai-accelerating-ai-research]]"
   - "[[concepts/deepmind-agents-compute-allocation]]"
+  - "[[concepts/openai-shared-safety-standards]]"
 status: draft
 confidence: medium
 ---
@@ -48,6 +50,15 @@ On 2026-11-30, Anthropic CEO Dario Amodei published 'We Must Pace the Frontier, 
 3. **Weight security became a precondition for frontier development**: restricted clusters, dependency reduction, and AI-driven vulnerability sweeps are now pre-release requirements, not bonus hardening. The checklist transfers directly to anyone hosting or operating models.
 4. **Safety is proven with schedule cost, not just language**: a six-week delay is a real schedule cost, not a press-release metaphor. Read together with the post-IPO timing, it becomes a yardstick for the gap between safety language and shipping speed.
 
+## 2026-11-30 follow-up — OpenAI's answer: the same direction, looser strength
+
+Hours after Amodei's essay, OpenAI co-founders Sam Altman and Greg Brockman published 'People must remain in control of the future.' Same direction, different strength.
+
+- **Two principles**: (1) an evolving ceiling on how smart superintelligence becomes relative to people. (2) Proof of adequate safeguards before crossing a capability threshold. The yardstick is perplexity (a proxy for model IQ), and the first gate is monitorability.
+- **The difference**: where Amodei called for legislation in Congress, a mandatory 60-to-90-day RSI wait, and a new agency with blocking powers, OpenAI's proposal is close to voluntary industry agreement, with no numbers, timelines, or enforcement. Pachocki himself concedes that perplexity is hard to compare across labs.
+- **A disclosed fact**: OpenAI said it paused training and evaluation of its most capable models in September for safety and security work — another public case of 'pausing,' alongside Amodei's six-week delay.
+- Details: [[concepts/openai-shared-safety-standards]]
+
 ## Contradiction flag (tension)
 
 - **'Pacing is not pausing' vs the real schedule cost**: Amodei says he does not support halting AI, yet paid a real cost — a six-week pretraining delay and the move of 100+ researchers. Critics call six weeks symbolic; supporters call it the first case of paying a schedule cost. Which it is will be settled by whether the delay lifts in January.
@@ -65,7 +76,9 @@ On 2026-11-30, Anthropic CEO Dario Amodei published 'We Must Pace the Frontier, 
 - [[concepts/recursive-self-improvement]] — the concept axis for the RSI speed limit (60–90 days, 14-day wait)
 - [[concepts/aschenbrenner-q3-letter-ai-accelerating-ai-research]] — the 2027 three-years-of-progress forecast, the opposite claim from the same week
 - [[concepts/deepmind-agents-compute-allocation]] — DeepMind's line on RSI, the same direction in different words
+- [[concepts/openai-shared-safety-standards]] — OpenAI's answer from the same day, legislation vs voluntary agreement compared
 
 ## Sources
 
 - [Amodei's 'Pace the Frontier, Part 2' — six-week pretraining delay, 14-day RSI wait (Nov 30)](raw/articles/2026-11-30-amodei-pace-the-frontier-part-2.md)
+- [OpenAI's 'People must remain in control' — a shared safety-standards proposal for superintelligence, and a September training pause disclosed (Nov 30)](raw/articles/2026-12-01-openai-shared-safety-standards-superintelligence.md)

@@ -3,8 +3,9 @@ title: "Vector Database & Embeddings"
 category: concepts
 tags: [vector-db, embeddings, rag, pinecone, pgvector, chroma]
 created: 2026-04-09
-updated: 2026-04-11
+updated: 2026-12-01
 sources:
+  - "raw/articles/2026-12-01-mistral-clipstral-multimodal-embed.md"
   - "raw/notes/2026-04-09-vector-db-embeddings.md"
 related:
   - "[[concepts/rag]]"
@@ -77,6 +78,16 @@ Scaling Phase          → Pinecone or Qdrant Cloud
 | **Voyage AI** | `voyage-3` | Optimized for structured code and technical documents |
 | **Local** | `BGE`, `sentence-transformers` | Free, private, offline execution |
 
+## 2026-12-01 update — Mistral Clipstral: from text-only to multimodal retrieval
+
+On November 30, Mistral AI released Mistral Multimodal Embed, aka Clipstral — a 1.24B-parameter open-weight dual encoder that puts images, short video clips, and multilingual text into one shared embedding space.
+
+- **Architecture**: a 409M vision transformer + a 50M spatio-temporal encoder for video + a 783M text encoder. A contrastive dual encoder that converts every input into a 1,024-dimensional vector. Images are processed at native resolution and aspect ratio, video as 16 uniformly sampled frames, text of any length.
+- **Performance (vendor-measured)**: Mistral claims the strongest image and video retrieval among open-weight multimodal models up to 4B parameters, compared against 14 open encoders on 37 benchmarks. Image retrieval R@1 80.2, video retrieval R@1 64.0, image classification top-1 79.2, video classification top-1 57.0. A 1.4–2.7 point retrieval lead over Qwen3-VL-Embedding-2B (2.13B), slightly behind on video classification. XM3600 R@1 59.7 across 36 languages.
+- **Deployment**: Apache 2.0 licence, weights and inference code on Hugging Face. Runs on a single NVIDIA H100 or H200, so on-premises or VPC deployment is possible. Domain-specific fine-tuning is offered through Mistral Forge.
+- **Connection to this page**: as embeddings widen from text to images and video, the "search" layer of RAG becomes multimodal too. Building a search system over photo and video material with text queries gains a new option next to text embedding models.
+- **Limits**: all figures are Mistral's own measurements with no independent verification. Training datasets are undisclosed. The model card is Public Preview, with no API endpoint, pricing, or rate limits yet.
+
 ## RAG Pipeline Overview
 
 ```
@@ -111,3 +122,4 @@ Scaling Phase          → Pinecone or Qdrant Cloud
 - [Vector DB Curation Research Notes](raw/notes/2026-04-09-vector-db-embeddings.md)
 - [Vector DB Comparison 2026 (Encore)](https://encore.dev/articles/best-vector-databases)
 - [pgvector vs. Pinecone Performance Review (Encore)](https://encore.dev/articles/pgvector-vs-pinecone)
+- [Mistral Clipstral — images, video, and multilingual text in one embedding space, 1.24B open weights (Nov 30)](raw/articles/2026-12-01-mistral-clipstral-multimodal-embed.md)

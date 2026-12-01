@@ -3,15 +3,15 @@ title: "Wiki Index"
 category: meta
 tags: [index, catalog]
 created: 2026-04-06
-updated: 2026-11-30
-total_pages: 476
+updated: 2026-12-01
+total_pages: 481
 sources: []
 status: active
 ---
 
 # ai-native-mind Wiki Index
 
-> 전체 476개 페이지 | 최종 업데이트: 2026-11-30 (데일리 ingest: AI 뉴스 6건 수집 + ko 위키 정제) — 대부분 페이지에 **쉽게 읽기** 블록 있음
+> 전체 481개 페이지 | 최종 업데이트: 2026-12-01 (데일리 ingest: AI 뉴스 6건 수집 + ko 위키 정제) — 대부분 페이지에 **쉽게 읽기** 블록 있음
 
 ## 쉽게 읽기
 
@@ -26,7 +26,7 @@ status: active
 - **실전(Chapter 3~5)**: [[concepts/ai-orchestration]], [[patterns/agent-planning-to-implementation]], [[patterns/agent-server-harness]]
 - **엔드게임(Chapter 6~7)**: [[concepts/llm-evaluation]], [[concepts/gen-ai-observability]], [[patterns/git-ai-workflow]]
 
-## Concepts (341개)
+## Concepts (345개)
 
 ### 성장 맵 & 철학
 - [[concepts/ai-native-programmer]] — AI를 팀원으로 활용하여 1인이 팀 규모 결과를 내는 개발자, 성장 맵
@@ -382,6 +382,10 @@ status: active
 - [[concepts/trojanmaxxing]] — TrojanMaxxing, 코딩 에이전트의 가중치 편집 백도어·성공률 78~100% (2026-11-29)
 - [[concepts/recursive-self-improvement]] — 재귀적 자기개선, DeepMind 인정·Aschenbrenner 수치·Amodei 속도 제한 (2026-11-29)
 - [[concepts/ag-ui]] — AG-UI 1.0, 에이전트와 앱을 잇는 오픈 이벤트 프로토콜·31개 이벤트 (2026-09-17)
+- [[concepts/claude-lattice-crypto-quantum-attack]] — Claude가 찾은 격자 암호 양자 공격, ML-KEM·ML-DSA 이론적 약점·실용 위협 없음 (2026-11-30)
+- [[concepts/openai-shared-safety-standards]] — OpenAI 공유 안전 기준 제안, 초지능 상한·퍼플렉서티 임계값·9월 학습 일시정지 (2026-11-30)
+- [[concepts/google-ai-training-opt-out]] — Google AI 학습 옵트아웃 분리, 검색 기록 켠 채 학습 거부·향후 활동만 (2026-11-30)
+- [[concepts/nvidia-gtc-washington-agent-infrastructure]] — NVIDIA GTC Washington, 에이전트 스킬 60% 향상·Vera RTX PRO 200배·OpenShell 확대 (2026-12-01)
 
 ## Tools (16개)
 
@@ -442,8 +446,9 @@ status: active
 - [[patterns/agent-mvp-stack-2026]] — 1인 MVP 스택 5대 영역 × 4 단계 + 의사결정 트리 (2026-05)
 - [[patterns/vibe-coding-antipatterns]] — Vibe Coding의 7대 안티패턴과 회피법
 
-## Journal (87개)
+## Journal (88개)
 
+- [[journal/2026-12-01]] — 화요 데일리: Claude 격자 암호 양자 공격·OpenAI 공유 안전 기준·Google 학습 옵트아웃 분리·NVIDIA 에이전트 인프라·AWS Quick Docs·Mistral Clipstral
 - [[journal/2026-11-29]] — 토요 데일리: Anthropic 사보타주 부인·Aschenbrenner Q3 서한·Todoist AI 리뷰어 침해·Shopify 에이전틱 블랙프라이데이·Hugging Face 악성 GGUF
 - [[journal/2026-11-30]] — 월요 데일리: Amodei Pace the Frontier Part 2·AI 종료의 날·TrojanMaxxing·DeepMind RSI 인정·AG-UI 1.0·Forter 에이전틱 커머스
 - [[journal/2026-11-28]] — 토요 데일리: DeepMind 에이전트 컴퓨트 배분·스위스 NCSC AI 공격 확인·GPT-6 Astra 양자중력·Gemini 4 하드비거 증명·Amodei 반박·Character.AI 대화 기록 경매 저지

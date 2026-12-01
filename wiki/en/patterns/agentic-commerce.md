@@ -3,8 +3,9 @@ title: "Agentic Commerce"
 category: patterns
 tags: [agentic-commerce, shopping-agents, benchmarks, principal-agent, computer-use, steering, voice-agent, gemini, accessibility, stt, platform-blocks, yelp, delta]
 created: 2026-09-24
-updated: 2026-11-30
+updated: 2026-12-01
 sources:
+  - "raw/articles/2026-12-01-aws-reinvent-quick-docs-connect-resolutions.md"
   - "raw/articles/2026-09-24-agentic-commerce-benchmark-booking.md"
   - "raw/articles/2026-09-25-gemini-live-avatar-business-calling-suncatcher.md"
   - "raw/articles/2026-09-26-audioeye-agent-accessibility-study.md"
@@ -176,6 +177,18 @@ Forter updated its live Agentic BFCM 2026 data on November 29. For the first tim
 - Limits: Forter, Salesforce, Adobe, and Shopify use different panels and definitions — the figures cannot be compared directly. Bain's estimate that agents are about 0.2% of global e-commerce orders is not in conflict with Forter's 115× — the first is global share, the second is year-over-year growth on Forter's network. A difference in metric definitions, not a contradiction.
 - Details: [[concepts/shopify-agentic-black-friday-3-3x]]
 
+## 2026-12-01 update — AWS Quick Docs and Connect Resolutions: agents that handle documents and cases directly
+
+On November 30, the opening day of AWS re:Invent, Amazon announced a bundle that moves agents from 'answering' to 'handling.' Agents work inside documents, carry customer cases through to resolution, and write to CRM records. The shared question is how much an agent is allowed to change.
+
+- **Amazon Connect Resolutions**: carries a service case through record lookups, policy checks, and refunds, bringing in a person only above an approval limit.
+- **AWS Quick Docs, Sheets, and Slides**: AI-native alternatives to documents, spreadsheets, and presentation tools. Agents update information, leave comments, respond to feedback, and make tracked changes directly inside files. Quick Docs enters preview in December, followed by Quick Sheets and Quick Slides in January 2027.
+- **Salesforce × AWS**: a Salesforce plugin for AWS Quick (beta, via AgentExchange) turns a customer call into a summary, an email, a Slack update, and a Salesforce record update — within existing Salesforce permissions.
+- **Informatica**: its Cloud Data Governance and Catalog and Master Data Management services are now available to Bedrock AgentCore, AWS Agent Registry, and AWS Quick through headless MCP servers, generally available as of November 30.
+- **Commerce figures**: Adobe's data put US Cyber Monday online spending at $8.7 billion through 5 p.m. ET (+8.7% year over year), with AI-referred traffic forecast to rise 88% for the day and a full-day forecast of $15.2–15.6 billion — the same current as the +100% Black Friday AI traffic in the November 30 Forter section.
+- Read through this page's framing: (1) "whose side is the agent on" (steering) gains a control axis — "how much may the agent change" (approval limits) — on the same line as Gemini Tasks' $1,000 spending limit from the November 18 update. (2) Agents now 'write' refunds, CRM records, and data pipelines, so without Poppy's identity-and-permissions rails (10/13 update), businesses accept changes without knowing who made them. (3) The agent's workplace widens from web and phone to documents, pairing with the 9/25 update's "calling businesses directly."
+- Limits: Adobe's figures are vendor-aggregated, AWS's are company-reported. Quick Sheets and Slides are not yet released (January 2027), so their behaviour is described from the announcement.
+
 ## Sources
 
 - [Agentic commerce reality check: Booking Holdings says LLM traffic is 'significantly below 1%' of bookings](raw/articles/2026-09-24-agentic-commerce-benchmark-booking.md)
@@ -187,3 +200,4 @@ Forter updated its live Agentic BFCM 2026 data on November 29. For the first tim
 - [DataDome Q3 2026 AI traffic report — 25B agent requests, Muse 99.3% unidentified (DataDome official, PPC Land, 10/15)](raw/articles/2026-10-16-datadome-ai-traffic-q3-2026.md)
 - [Platforms blocking AI agents — Yelp, Delta, banks (The Verge 10/17, mylistingo/techbuzz.ai/Inshorts, 10/17–18)](raw/articles/2026-10-18-websites-block-ai-agents.md)
 - [Agentic commerce goes mainstream — Gemini Tasks free with calling and payments, plus Klarna's assistant (Google, 11-17)](raw/articles/2026-11-18-agentic-commerce-gemini-tasks-klarna.md)
+- [AWS re:Invent opening day — Quick Docs and Connect Resolutions, agents handling documents and cases directly (Nov 30)](raw/articles/2026-12-01-aws-reinvent-quick-docs-connect-resolutions.md)
