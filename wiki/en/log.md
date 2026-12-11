@@ -3,7 +3,7 @@ title: "Wiki Log"
 category: meta
 tags: [log, history]
 created: 2026-04-06
-updated: 2026-12-01
+updated: 2026-12-11
 sources: []
 status: active
 ---
@@ -19,6 +19,25 @@ This page records only **what changed** by date. For concept explanations, see t
 - World-map hub: [[campaign-map|Campaign Map]]
 - Navigation guide: [[overview|Overview]]
 - Full catalog: [[index|Index]]
+
+## [2026-12-11] ingest | Daily AI news scrape — 6 raw sources + ko refinement + en sync
+
+- **Raw collected** (raw/articles/, 6):
+  - `raw/articles/2026-12-11-anthropic-claude-duet-ga.md`
+  - `raw/articles/2026-12-11-google-gemini-enterprise-multimodel-routing.md`
+  - `raw/articles/2026-12-11-anthropic-openai-crypto-weakness-pqc-policy.md`
+  - `raw/articles/2026-12-11-meta-muse-ember-1-1-agent-worker.md`
+  - `raw/articles/2026-12-11-google-gemini-transcribe-1.md`
+  - `raw/articles/2026-12-11-assay-harness-evolution-testing.md`
+- **Pages created (ko+en)**: 6 concepts + journal 2026-12-11
+  - `concepts/anthropic-claude-duet-ga.md`
+  - `concepts/google-gemini-enterprise-multimodel-routing.md`
+  - `concepts/anthropic-openai-crypto-weakness-pqc-policy.md`
+  - `concepts/meta-muse-ember-1-1-agent-worker.md`
+  - `concepts/google-gemini-transcribe-1.md`
+  - `concepts/assay-harness-evolution-testing.md`
+- **Pages updated**: `index.md` (ko/en), `log.md` (ko/en)
+- **Notes**: Claude Duet GA (standing permissions), Gemini Enterprise multi-model opening (smart routing, minis), Anthropic–OpenAI crypto weakness disclosure and the Claude cryptanalysis ban (flagged as separate from the Dec 1 lattice papers), Meta Muse Ember 1.1 price cut of 30%, Gemini Transcribe 1 at about $0.19/hour, and the ASSAY harness-testing paper (arXiv:2612.17171). No AI newsletters in Gmail in the last 24 hours (one unrelated Cyberpunk newsletter only). Remaining translation gaps: none (all 7 new pages created in both languages).
 
 ## [2026-12-01] ingest | Daily AI news scrape — 6 raw sources + ko wiki refinement + EN sync
 

@@ -3,8 +3,8 @@ title: "Wiki Index"
 category: meta
 tags: [index, catalog]
 created: 2026-04-06
-updated: 2026-12-01
-total_pages: 481
+updated: 2026-12-11
+total_pages: 488
 sources: []
 status: active
 ---
@@ -26,7 +26,16 @@ If you want to move through the wiki like a game, open [[campaign-map|Campaign M
 - **Practice (Chapters 3–5)**: [[concepts/ai-orchestration]], [[patterns/agent-planning-to-implementation]], [[patterns/agent-server-harness]]
 - **Endgame (Chapters 6–7)**: [[concepts/llm-evaluation]], [[concepts/gen-ai-observability]], [[patterns/git-ai-workflow]]
 
-## Concepts (345)
+## Concepts
+
+### 2026-12-11 daily ingest
+- [[concepts/anthropic-claude-duet-ga]] — Claude Duet GA — A Proactive Work Agent with Standing Permissions (2026-12-11)
+- [[concepts/google-gemini-enterprise-multimodel-routing]] — Gemini Enterprise Opens to Rival Models — Smart Routing and Minis (2026-12-11)
+- [[concepts/anthropic-openai-crypto-weakness-pqc-policy]] — Crypto Weakness Disclosure and the Claude Cryptanalysis Ban (2026-12-11)
+- [[concepts/meta-muse-ember-1-1-agent-worker]] — Muse Ember 1.1 — The Worker-Model Price War Begins (2026-12-11)
+- [[concepts/google-gemini-transcribe-1]] — Gemini Transcribe 1 — Transcription at Default-On Prices (2026-12-11)
+- [[concepts/assay-harness-evolution-testing]] — ASSAY — Testing Harness Edits Where the Agent Fails (2026-12-11)
+- [[journal/2026-12-11]] — 2026-12-11 Learning Journal (345)
 
 ### Growth map & philosophy
 - [[concepts/ai-native-programmer]] — a developer who uses AI as teammates to achieve team-scale outcomes solo; growth map

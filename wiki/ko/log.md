@@ -3,7 +3,7 @@ title: "Wiki Log"
 category: meta
 tags: [log, history]
 created: 2026-04-06
-updated: 2026-12-01
+updated: 2026-12-11
 sources: []
 status: active
 ---
@@ -19,6 +19,25 @@ status: active
 - 월드맵 허브: [[campaign-map|Campaign Map]]
 - 진행 가이드: [[overview|Overview]]
 - 전체 도감: [[index|Index]]
+
+## [2026-12-11] ingest | 데일리 AI 뉴스 스크랩 — raw 6건 + ko 위키 정제 + en 동기화
+
+- **Raw collected** (raw/articles/, 6건):
+  - `raw/articles/2026-12-11-anthropic-claude-duet-ga.md`
+  - `raw/articles/2026-12-11-google-gemini-enterprise-multimodel-routing.md`
+  - `raw/articles/2026-12-11-anthropic-openai-crypto-weakness-pqc-policy.md`
+  - `raw/articles/2026-12-11-meta-muse-ember-1-1-agent-worker.md`
+  - `raw/articles/2026-12-11-google-gemini-transcribe-1.md`
+  - `raw/articles/2026-12-11-assay-harness-evolution-testing.md`
+- **Pages created (ko+en)**: concepts 6개 + journal 2026-12-11
+  - `concepts/anthropic-claude-duet-ga.md`
+  - `concepts/google-gemini-enterprise-multimodel-routing.md`
+  - `concepts/anthropic-openai-crypto-weakness-pqc-policy.md`
+  - `concepts/meta-muse-ember-1-1-agent-worker.md`
+  - `concepts/google-gemini-transcribe-1.md`
+  - `concepts/assay-harness-evolution-testing.md`
+- **Pages updated**: `index.md` (ko/en), `log.md` (ko/en)
+- **Notes**: Claude Duet 정식 출시(상시 권한), Gemini Enterprise 멀티모델 개방(smart routing·minis), Anthropic·OpenAI 암호 취약점 공동 공개와 Claude 암호해독 금지(12-01 격자 논문과 별개 사건으로 플래그), Meta Muse Ember 1.1 30% 인하, Gemini Transcribe 1 시간당 약 $0.19, ASSAY 하네스 검증 논문(arXiv:2612.17171). Gmail 최근 24시간 내 AI 뉴스레터 없음(관련 없는 Cyberpunk Newsletter 1건만). 남은 번역 공백: 없음 (신규 7개 페이지 ko/en 동시 생성).
 
 ## [2026-12-01] ingest | 데일리 AI 뉴스 스크랩 — raw 6건 + ko 위키 정제
 

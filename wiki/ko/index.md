@@ -3,8 +3,8 @@ title: "Wiki Index"
 category: meta
 tags: [index, catalog]
 created: 2026-04-06
-updated: 2026-12-01
-total_pages: 481
+updated: 2026-12-11
+total_pages: 488
 sources: []
 status: active
 ---
@@ -26,7 +26,16 @@ status: active
 - **실전(Chapter 3~5)**: [[concepts/ai-orchestration]], [[patterns/agent-planning-to-implementation]], [[patterns/agent-server-harness]]
 - **엔드게임(Chapter 6~7)**: [[concepts/llm-evaluation]], [[concepts/gen-ai-observability]], [[patterns/git-ai-workflow]]
 
-## Concepts (345개)
+## Concepts
+
+### 2026-12-11 데일리 ingest
+- [[concepts/anthropic-claude-duet-ga]] — Claude Duet 정식 출시 — 상시 권한을 가진 능동형 업무 에이전트 (2026-12-11)
+- [[concepts/google-gemini-enterprise-multimodel-routing]] — Gemini Enterprise 멀티모델 개방 — 에이전트가 모델을 고르는 시대 (2026-12-11)
+- [[concepts/anthropic-openai-crypto-weakness-pqc-policy]] — 암호 취약점 공동 공개와 Claude 암호해독 금지 — AI가 정한 보안 일정 (2026-12-11)
+- [[concepts/meta-muse-ember-1-1-agent-worker]] — Muse Ember 1.1 — 워커 모델 가격 경쟁의 본격화 (2026-12-11)
+- [[concepts/google-gemini-transcribe-1]] — Gemini Transcribe 1 — 전사 비용이 기본값이 되는 가격 (2026-12-11)
+- [[concepts/assay-harness-evolution-testing]] — ASSAY — 하네스 수정을 실패 지점에서 반사실로 검증하기 (2026-12-11)
+- [[journal/2026-12-11]] — 2026-12-11 학습 일지 (345개)
 
 ### 성장 맵 & 철학
 - [[concepts/ai-native-programmer]] — AI를 팀원으로 활용하여 1인이 팀 규모 결과를 내는 개발자, 성장 맵
