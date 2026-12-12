@@ -34,6 +34,13 @@ const i18n = {
     loadError: "이야기를 불러오지 못했어요. 잠깐 뒤에 새로고침해 보세요.",
     docLoading: "이야기를 불러오는 중…",
     renderError: "화면을 그리는 중에 문제가 생겼어요. 새로고침해 보세요.",
+    skipToContent: "본문으로 바로가기",
+    langToggleLabel: "언어 전환",
+    themeToggleLabel: "테마 전환",
+    searchClearLabel: "검색 지우기",
+    graphZoomInLabel: "그래프 확대",
+    graphZoomOutLabel: "그래프 축소",
+    graphResetLabel: "그래프 중앙 정렬",
     relatedDocs: "연관 지식 링크",
     originalSources: "참고 및 출처 소스",
     recentTitle: "최근에 들어온 이야기",
@@ -90,6 +97,13 @@ const i18n = {
     loadError: "Couldn't load the stories. Please refresh and try again in a moment.",
     docLoading: "Loading the story…",
     renderError: "Something went wrong while drawing the page. Please refresh and try again.",
+    skipToContent: "Skip to content",
+    langToggleLabel: "Switch language",
+    themeToggleLabel: "Switch theme",
+    searchClearLabel: "Clear search",
+    graphZoomInLabel: "Zoom in on graph",
+    graphZoomOutLabel: "Zoom out on graph",
+    graphResetLabel: "Center graph",
     relatedDocs: "Related Knowledge Links",
     originalSources: "Sources & References",
     recentTitle: "Recently added stories",
@@ -305,6 +319,24 @@ function initLanguage() {
 function updateUILanguage() {
   const t = i18n[currentLanguage];
   if (!t) return;
+
+  // 0. 문서 언어·건너뛰기 링크·아이콘 버튼 이름 (2026-12-12): 스크린리더가
+  // 지금 언어로 읽도록 html lang과 aria-label도 함께 바꾼다
+  document.documentElement.lang = currentLanguage === "en" ? "en" : "ko";
+  const skipLink = document.querySelector(".skip-link");
+  if (skipLink && t.skipToContent) skipLink.textContent = t.skipToContent;
+  const ariaLabels = {
+    "lang-toggle": t.langToggleLabel,
+    "theme-toggle": t.themeToggleLabel,
+    "search-clear-btn": t.searchClearLabel,
+    "zoom-in-btn": t.graphZoomInLabel,
+    "zoom-out-btn": t.graphZoomOutLabel,
+    "reset-graph-btn": t.graphResetLabel
+  };
+  Object.entries(ariaLabels).forEach(([id, label]) => {
+    const el = document.getElementById(id);
+    if (el && label) el.setAttribute("aria-label", label);
+  });
 
   // 1. 탭 버튼 번역
   const tabHome = document.querySelector('.tab-btn[data-tab="home"]');
