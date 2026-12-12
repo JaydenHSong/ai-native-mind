@@ -3,8 +3,8 @@ title: "Wiki Index"
 category: meta
 tags: [index, catalog]
 created: 2026-04-06
-updated: 2026-12-11
-total_pages: 488
+updated: 2026-12-12
+total_pages: 495
 sources: []
 status: active
 ---
@@ -27,6 +27,15 @@ If you want to move through the wiki like a game, open [[campaign-map|Campaign M
 - **Endgame (Chapters 6–7)**: [[concepts/llm-evaluation]], [[concepts/gen-ai-observability]], [[patterns/git-ai-workflow]]
 
 ## Concepts
+
+### 2026-12-12 daily ingest
+- [[concepts/openai-gpt-6-3-astra-persistent-mode]] — GPT-6.3 Astra — Persistent Mode That Works for Over a Day, and a Critical Cyber Rating (2026-12-12)
+- [[concepts/anthropic-automated-rd-risk-uncertain]] — Anthropic Raises a Risk Rating — Catastrophic Risk from Automated AI R&D Moves from Low to Uncertain (2026-12-12)
+- [[concepts/meta-psival-personal-agent-benchmark]] — PSIVal — A Long-Horizon Report Card for Personal Agents, Best Pass Rate 27.6% (2026-12-12)
+- [[concepts/ai-hulud-agent-config-credential-stealer]] — AI Hulud — A Credential-Stealing Campaign That Plants Agent Configuration Files (2026-12-12)
+- [[concepts/grafana-o11y-gavel-open-weight-agent-judge]] — Grafana O11y-1 Flash and Gavel-1 — An Open-Weight Pair: Observability Model and Agent Judge (2026-12-12)
+- [[concepts/thinking-machines-inkling-2-mini-base]] — Inkling 2 Mini Base — Open Weights for a Pre-Post-Training Base Checkpoint (2026-12-12)
+- [[journal/2026-12-12]] — 2026-12-12 Learning Journal
 
 ### 2026-12-11 daily ingest
 - [[concepts/anthropic-claude-duet-ga]] — Claude Duet GA — A Proactive Work Agent with Standing Permissions (2026-12-11)

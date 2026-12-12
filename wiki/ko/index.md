@@ -3,8 +3,8 @@ title: "Wiki Index"
 category: meta
 tags: [index, catalog]
 created: 2026-04-06
-updated: 2026-12-11
-total_pages: 488
+updated: 2026-12-12
+total_pages: 495
 sources: []
 status: active
 ---
@@ -27,6 +27,15 @@ status: active
 - **엔드게임(Chapter 6~7)**: [[concepts/llm-evaluation]], [[concepts/gen-ai-observability]], [[patterns/git-ai-workflow]]
 
 ## Concepts
+
+### 2026-12-12 데일리 ingest
+- [[concepts/openai-gpt-6-3-astra-persistent-mode]] — GPT-6.3 Astra — 하루 넘게 혼자 일하는 persistent mode와 사이버 critical 등급 (2026-12-12)
+- [[concepts/anthropic-automated-rd-risk-uncertain]] — Anthropic 위험 등급 상향 — 자동화 AI R&D의 재앙 위험 'low'에서 'uncertain'으로 (2026-12-12)
+- [[concepts/meta-psival-personal-agent-benchmark]] — PSIVal — 개인 에이전트의 장기전 성적표, 최고 통과율 27.6% (2026-12-12)
+- [[concepts/ai-hulud-agent-config-credential-stealer]] — AI Hulud — 에이전트 설정 파일을 심는 자격증명 탈취 캠페인 (2026-12-12)
+- [[concepts/grafana-o11y-gavel-open-weight-agent-judge]] — Grafana O11y-1 Flash·Gavel-1 — 관측 모델과 에이전트 심판 모델의 오픈웨이트 쌍 (2026-12-12)
+- [[concepts/thinking-machines-inkling-2-mini-base]] — Inkling 2 Mini Base — 후훈련 전 베이스 체크포인트를 여는 오픈웨이트 (2026-12-12)
+- [[journal/2026-12-12]] — 2026-12-12 학습 일지
 
 ### 2026-12-11 데일리 ingest
 - [[concepts/anthropic-claude-duet-ga]] — Claude Duet 정식 출시 — 상시 권한을 가진 능동형 업무 에이전트 (2026-12-11)

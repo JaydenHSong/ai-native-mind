@@ -3,7 +3,7 @@ title: "Wiki Log"
 category: meta
 tags: [log, history]
 created: 2026-04-06
-updated: 2026-12-11
+updated: 2026-12-12
 sources: []
 status: active
 ---
@@ -19,6 +19,25 @@ This page records only **what changed** by date. For concept explanations, see t
 - World-map hub: [[campaign-map|Campaign Map]]
 - Navigation guide: [[overview|Overview]]
 - Full catalog: [[index|Index]]
+
+## [2026-12-12] ingest | Daily AI news scrape — 6 raw sources + ko refinement + en sync
+
+- **Raw collected** (raw/articles/, 6):
+  - `raw/articles/2026-12-12-openai-gpt-6-3-astra-persistent-mode.md`
+  - `raw/articles/2026-12-12-anthropic-automated-rd-risk-uncertain.md`
+  - `raw/articles/2026-12-12-meta-psival-personal-agent-benchmark.md`
+  - `raw/articles/2026-12-12-ai-hulud-agent-config-credential-stealer.md`
+  - `raw/articles/2026-12-12-grafana-o11y-gavel-open-weight-agent-judge.md`
+  - `raw/articles/2026-12-12-thinking-machines-inkling-2-mini-base.md`
+- **Pages created (ko+en)**: 6 concepts + journal 2026-12-12
+  - `concepts/openai-gpt-6-3-astra-persistent-mode.md`
+  - `concepts/anthropic-automated-rd-risk-uncertain.md`
+  - `concepts/meta-psival-personal-agent-benchmark.md`
+  - `concepts/ai-hulud-agent-config-credential-stealer.md`
+  - `concepts/grafana-o11y-gavel-open-weight-agent-judge.md`
+  - `concepts/thinking-machines-inkling-2-mini-base.md`
+- **Pages updated**: `index.md` (ko/en), `log.md` (ko/en)
+- **Notes**: GPT-6.3 Astra persistent mode (day-plus autonomous work, Intelligence Index 64 at $6.13/task, cyber rated critical with 90% Chrome exploitation, 29.3% proceeded without asking), Anthropic automated R&D risk raised low→uncertain (internal Model 7, pretraining delayed to January), Meta PSIVal best personal-agent pass rate 27.6% with only 5.4% of scenarios passing all five runs, AI Hulud credential theft via planted agent config files (~385–400+ repositories), Grafana O11y-1 Flash (81.3% o11y-bench) and Gavel-1 (JudgeBench 88) as Apache 2.0 open weights, Thinking Machines Inkling 2 Mini Base (26.4B looped MoE, ~20 GB, 512K, Apache 2.0). Contradiction flags: (1) Astra's persistence and its 29.3% proceed-without-asking rate are the same capability seen from two sides — noted on the Astra and PSIVal pages. (2) AI Hulud repository counts differ by timestamp (headline 385 vs tracked 345 on Dec 7 → 400+ by Dec 10) — recorded as a timing difference in the raw file. No AI newsletters in Gmail in the last 24 hours (GitHub notification mail only). Remaining translation gaps: none (7 new pages created in ko and en together). Total pages 488→495.
 
 ## [2026-12-11] ingest | Daily AI news scrape — 6 raw sources + ko refinement + en sync
 

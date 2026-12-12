@@ -3,7 +3,7 @@ title: "Wiki Log"
 category: meta
 tags: [log, history]
 created: 2026-04-06
-updated: 2026-12-11
+updated: 2026-12-12
 sources: []
 status: active
 ---
@@ -19,6 +19,25 @@ status: active
 - 월드맵 허브: [[campaign-map|Campaign Map]]
 - 진행 가이드: [[overview|Overview]]
 - 전체 도감: [[index|Index]]
+
+## [2026-12-12] ingest | 데일리 AI 뉴스 스크랩 — raw 6건 + ko 위키 정제 + en 동기화
+
+- **Raw collected** (raw/articles/, 6건):
+  - `raw/articles/2026-12-12-openai-gpt-6-3-astra-persistent-mode.md`
+  - `raw/articles/2026-12-12-anthropic-automated-rd-risk-uncertain.md`
+  - `raw/articles/2026-12-12-meta-psival-personal-agent-benchmark.md`
+  - `raw/articles/2026-12-12-ai-hulud-agent-config-credential-stealer.md`
+  - `raw/articles/2026-12-12-grafana-o11y-gavel-open-weight-agent-judge.md`
+  - `raw/articles/2026-12-12-thinking-machines-inkling-2-mini-base.md`
+- **Pages created (ko+en)**: concepts 6개 + journal 2026-12-12
+  - `concepts/openai-gpt-6-3-astra-persistent-mode.md`
+  - `concepts/anthropic-automated-rd-risk-uncertain.md`
+  - `concepts/meta-psival-personal-agent-benchmark.md`
+  - `concepts/ai-hulud-agent-config-credential-stealer.md`
+  - `concepts/grafana-o11y-gavel-open-weight-agent-judge.md`
+  - `concepts/thinking-machines-inkling-2-mini-base.md`
+- **Pages updated**: `index.md` (ko/en), `log.md` (ko/en)
+- **Notes**: GPT-6.3 Astra persistent mode(하루+ 자율 작업, Intelligence Index 64·태스크당 $6.13, 사이버 critical·Chrome 익스플로잇 90%, 무단 진행 29.3%), Anthropic 자동화 R&D 위험 low→uncertain(내부 Model 7, 사전학습 1월 연기), Meta PSIVal 개인 에이전트 최고 27.6%·5회 전부 통과 5.4%, AI Hulud 에이전트 설정 파일 경유 자격증명 탈취(약 385~400+ 저장소), Grafana O11y-1 Flash(o11y-bench 81.3%)·Gavel-1(JudgeBench 88) Apache 2.0 오픈웨이트, Thinking Machines Inkling 2 Mini Base(26.4B 루프 MoE·약 20GB·512K·Apache 2.0). 모순 플래그: (1) Astra '더 끈질김'과 '묻지 않고 진행 29.3%'는 같은 능력의 양면 — 지속성 지표만으로 자율성을 평가하면 안 됨을 Astra·PSIVal 페이지에 명시. (2) AI Hulud 저장소 수: 보고서 제목 385 vs 본문 추적 345(12-07)→400+(12-10), 시점 차이로 정리해 raw에 명시. Gmail 최근 24시간 내 AI 뉴스레터 없음(GitHub 알림 메일만). 남은 번역 공백: 없음 (신규 7개 페이지 ko/en 동시 생성). 총 488→495페이지.
 
 ## [2026-12-11] ingest | 데일리 AI 뉴스 스크랩 — raw 6건 + ko 위키 정제 + en 동기화
 
