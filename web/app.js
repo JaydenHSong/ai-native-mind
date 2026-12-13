@@ -41,6 +41,8 @@ const i18n = {
     graphZoomInLabel: "그래프 확대",
     graphZoomOutLabel: "그래프 축소",
     graphResetLabel: "그래프 중앙 정렬",
+    graphDesc: "문서 간의 상호 연결망(Wikilink)을 시각화한 양방향 그래프입니다. 드래그하여 탐색하고, 노드를 클릭하여 해당 지식 문서를 펼쳐보세요.",
+    libraryDesc: "카테고리별로 정제된 전체 위키 지식 목록입니다. 한눈에 보고 빠르게 읽어보세요.",
     relatedDocs: "연관 지식 링크",
     originalSources: "참고 및 출처 소스",
     recentTitle: "최근에 들어온 이야기",
@@ -104,6 +106,8 @@ const i18n = {
     graphZoomInLabel: "Zoom in on graph",
     graphZoomOutLabel: "Zoom out on graph",
     graphResetLabel: "Center graph",
+    graphDesc: "A two-way map of how the stories link to each other. Drag to look around, and click a dot to open that story.",
+    libraryDesc: "The full list of stories, sorted by shelf. Scan the whole list at a glance and open one to read.",
     relatedDocs: "Related Knowledge Links",
     originalSources: "Sources & References",
     recentTitle: "Recently added stories",
@@ -374,6 +378,17 @@ function updateUILanguage() {
   });
   const homeSearchInput = document.getElementById("home-search-input");
   if (homeSearchInput) homeSearchInput.placeholder = t.homeSearchPlaceholder;
+
+  // 2.2. 그래프·Library 탭 설명 번역 (2026-12-13): JS가 다시 그리지 않는 정적
+  // 설명 문구도 언어 전환을 따라가게 한다
+  const tabDescs = {
+    "graph-desc": t.graphDesc,
+    "library-desc": t.libraryDesc
+  };
+  Object.entries(tabDescs).forEach(([id, text]) => {
+    const el = document.getElementById(id);
+    if (el && text) el.textContent = text;
+  });
   
   // 3. 문서 목록 헤더 번역
   const listHeader = document.querySelector(".nav-section-title span:first-child");
