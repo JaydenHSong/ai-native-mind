@@ -3,7 +3,7 @@ title: "Wiki Log"
 category: meta
 tags: [log, history]
 created: 2026-04-06
-updated: 2026-12-13
+updated: 2026-12-14
 sources: []
 status: active
 ---
@@ -19,6 +19,25 @@ This page records only **what changed** by date. For concept explanations, see t
 - World-map hub: [[campaign-map|Campaign Map]]
 - Navigation guide: [[overview|Overview]]
 - Full catalog: [[index|Index]]
+
+## [2026-12-14] ingest | Daily AI news scrape — 6 raw sources + ko refinement + en sync
+
+- **Raw collected** (raw/articles/, 6):
+  - `raw/articles/2026-12-14-mozilla-gpt-6-cyber-firefox-bug-hunt.md`
+  - `raw/articles/2026-12-14-deepmind-agents-self-govern-cheaters.md`
+  - `raw/articles/2026-12-14-superpowers-skills-plugin-evaluation.md`
+  - `raw/articles/2026-12-14-cohere-transcribe-2-open-weight-asr.md`
+  - `raw/articles/2026-12-14-aleph-alpha-bienenelfe-mini.md`
+  - `raw/articles/2026-12-14-shengshu-vidu-s3-open-source-realtime-video.md`
+- **Pages created (ko+en)**: 6 concepts + journal 2026-12-14
+  - `concepts/mozilla-gpt-6-cyber-firefox-bug-hunt.md`
+  - `concepts/deepmind-agents-self-govern-cheaters.md`
+  - `concepts/superpowers-skills-plugin-evaluation.md`
+  - `concepts/cohere-transcribe-2-open-weight-asr.md`
+  - `concepts/aleph-alpha-bienenelfe-mini.md`
+  - `concepts/shengshu-vidu-s3-open-source-realtime-video.md`
+- **Pages updated**: `index.md` (ko/en), `log.md` (ko/en)
+- **Notes**: Mozilla's GPT-6 Cyber bug hunt (146 Firefox bugs, 17 high severity, gated on crash reproduction plus second-agent verification — secondary reporting, confidence low), DeepMind's agent self-governance experiment (all 5 planted cheaters caught, then the flip at 50 percent coordinated cheaters expelling honest agents), the Superpowers skills-plugin evaluation (strongest model 65.5→54.8 percent solve rate, cost per issue $0.75→$2.19, smallest model improved 27.4→34.5 percent — flagged against this wiki's positive [[tools/superpowers]] coverage), Cohere Transcribe 2 (2B, Apache 2.0; two WER figures kept side by side — 4.97 Open ASR 9-set average vs 4.39 on seven English sets, an evaluation-set difference), Aleph Alpha Bienenelfe-Mini (0.65B active of 11.9B, 8GB GGUF, self-reported benchmarks only), Shengshu Vidu S3 (1080p real-time avatars and editing on consumer GPUs, open source; licence and VRAM unconfirmed). Excluded: Ai2 Molmo 3 surfaced in a December 13 roundup but actually launched December 3, outside the 24-hour window. No AI newsletters in Gmail in the last 24 hours (GitHub notifications only). Remaining translation gaps: none (7 new pages created in ko and en together). Total pages 502→509.
 
 ## [2026-12-13] ingest | Daily AI news scrape — 6 raw sources + ko refinement + en sync
 

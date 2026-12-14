@@ -3,7 +3,7 @@ title: "Wiki Log"
 category: meta
 tags: [log, history]
 created: 2026-04-06
-updated: 2026-12-13
+updated: 2026-12-14
 sources: []
 status: active
 ---
@@ -19,6 +19,25 @@ status: active
 - 월드맵 허브: [[campaign-map|Campaign Map]]
 - 진행 가이드: [[overview|Overview]]
 - 전체 도감: [[index|Index]]
+
+## [2026-12-14] ingest | 데일리 AI 뉴스 스크랩 — raw 6건 + ko 위키 정제 + en 동기화
+
+- **Raw collected** (raw/articles/, 6건):
+  - `raw/articles/2026-12-14-mozilla-gpt-6-cyber-firefox-bug-hunt.md`
+  - `raw/articles/2026-12-14-deepmind-agents-self-govern-cheaters.md`
+  - `raw/articles/2026-12-14-superpowers-skills-plugin-evaluation.md`
+  - `raw/articles/2026-12-14-cohere-transcribe-2-open-weight-asr.md`
+  - `raw/articles/2026-12-14-aleph-alpha-bienenelfe-mini.md`
+  - `raw/articles/2026-12-14-shengshu-vidu-s3-open-source-realtime-video.md`
+- **Pages created (ko+en)**: concepts 6개 + journal 2026-12-14
+  - `concepts/mozilla-gpt-6-cyber-firefox-bug-hunt.md`
+  - `concepts/deepmind-agents-self-govern-cheaters.md`
+  - `concepts/superpowers-skills-plugin-evaluation.md`
+  - `concepts/cohere-transcribe-2-open-weight-asr.md`
+  - `concepts/aleph-alpha-bienenelfe-mini.md`
+  - `concepts/shengshu-vidu-s3-open-source-realtime-video.md`
+- **Pages updated**: `index.md` (ko/en), `log.md` (ko/en)
+- **Notes**: Mozilla GPT-6 Cyber 버그 사냥(Firefox 버그 146개·high 17개, 충돌 재현+2차 에이전트 검증 관문 — 2차 보도라 confidence low), DeepMind 에이전트 자기 통치 실험(부정행위 5개 완벽 적발 → 공모 50%에서 정직한 쪽 추방으로 반전), Superpowers 스킬 플러그인 독립 평가(최강 모델 해결률 65.5→54.8%, 이슈당 비용 $0.75→$2.19, 최소 모델은 27.4→34.5% 개선 — [[tools/superpowers]] 긍정 정리와 충돌해 플래그), Cohere Transcribe 2(2B·Apache 2.0·WER 표기 2종 — Open ASR 9셋 평균 4.97 vs 영어 7셋 4.39, 평가셋 차이로 병기), Aleph Alpha Bienenelfe-Mini(11.9B 중 활성 0.65B, GGUF 8GB, 자체 평가만 존재), Shengshu Vidu S3(소비자 GPU 1080p 실시간 아바타·편집 오픈소스, 라이선스·VRAM 미확인). 제외 메모: Ai2 Molmo 3는 12월 13일 라운드업에 실렸으나 실제 출시는 12월 3일이라 24시간 창에서 제외. Gmail 최근 24시간 내 AI 뉴스레터 없음(GitHub 알림 메일만). 남은 번역 공백: 없음 (신규 7개 페이지 ko/en 동시 생성). 총 502→509페이지.
 
 ## [2026-12-13] ingest | 데일리 AI 뉴스 스크랩 — raw 6건 + ko 위키 정제 + en 동기화
 

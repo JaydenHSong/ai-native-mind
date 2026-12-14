@@ -3,8 +3,8 @@ title: "Wiki Index"
 category: meta
 tags: [index, catalog]
 created: 2026-04-06
-updated: 2026-12-13
-total_pages: 502
+updated: 2026-12-14
+total_pages: 509
 sources: []
 status: active
 ---
@@ -27,6 +27,15 @@ status: active
 - **엔드게임(Chapter 6~7)**: [[concepts/llm-evaluation]], [[concepts/gen-ai-observability]], [[patterns/git-ai-workflow]]
 
 ## Concepts
+
+### 2026-12-14 데일리 ingest
+- [[concepts/mozilla-gpt-6-cyber-firefox-bug-hunt]] — Mozilla GPT-6 Cyber 버그 사냥 — 충돌 재현과 2차 검증이 에이전트 보안 작업의 관문 (2026-12-14)
+- [[concepts/deepmind-agents-self-govern-cheaters]] — 에이전트 자기 통치의 반전 — 집단 내부 투표는 가장 잘 뭉치는 쪽을 증폭시킨다 (2026-12-14)
+- [[concepts/superpowers-skills-plugin-evaluation]] — Superpowers 평가 — 스킬 팩은 모델의 약점에 대한 베팅이고, 모델이 바뀌면 만료된다 (2026-12-14)
+- [[concepts/cohere-transcribe-2-open-weight-asr]] — Cohere Transcribe 2 — 전사를 내려받아 돌리는 오픈웨이트 2B, 단어 단위 10ms 타임스탬프 (2026-12-14)
+- [[concepts/aleph-alpha-bienenelfe-mini]] — Bienenelfe-Mini — 활성 0.65B의 극단적 희소 MoE, 8GB GGUF로 노트북에 (2026-12-14)
+- [[concepts/shengshu-vidu-s3-open-source-realtime-video]] — Vidu S3 — 실시간 영상 생성이 소비자 GPU로, 1080p 라이브 아바타·편집 오픈소스 (2026-12-14)
+- [[journal/2026-12-14]] — 2026-12-14 학습 일지
 
 ### 2026-12-13 데일리 ingest
 - [[concepts/cloudflare-clef-2-open-weight-decision-model]] — Clef 2 — 글을 쓰지 않고 판정만 하는 오픈웨이트 결정 모델 (2026-12-13)

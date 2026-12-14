@@ -3,8 +3,8 @@ title: "Wiki Index"
 category: meta
 tags: [index, catalog]
 created: 2026-04-06
-updated: 2026-12-13
-total_pages: 502
+updated: 2026-12-14
+total_pages: 509
 sources: []
 status: active
 ---
@@ -27,6 +27,15 @@ If you want to move through the wiki like a game, open [[campaign-map|Campaign M
 - **Endgame (Chapters 6–7)**: [[concepts/llm-evaluation]], [[concepts/gen-ai-observability]], [[patterns/git-ai-workflow]]
 
 ## Concepts
+
+### 2026-12-14 daily ingest
+- [[concepts/mozilla-gpt-6-cyber-firefox-bug-hunt]] — Mozilla's GPT-6 Cyber Bug Hunt — Crash Reproduction and a Second Agent as the Gate (2026-12-14)
+- [[concepts/deepmind-agents-self-govern-cheaters]] — The Self-Governance Flip — Voting Inside an Agent Group Amplifies Whoever Coordinates Best (2026-12-14)
+- [[concepts/superpowers-skills-plugin-evaluation]] — The Superpowers Evaluation — A Skills Pack Is a Bet on a Model's Weaknesses, and It Expires (2026-12-14)
+- [[concepts/cohere-transcribe-2-open-weight-asr]] — Cohere Transcribe 2 — Downloadable 2B Transcription with 10ms Word Timestamps (2026-12-14)
+- [[concepts/aleph-alpha-bienenelfe-mini]] — Bienenelfe-Mini — An Extremely Sparse MoE with 0.65B Active Parameters, on a Laptop at 8GB (2026-12-14)
+- [[concepts/shengshu-vidu-s3-open-source-realtime-video]] — Vidu S3 — Real-Time Video Generation Reaches Consumer GPUs: 1080p Live Avatars and Editing, Open Source (2026-12-14)
+- [[journal/2026-12-14]] — 2026-12-14 Learning Journal
 
 ### 2026-12-13 daily ingest
 - [[concepts/cloudflare-clef-2-open-weight-decision-model]] — Clef 2 — An Open-Weight Decision Model That Judges Instead of Generating (2026-12-13)
