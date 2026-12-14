@@ -43,6 +43,8 @@ const i18n = {
     graphResetLabel: "그래프 중앙 정렬",
     graphDesc: "문서 간의 상호 연결망(Wikilink)을 시각화한 양방향 그래프입니다. 드래그하여 탐색하고, 노드를 클릭하여 해당 지식 문서를 펼쳐보세요.",
     libraryDesc: "카테고리별로 정제된 전체 위키 지식 목록입니다. 한눈에 보고 빠르게 읽어보세요.",
+    placeholderTitle: "이야기 읽기",
+    placeholderDesc: "왼쪽 목록이나 홈에서 이야기를 골라 보세요. 고른 이야기가 여기에 열려요.",
     relatedDocs: "연관 지식 링크",
     originalSources: "참고 및 출처 소스",
     recentTitle: "최근에 들어온 이야기",
@@ -108,6 +110,8 @@ const i18n = {
     graphResetLabel: "Center graph",
     graphDesc: "A two-way map of how the stories link to each other. Drag to look around, and click a dot to open that story.",
     libraryDesc: "The full list of stories, sorted by shelf. Scan the whole list at a glance and open one to read.",
+    placeholderTitle: "Read a story",
+    placeholderDesc: "Pick a story from the list on the left or from Home. The story you pick opens right here.",
     relatedDocs: "Related Knowledge Links",
     originalSources: "Sources & References",
     recentTitle: "Recently added stories",
@@ -556,6 +560,13 @@ function ensureSearchCorpus() {
 // 0-2: 문서 미선택 시 빈 읽기 패널에 최근 문서 목록을 채운다
 function renderHomePlaceholder() {
   const t = i18n[currentLanguage];
+  // 플레이스홀더 제목·안내도 언어 전환을 따라간다 (2026-12-14). 예전에는 정적
+  // 한국어에다 없어진 캠페인 맵 언급이 남아 있었다. 스냅샷 복원 뒤에도 이
+  // 함수가 다시 불리므로 복원된 한국어 마크업도 현재 언어로 덮어쓴다.
+  const phTitle = document.getElementById("placeholder-title");
+  if (phTitle) phTitle.textContent = t.placeholderTitle;
+  const phDesc = document.getElementById("placeholder-desc");
+  if (phDesc) phDesc.textContent = t.placeholderDesc;
   const titleElement = document.getElementById("placeholder-recent-title");
   if (titleElement) titleElement.textContent = t.recentTitle;
   const startLink = document.getElementById("placeholder-start-link");

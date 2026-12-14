@@ -252,8 +252,8 @@
       <!-- 문서 로드 안 되었을 때의 대기 화면 -->
       <div id="reading-placeholder" class="reading-placeholder-content">
         <div class="placeholder-icon"><i class="fa-solid fa-book-open"></i></div>
-        <h3>지식 문서 읽기</h3>
-        <p>왼쪽 목록, 지식 그래프, 혹은 캠페인 맵에서 문서를 선택하여 본문을 확인해 보세요.</p>
+        <h3 id="placeholder-title">이야기 읽기</h3>
+        <p id="placeholder-desc">왼쪽 목록이나 홈에서 이야기를 골라 보세요. 고른 이야기가 여기에 열려요.</p>
 
         <!-- 0-2: 빈 읽기 패널 채우기 — 최근 문서 + 시작 안내 -->
         <div class="placeholder-recent">
@@ -268,7 +268,7 @@
       <!-- 실제 문서 렌더링 뷰 -->
       <div id="reading-content" class="reading-content-view hidden">
         <button id="mobile-back-btn" class="mobile-only-btn glass-panel">
-          <i class="fa-solid fa-arrow-up"></i> 목록 및 캠페인 맵 위로 가기
+          <i class="fa-solid fa-arrow-up"></i> 위로 가기
         </button>
         <header class="doc-header">
           <div class="doc-meta-top">
