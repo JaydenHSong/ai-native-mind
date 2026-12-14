@@ -3,8 +3,8 @@ title: "Wiki Index"
 category: meta
 tags: [index, catalog]
 created: 2026-04-06
-updated: 2026-12-12
-total_pages: 495
+updated: 2026-12-13
+total_pages: 502
 sources: []
 status: active
 ---
@@ -27,6 +27,15 @@ status: active
 - **엔드게임(Chapter 6~7)**: [[concepts/llm-evaluation]], [[concepts/gen-ai-observability]], [[patterns/git-ai-workflow]]
 
 ## Concepts
+
+### 2026-12-13 데일리 ingest
+- [[concepts/cloudflare-clef-2-open-weight-decision-model]] — Clef 2 — 글을 쓰지 않고 판정만 하는 오픈웨이트 결정 모델 (2026-12-13)
+- [[concepts/amazon-blocks-external-ai-agents-sellers]] — 아마존의 외부 에이전트 차단 — 남의 AI는 아마존에서 쇼핑할 수 없다 (2026-12-13)
+- [[concepts/steelman-dexter-1-cursor-model]] — Dexter-1 — 큰 모델은 기획하고 0.8B 작은 모델이 마우스를 움직인다 (2026-12-13)
+- [[concepts/google-magenta-realtime-3-laptop]] — Magenta RealTime 3 — 노트북에서 실시간 합주가 되는 오픈 오디오 모델 (2026-12-13)
+- [[concepts/cloudflare-infire-rust-inference-engine]] — Infire — Cloudflare가 참고 구현으로 연 Rust 추론 엔진 (2026-12-13)
+- [[concepts/basalt-qwen-16gb-consumer-gpu]] — Basalt — 16GB 가정용 GPU에서 큰 모델을 돌리는 오프로딩 추론 (2026-12-13)
+- [[journal/2026-12-13]] — 2026-12-13 학습 일지
 
 ### 2026-12-12 데일리 ingest
 - [[concepts/openai-gpt-6-3-astra-persistent-mode]] — GPT-6.3 Astra — 하루 넘게 혼자 일하는 persistent mode와 사이버 critical 등급 (2026-12-12)

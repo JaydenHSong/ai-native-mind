@@ -3,7 +3,7 @@ title: "Wiki Log"
 category: meta
 tags: [log, history]
 created: 2026-04-06
-updated: 2026-12-12
+updated: 2026-12-13
 sources: []
 status: active
 ---
@@ -19,6 +19,25 @@ status: active
 - 월드맵 허브: [[campaign-map|Campaign Map]]
 - 진행 가이드: [[overview|Overview]]
 - 전체 도감: [[index|Index]]
+
+## [2026-12-13] ingest | 데일리 AI 뉴스 스크랩 — raw 6건 + ko 위키 정제 + en 동기화
+
+- **Raw collected** (raw/articles/, 6건):
+  - `raw/articles/2026-12-13-cloudflare-clef-2-open-weight-decision-model.md`
+  - `raw/articles/2026-12-13-amazon-blocks-external-ai-agents-sellers.md`
+  - `raw/articles/2026-12-13-steelman-dexter-1-cursor-model.md`
+  - `raw/articles/2026-12-13-google-magenta-realtime-3-laptop.md`
+  - `raw/articles/2026-12-13-cloudflare-infire-rust-inference-engine.md`
+  - `raw/articles/2026-12-13-basalt-qwen-16gb-consumer-gpu.md`
+- **Pages created (ko+en)**: concepts 6개 + journal 2026-12-13
+  - `concepts/cloudflare-clef-2-open-weight-decision-model.md`
+  - `concepts/amazon-blocks-external-ai-agents-sellers.md`
+  - `concepts/steelman-dexter-1-cursor-model.md`
+  - `concepts/google-magenta-realtime-3-laptop.md`
+  - `concepts/cloudflare-infire-rust-inference-engine.md`
+  - `concepts/basalt-qwen-16gb-consumer-gpu.md`
+- **Pages updated**: `index.md` (ko/en), `log.md` (ko/en)
+- **Notes**: Cloudflare Clef 2(57B 결정 전용 모델 — 생성 없이 예/아니오·택일 확률 반환, 중앙값 지연 109ms, 입력 $0.24/M·출력 무료, Apache 2.0), 아마존 외부 AI 에이전트 차단 재확인(대형 소매 193곳 중 191곳이 아마존 자체 에이전트는 허용, 정작 아마존은 타사 쇼핑 에이전트 전부 차단 — 12/5 Claude in Chrome의 Seller Central 접근도 차단), Steelman Dexter-1(0.8B 커서 실행 모델 — planner-executor 분업이 모델 크기 차원에서 벌어지는 사례, confidence low), Google Magenta RealTime 3(MacBook 로컬 구동 실시간 합주 — 로컬 실행이 제품 조건), Cloudflare Infire(Rust 추론 엔진을 참고 구현으로 공개), Basalt(16GB 소비자 GPU + 시스템 RAM 오프로딩으로 중형 Qwen 구동). 오늘의 큰 줄기: 프론티어 경쟁 아래층에서 작고 값싼 로컬 실행층(판정·클릭·서빙·오프로딩)이 두꺼워지는 흐름, 동시에 에이전트 접근권은 플랫폼 정책에 종속. Gmail 최근 24시간 내 AI 뉴스레터 없음. 남은 번역 공백: 없음 (신규 7개 페이지 ko/en 동시 생성). 총 495→502페이지. 복구 메모: 최초 실행의 GitHub 반영이 서비스 재시작으로 중단되고 index/log 수정분이 동시 실행의 reset으로 유실돼, 같은 날 오후 12-12 형식 그대로 재구성해 반영함.
 
 ## [2026-12-12] ingest | 데일리 AI 뉴스 스크랩 — raw 6건 + ko 위키 정제 + en 동기화
 

@@ -3,8 +3,8 @@ title: "Wiki Index"
 category: meta
 tags: [index, catalog]
 created: 2026-04-06
-updated: 2026-12-12
-total_pages: 495
+updated: 2026-12-13
+total_pages: 502
 sources: []
 status: active
 ---
@@ -27,6 +27,15 @@ If you want to move through the wiki like a game, open [[campaign-map|Campaign M
 - **Endgame (Chapters 6–7)**: [[concepts/llm-evaluation]], [[concepts/gen-ai-observability]], [[patterns/git-ai-workflow]]
 
 ## Concepts
+
+### 2026-12-13 daily ingest
+- [[concepts/cloudflare-clef-2-open-weight-decision-model]] — Clef 2 — An Open-Weight Decision Model That Judges Instead of Generating (2026-12-13)
+- [[concepts/amazon-blocks-external-ai-agents-sellers]] — Amazon Blocks Outside Agents — Everyone Else's AI Cannot Shop on Amazon (2026-12-13)
+- [[concepts/steelman-dexter-1-cursor-model]] — Dexter-1 — A Big Model Plans, a 0.8B Model Moves the Mouse (2026-12-13)
+- [[concepts/google-magenta-realtime-3-laptop]] — Magenta RealTime 3 — An Open Audio Model That Jams Live on a Laptop (2026-12-13)
+- [[concepts/cloudflare-infire-rust-inference-engine]] — Infire — Cloudflare's Rust Inference Engine, Released as a Reference (2026-12-13)
+- [[concepts/basalt-qwen-16gb-consumer-gpu]] — Basalt — Offloading Inference That Runs a Large Model on a 16GB Home GPU (2026-12-13)
+- [[journal/2026-12-13]] — 2026-12-13 Learning Journal
 
 ### 2026-12-12 daily ingest
 - [[concepts/openai-gpt-6-3-astra-persistent-mode]] — GPT-6.3 Astra — Persistent Mode That Works for Over a Day, and a Critical Cyber Rating (2026-12-12)

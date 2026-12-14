@@ -3,7 +3,7 @@ title: "Wiki Log"
 category: meta
 tags: [log, history]
 created: 2026-04-06
-updated: 2026-12-12
+updated: 2026-12-13
 sources: []
 status: active
 ---
@@ -19,6 +19,25 @@ This page records only **what changed** by date. For concept explanations, see t
 - World-map hub: [[campaign-map|Campaign Map]]
 - Navigation guide: [[overview|Overview]]
 - Full catalog: [[index|Index]]
+
+## [2026-12-13] ingest | Daily AI news scrape — 6 raw sources + ko refinement + en sync
+
+- **Raw collected** (raw/articles/, 6):
+  - `raw/articles/2026-12-13-cloudflare-clef-2-open-weight-decision-model.md`
+  - `raw/articles/2026-12-13-amazon-blocks-external-ai-agents-sellers.md`
+  - `raw/articles/2026-12-13-steelman-dexter-1-cursor-model.md`
+  - `raw/articles/2026-12-13-google-magenta-realtime-3-laptop.md`
+  - `raw/articles/2026-12-13-cloudflare-infire-rust-inference-engine.md`
+  - `raw/articles/2026-12-13-basalt-qwen-16gb-consumer-gpu.md`
+- **Pages created (ko+en)**: 6 concepts + journal 2026-12-13
+  - `concepts/cloudflare-clef-2-open-weight-decision-model.md`
+  - `concepts/amazon-blocks-external-ai-agents-sellers.md`
+  - `concepts/steelman-dexter-1-cursor-model.md`
+  - `concepts/google-magenta-realtime-3-laptop.md`
+  - `concepts/cloudflare-infire-rust-inference-engine.md`
+  - `concepts/basalt-qwen-16gb-consumer-gpu.md`
+- **Pages updated**: `index.md` (ko/en), `log.md` (ko/en)
+- **Notes**: Cloudflare Clef 2 (57B decision-only model — returns yes/no and multiple-choice probabilities instead of generating text, 109ms median latency, $0.24/M input with free output, Apache 2.0), Amazon's block on outside AI agents reconfirmed (191 of 193 large retailers allow Amazon's own agent while Amazon blocks every rival shopping agent — Claude in Chrome lost Seller Central access on Dec 5), Steelman Dexter-1 (0.8B cursor-execution model — the planner-executor split arriving at the model-size level, confidence low), Google Magenta RealTime 3 (live jamming running locally on a MacBook — local execution as a product requirement), Cloudflare Infire (Rust inference engine released as a reference implementation), Basalt (mid-size Qwen on a 16GB consumer GPU with system-RAM offloading). Theme of the day: a thickening layer of small, cheap local executors (judging, clicking, serving, offloading) below the frontier race, while agent access remains subject to platform policy. No AI newsletters in Gmail in the last 24 hours. Remaining translation gaps: none (7 new pages created in ko and en together). Total pages 495→502. Recovery note: the original run's GitHub push was interrupted by service restarts and its index/log edits were lost to a concurrent run's reset; reconstructed the same day in the exact 2026-12-12 format and pushed.
 
 ## [2026-12-12] ingest | Daily AI news scrape — 6 raw sources + ko refinement + en sync
 
