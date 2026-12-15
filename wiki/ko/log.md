@@ -3,7 +3,7 @@ title: "Wiki Log"
 category: meta
 tags: [log, history]
 created: 2026-04-06
-updated: 2026-12-14
+updated: 2026-12-15
 sources: []
 status: active
 ---
@@ -19,6 +19,25 @@ status: active
 - 월드맵 허브: [[campaign-map|Campaign Map]]
 - 진행 가이드: [[overview|Overview]]
 - 전체 도감: [[index|Index]]
+
+## [2026-12-15] ingest | 데일리 AI 뉴스 스크랩 — raw 6건 + ko 위키 정제 + en 동기화
+
+- **Raw collected** (raw/articles/, 6건):
+  - `raw/articles/2026-12-15-deepseek-v4-1-flash-1214.md`
+  - `raw/articles/2026-12-15-vite-cve-agent-login-backdoor.md`
+  - `raw/articles/2026-12-15-nvidia-cuopt-skill-agent-solvers.md`
+  - `raw/articles/2026-12-15-agent-framework-permission-tightening.md`
+  - `raw/articles/2026-12-15-ibm-proginf-granite-self-checking-programs.md`
+  - `raw/articles/2026-12-15-ollama-mac-qwen-speed-memory.md`
+- **Pages created (ko+en)**: concepts 6개 + journal 2026-12-15
+  - `concepts/deepseek-v4-1-flash-1214-parallel-tool-calls.md`
+  - `concepts/vite-cve-agent-login-backdoor.md`
+  - `concepts/nvidia-cuopt-skill-agent-solvers.md`
+  - `concepts/agent-framework-permission-tightening-dec-2026.md`
+  - `concepts/ibm-proginf-granite-self-checking-programs.md`
+  - `concepts/ollama-mac-qwen-speed-memory.md`
+- **Pages updated**: `index.md` (ko/en), `log.md` (ko/en)
+- **Notes**: DeepSeek-V4.1-Flash-1214(MIT 오픈웨이트, 병렬 도구 호출, Terminal-Bench 4.1 61.1은 explainx 정리 기준, 가중치 약 511GB라 로컬 실행이 아닌 호스팅 선택지), Vite CVE-2026-140097 실제 악용(Lupovis 20개국 48개 주소, Claude Code 키체인·Codex·Gemini CLI 토큰 탈취 — 업그레이드만으로 감염 머신이 정리되지 않아 토큰 회전 필요), NVIDIA cuOpt 스킬(에이전트가 MIP 솔버 발명, carvalho2022 간격 86.2%→0.67%에 약 $32, FrontierOR Claude Code 37/64 vs Codex 23/64 — NVIDIA 발표 수치라 confidence low), 프레임워크 권한 조이기(Claude Code 2.1.347 xargs 허용 축소·/eval-builder, Agents SDK alpha 7 시도 단위 승인, LangChain 1.7 스트리밍 전 PII 가리기), IBM ProgInf(Granite 4.1 3B +4.7점·8B +5.3점, IBM 자체 보고라 confidence low), Ollama Mac(Qwen MoE Metal 커널 최대 15% 가속은 Ollama 자체 벤치, RC의 Qwen4 피크 메모리 약 1/3 절감). 모순 플래그: 없음 — cuOpt 사례는 [[concepts/superpowers-skills-plugin-evaluation]]의 '스킬=모델 약점에 대한 베팅'과 표면상 반대라, '검증 가능한 도메인 루프인가'로 갈린다는 가설을 양쪽 페이지 맥락에 남김. Gmail 최근 24시간 내 AI 뉴스레터 없음(GitHub 알림·Synology 뉴스레터·X 구독 메일만). 남은 번역 공백: 없음 (신규 7개 페이지 ko/en 동시 생성). 총 509→516페이지.
 
 ## [2026-12-14] ingest | 데일리 AI 뉴스 스크랩 — raw 6건 + ko 위키 정제 + en 동기화
 

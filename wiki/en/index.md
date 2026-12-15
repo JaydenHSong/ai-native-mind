@@ -3,8 +3,8 @@ title: "Wiki Index"
 category: meta
 tags: [index, catalog]
 created: 2026-04-06
-updated: 2026-12-14
-total_pages: 509
+updated: 2026-12-15
+total_pages: 516
 sources: []
 status: active
 ---
@@ -27,6 +27,15 @@ If you want to move through the wiki like a game, open [[campaign-map|Campaign M
 - **Endgame (Chapters 6–7)**: [[concepts/llm-evaluation]], [[concepts/gen-ai-observability]], [[patterns/git-ai-workflow]]
 
 ## Concepts
+
+### 2026-12-15 daily ingest
+- [[concepts/deepseek-v4-1-flash-1214-parallel-tool-calls]] — DeepSeek-V4.1-Flash-1214 — Faster Through Parallel Tool Calls, MIT Open Weights, but 511GB (2026-12-15)
+- [[concepts/vite-cve-agent-login-backdoor]] — The Vite CVE Backdoor — A Patched Flaw That Steals Coding-Agent Logins (2026-12-15)
+- [[concepts/nvidia-cuopt-skill-agent-solvers]] — NVIDIA's cuOpt Skill — A Domain Loop Where Agents Invent Optimisation Solvers (2026-12-15)
+- [[concepts/agent-framework-permission-tightening-dec-2026]] — Frameworks Tighten Permissions — Approval per Attempt, Not per Command (2026-12-15)
+- [[concepts/ibm-proginf-granite-self-checking-programs]] — IBM ProgInf — A Small Model That Writes Checkable Programs Instead of Answers (2026-12-15)
+- [[concepts/ollama-mac-qwen-speed-memory]] — Ollama on Mac — Qwen MoE 15% Faster, a Third Less Memory: the Runtime Race Reaches Kernels (2026-12-15)
+- [[journal/2026-12-15]] — 2026-12-15 Learning Journal
 
 ### 2026-12-14 daily ingest
 - [[concepts/mozilla-gpt-6-cyber-firefox-bug-hunt]] — Mozilla's GPT-6 Cyber Bug Hunt — Crash Reproduction and a Second Agent as the Gate (2026-12-14)

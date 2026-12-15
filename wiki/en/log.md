@@ -3,7 +3,7 @@ title: "Wiki Log"
 category: meta
 tags: [log, history]
 created: 2026-04-06
-updated: 2026-12-14
+updated: 2026-12-15
 sources: []
 status: active
 ---
@@ -19,6 +19,25 @@ This page records only **what changed** by date. For concept explanations, see t
 - World-map hub: [[campaign-map|Campaign Map]]
 - Navigation guide: [[overview|Overview]]
 - Full catalog: [[index|Index]]
+
+## [2026-12-15] ingest | Daily AI news scrape — 6 raw sources + ko refinement + en sync
+
+- **Raw collected** (raw/articles/, 6):
+  - `raw/articles/2026-12-15-deepseek-v4-1-flash-1214.md`
+  - `raw/articles/2026-12-15-vite-cve-agent-login-backdoor.md`
+  - `raw/articles/2026-12-15-nvidia-cuopt-skill-agent-solvers.md`
+  - `raw/articles/2026-12-15-agent-framework-permission-tightening.md`
+  - `raw/articles/2026-12-15-ibm-proginf-granite-self-checking-programs.md`
+  - `raw/articles/2026-12-15-ollama-mac-qwen-speed-memory.md`
+- **Pages created (ko+en)**: 6 concepts + journal 2026-12-15
+  - `concepts/deepseek-v4-1-flash-1214-parallel-tool-calls.md`
+  - `concepts/vite-cve-agent-login-backdoor.md`
+  - `concepts/nvidia-cuopt-skill-agent-solvers.md`
+  - `concepts/agent-framework-permission-tightening-dec-2026.md`
+  - `concepts/ibm-proginf-granite-self-checking-programs.md`
+  - `concepts/ollama-mac-qwen-speed-memory.md`
+- **Pages updated**: `index.md` (ko/en), `log.md` (ko/en)
+- **Notes**: DeepSeek-V4.1-Flash-1214 (MIT open weights, parallel tool calls, Terminal-Bench 4.1 at 61.1 per explainx's summary, weights about 511GB so a hosting option rather than a local one), active exploitation of Vite CVE-2026-140097 (Lupovis: 48 addresses in 20 countries, stealing Claude Code Keychain copies, Codex and Gemini CLI tokens — upgrading alone does not clean a breached machine, token rotation required), NVIDIA's cuOpt skill (agents invent MIP solvers; carvalho2022 gap 86.2% to 0.67% for about $32; FrontierOR Claude Code 37/64 vs Codex 23/64 — NVIDIA-reported figures, confidence low), frameworks tightening permissions (Claude Code 2.1.347 narrower xargs allow rules and /eval-builder, Agents SDK alpha 7 approval per attempt, LangChain 1.7 PII redaction before streaming), IBM ProgInf (Granite 4.1 +4.7 points at 3B, +5.3 at 8B, IBM-reported, confidence low), Ollama on Mac (Qwen MoE Metal kernels up to 15% faster per Ollama's own benchmarks; RC cuts Qwen4 peak memory by about a third). Contradiction flags: none — the cuOpt case superficially opposes [[concepts/superpowers-skills-plugin-evaluation]] ("a skills pack is a bet on a model's weaknesses"); both pages now carry the hypothesis that the split is whether the skill encodes a verifiable domain loop. Gmail: no AI newsletter in the last 24 hours (GitHub notifications, a Synology newsletter and an X subscription mail only). Remaining translation gaps: none (7 new pages created in ko and en together). Total pages 509 to 516.
 
 ## [2026-12-14] ingest | Daily AI news scrape — 6 raw sources + ko refinement + en sync
 

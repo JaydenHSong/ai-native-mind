@@ -3,8 +3,8 @@ title: "Wiki Index"
 category: meta
 tags: [index, catalog]
 created: 2026-04-06
-updated: 2026-12-14
-total_pages: 509
+updated: 2026-12-15
+total_pages: 516
 sources: []
 status: active
 ---
@@ -27,6 +27,15 @@ status: active
 - **엔드게임(Chapter 6~7)**: [[concepts/llm-evaluation]], [[concepts/gen-ai-observability]], [[patterns/git-ai-workflow]]
 
 ## Concepts
+
+### 2026-12-15 데일리 ingest
+- [[concepts/deepseek-v4-1-flash-1214-parallel-tool-calls]] — DeepSeek-V4.1-Flash-1214 — 병렬 도구 호출로 빨라진 MIT 오픈웨이트, 단 511GB (2026-12-15)
+- [[concepts/vite-cve-agent-login-backdoor]] — Vite CVE 백도어 — 패치된 취약점이 코딩 에이전트 로그인을 훔친다 (2026-12-15)
+- [[concepts/nvidia-cuopt-skill-agent-solvers]] — NVIDIA cuOpt 스킬 — 에이전트가 최적화 솔버를 발명하는 도메인 루프 (2026-12-15)
+- [[concepts/agent-framework-permission-tightening-dec-2026]] — 프레임워크 권한 조이기 — 승인은 '명령'이 아니라 '시도' 단위로 (2026-12-15)
+- [[concepts/ibm-proginf-granite-self-checking-programs]] — IBM ProgInf — 답 대신 검사 가능한 프로그램을 쓰는 작은 모델 (2026-12-15)
+- [[concepts/ollama-mac-qwen-speed-memory]] — Ollama Mac — Qwen MoE 15% 가속과 메모리 1/3 절감, 실행층 경쟁이 커널로 (2026-12-15)
+- [[journal/2026-12-15]] — 2026-12-15 학습 일지
 
 ### 2026-12-14 데일리 ingest
 - [[concepts/mozilla-gpt-6-cyber-firefox-bug-hunt]] — Mozilla GPT-6 Cyber 버그 사냥 — 충돌 재현과 2차 검증이 에이전트 보안 작업의 관문 (2026-12-14)
