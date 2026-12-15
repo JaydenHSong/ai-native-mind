@@ -287,7 +287,7 @@
         <!-- 핵심 요약 (쉽게 읽기) 퀵 패널 -->
         <div id="easy-read-panel" class="easy-read-panel glass-panel">
           <div class="easy-read-title">
-            <i class="fa-solid fa-bolt-lightning text-gradient"></i> <strong>쉽게 읽기 (Quick Summary)</strong>
+            <i class="fa-solid fa-bolt-lightning text-gradient"></i> <strong id="easy-read-title">쉽게 읽기 요약</strong>
           </div>
           <div id="easy-read-body" class="easy-read-body">
             <!-- 쉽게 읽기 마크다운 요약본 렌더링 -->
@@ -302,19 +302,19 @@
         <!-- 하단 메타정보 및 연결망 -->
         <footer class="doc-footer">
           <div class="doc-dates">
-            <span><i class="fa-regular fa-calendar-plus"></i> 생성일: <strong id="doc-created">2026-05-20</strong></span>
-            <span><i class="fa-regular fa-calendar-check"></i> 최종 수정일: <strong id="doc-updated">2026-05-20</strong></span>
+            <span><i class="fa-regular fa-calendar-plus"></i> <span id="doc-created-label">생성일:</span> <strong id="doc-created">2026-05-20</strong></span>
+            <span><i class="fa-regular fa-calendar-check"></i> <span id="doc-updated-label">최종 수정일:</span> <strong id="doc-updated">2026-05-20</strong></span>
           </div>
           
           <div class="doc-relations-section">
-            <h4><i class="fa-solid fa-link"></i> 연관 지식 링크</h4>
+            <h4><i class="fa-solid fa-link"></i> <span id="doc-related-label">연관 지식 링크</span></h4>
             <div id="doc-related-links" class="related-links-grid">
               <!-- 연관 링크 버튼들 동적 삽입 -->
             </div>
           </div>
 
           <div class="doc-sources-section">
-            <h4><i class="fa-solid fa-scroll"></i> 참고 소스 (Layer 1)</h4>
+            <h4><i class="fa-solid fa-scroll"></i> <span id="doc-sources-label">참고 및 출처 소스</span></h4>
             <ul id="doc-sources-list">
               <!-- 참고 원천 소스 파일 리스트 -->
             </ul>

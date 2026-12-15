@@ -47,6 +47,11 @@ const i18n = {
     placeholderDesc: "왼쪽 목록이나 홈에서 이야기를 골라 보세요. 고른 이야기가 여기에 열려요.",
     relatedDocs: "연관 지식 링크",
     originalSources: "참고 및 출처 소스",
+    easyReadTitle: "쉽게 읽기 요약",
+    createdLabel: "생성일:",
+    updatedLabel: "최종 수정일:",
+    confidenceLabel: "신뢰도",
+    statusLabel: "상태",
     recentTitle: "최근에 들어온 이야기",
     startHere: "처음 오셨나요? 징검다리 첫 돌부터 시작하기",
     // 홈(도서관 로비) — 리벰프 1단계
@@ -114,6 +119,11 @@ const i18n = {
     placeholderDesc: "Pick a story from the list on the left or from Home. The story you pick opens right here.",
     relatedDocs: "Related Knowledge Links",
     originalSources: "Sources & References",
+    easyReadTitle: "Easy Read Summary",
+    createdLabel: "Created:",
+    updatedLabel: "Updated:",
+    confidenceLabel: "Confidence",
+    statusLabel: "Status",
     recentTitle: "Recently added stories",
     startHere: "New here? Start with the first stepping stone",
     // Home (library lobby) — revamp phase 1
@@ -393,7 +403,26 @@ function updateUILanguage() {
     const el = document.getElementById(id);
     if (el && text) el.textContent = text;
   });
-  
+
+  // 2.3. 읽기 패널 라벨 번역 (2026-12-15): 쉽게 읽기 제목·생성/수정일·
+  // 연관·출처 제목과 신뢰도/상태 title이 정적 한국어라 영어로 바꿔도 남던 문제.
+  // 예전 loadDocument의 .section-lbl 선택자는 실제 마크업에 없어 닿지 않았다.
+  const docLabels = {
+    "easy-read-title": t.easyReadTitle,
+    "doc-created-label": t.createdLabel,
+    "doc-updated-label": t.updatedLabel,
+    "doc-related-label": t.relatedDocs,
+    "doc-sources-label": t.originalSources
+  };
+  Object.entries(docLabels).forEach(([id, text]) => {
+    const el = document.getElementById(id);
+    if (el && text) el.textContent = text;
+  });
+  const confidenceEl = document.getElementById("doc-confidence");
+  if (confidenceEl && t.confidenceLabel) confidenceEl.setAttribute("title", t.confidenceLabel);
+  const statusEl = document.getElementById("doc-status");
+  if (statusEl && t.statusLabel) statusEl.setAttribute("title", t.statusLabel);
+
   // 3. 문서 목록 헤더 번역
   const listHeader = document.querySelector(".nav-section-title span:first-child");
   if (listHeader) listHeader.textContent = t.docCountLabel;
@@ -1142,8 +1171,8 @@ function loadDocument(doc, isFallback = false) {
   const easyReadPanel = document.getElementById("easy-read-panel");
   if (easyReadPanel && doc.easyRead) {
     easyReadPanel.classList.remove("hidden");
-    const easyReadLabel = easyReadPanel.querySelector(".section-lbl");
-    if (easyReadLabel) easyReadLabel.innerHTML = `<i class="fa-solid fa-book-open"></i> ${currentLanguage === 'ko' ? '쉽게 읽기 요약' : 'Easy Read Summary'}`;
+    const easyReadLabel = document.getElementById("easy-read-title");
+    if (easyReadLabel) easyReadLabel.textContent = t.easyReadTitle;
     const easyReadBody = document.getElementById("easy-read-body");
     if (easyReadBody) easyReadBody.innerHTML = resolveWikilinks(marked.parse(doc.easyRead));
   } else if (easyReadPanel) {
@@ -1178,7 +1207,7 @@ function loadDocument(doc, isFallback = false) {
 
   // 연관 지식 링킹 버튼 생성
   const relContainer = document.getElementById("doc-related-links");
-  const relLabel = relContainer && relContainer.parentElement ? relContainer.parentElement.querySelector(".section-lbl") : null;
+  const relLabel = document.getElementById("doc-related-label");
   if (relLabel) relLabel.textContent = t.relatedDocs;
   
   const allRelated = [...new Set([...doc.related, ...doc.extractedRelated])];
@@ -1213,7 +1242,7 @@ function loadDocument(doc, isFallback = false) {
 
   // 원천 소스 리스트
   const sourcesContainer = document.getElementById("doc-sources-list");
-  const sourcesLabel = sourcesContainer && sourcesContainer.parentElement ? sourcesContainer.parentElement.querySelector(".section-lbl") : null;
+  const sourcesLabel = document.getElementById("doc-sources-label");
   if (sourcesLabel) sourcesLabel.textContent = t.originalSources;
   
   if (sourcesContainer && sourcesContainer.parentElement && doc.sources && doc.sources.length > 0) {
