@@ -3,12 +3,13 @@ title: "DeepSeek-V4.1-Flash-1214 — 병렬 도구 호출로 빨라진 MIT 오�
 category: concepts
 tags: [deepseek, v4-1-flash, open-weights, mit, parallel-tool-calls, computer-use]
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-16
 sources:
   - "raw/articles/2026-12-15-deepseek-v4-1-flash-1214.md"
 related:
   - "[[concepts/aleph-alpha-bienenelfe-mini]]"
   - "[[concepts/mozilla-gpt-6-cyber-firefox-bug-hunt]]"
+  - "[[concepts/deepseek-flash-local-64gb]]"
 status: draft
 confidence: medium
 ---
@@ -28,7 +29,7 @@ DeepSeek-V4.1-Flash-1214 — 병렬 도구 호출과 컴퓨터 사용 강화를 
 - 출력 길이는 비슷하게 유지하면서 병렬 도구 호출로 전체 작업 시간을 크게 단축. DeepSWE v1.1(코딩)과 Terminal-Bench 4.1(장기 과제)에서 성능-시간 곡선 개선.
 - 컴퓨터 사용: 화면을 읽고 백그라운드에서 조작하는 능력이 강화됐다고 밝히며, 제작사는 프레임워크·권한·명확한 지시를 전제로 단다.
 - 자사 훈련 인프라와 Ascend 커널 작성용 내부 벤치 2종을 새로 공개 — 자기개선(RSI) 역량 측정용.
-- 가중치 약 511GB — 로컬 실행이 아니라 호스팅 선택지로 봐야 한다.
+- 가중치 약 511GB — 풀 정밀도 기준으로는 로컬 실행이 아니라 호스팅 선택지로 봐야 한다. **(2026-12-16 후속: 양자화·스트리밍으로는 하루 만에 64GB 장비 실행 경로가 열렸다 — [[concepts/deepseek-flash-local-64gb]])**
 
 ## 왜 중요한가
 

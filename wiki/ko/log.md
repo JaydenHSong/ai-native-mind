@@ -3,7 +3,7 @@ title: "Wiki Log"
 category: meta
 tags: [log, history]
 created: 2026-04-06
-updated: 2026-12-15
+updated: 2026-12-16
 sources: []
 status: active
 ---
@@ -19,6 +19,25 @@ status: active
 - 월드맵 허브: [[campaign-map|Campaign Map]]
 - 진행 가이드: [[overview|Overview]]
 - 전체 도감: [[index|Index]]
+
+## [2026-12-16] ingest | 데일리 AI 뉴스 스크랩 — raw 6건 + ko 위키 정제 + en 동기화
+
+- **Raw collected** (raw/articles/, 6건):
+  - `raw/articles/2026-12-16-google-gemini-decision-2.md`
+  - `raw/articles/2026-12-16-nvidia-nemotron-3-5-decision.md`
+  - `raw/articles/2026-12-16-anthropic-43000-agents-scaling-report.md`
+  - `raw/articles/2026-12-16-gpt-6-cyber-nginx-dynamic-exploit.md`
+  - `raw/articles/2026-12-16-deepseek-flash-local-64gb-unsloth-magnitude.md`
+  - `raw/articles/2026-12-16-codex-claude-code-dec15-framework-watch.md`
+- **Pages created (ko+en)**: concepts 6개 + journal 2026-12-16
+  - `concepts/google-gemini-decision-2.md`
+  - `concepts/nvidia-nemotron-3-5-decision.md`
+  - `concepts/anthropic-agent-team-scaling-43000.md`
+  - `concepts/gpt-6-cyber-dynamic-weird-machine.md`
+  - `concepts/deepseek-flash-local-64gb.md`
+  - `concepts/codex-goal-persistent-spending-warnings.md`
+- **Pages updated**: `index.md` (ko/en), `log.md` (ko/en), `concepts/deepseek-v4-1-flash-1214-parallel-tool-calls.md` (ko/en — 로컬 반전 후속 주석과 교차참조 추가)
+- **Notes**: 결정 모델이 같은 날 두 개 더 — Gemini Decision 2(멀티모달, 질문 최대 1,000개, $0.10/1M 입력·출력 $0, Decision Index 79)와 NVIDIA Nemotron 3.5 Decision(8.49B 오픈웨이트, OpenMDW 1.1, 18ms 주장은 NVIDIA 발표 기준, 지수 66으로 보도 — [[concepts/cloudflare-clef-2-open-weight-decision-model]]에 이어 사흘 새 결정 모델 3종), Anthropic 에이전트 팀 스케일링 보고서(동시 43,000개 vs 직원 5,300명, 팀 비중 1%→72%, 팀 스케일링 팩터 0.38~0.91, 하루 권한 요청 61,435건 헛일 루프 사례 — 전부 Anthropic 자체 보고), GPT-6 Cyber 동적 익스플로잇(고정 스크립트 전패 vs 에이전트 적응 전승, OpenAI 자체 테스트라 confidence low), DeepSeek Flash 로컬 반전(Unsloth 1-bit GGUF 약 250GB·Magnitude 스트리밍 RTX 5090+64GB 27 tok/s — 어제 '로컬 불가' 판단을 하루 만에 뒤집어 기존 페이지에 후속 주석으로 플래그), 프레임워크 워치 12-15(Codex 0.178 /goal·/persistent·지출 경고 70/85%, Claude Code 2.1.348 훅 첨부 전달과 전날 회귀 수정). 제외 메모: Ideogram 4.6 오픈웨이트는 실제 공개가 12월 9일이라 24시간 창에서 제외, NVIDIA의 중국향 수출규정 준수 칩 출하 중단(Reuters 독점)은 상한 6건과 세부 미확인으로 다음 회차 후보로 남김. Gmail 최근 24시간 내 AI 뉴스레터 없음(GitHub claude[bot] 알림과 X 구독 메일만). 남은 번역 공백: 없음 (신규 7개 페이지 ko/en 동시 생성). 총 516→523페이지.
 
 ## [2026-12-15] ingest | 데일리 AI 뉴스 스크랩 — raw 6건 + ko 위키 정제 + en 동기화
 

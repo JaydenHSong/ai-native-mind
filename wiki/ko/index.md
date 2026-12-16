@@ -3,8 +3,8 @@ title: "Wiki Index"
 category: meta
 tags: [index, catalog]
 created: 2026-04-06
-updated: 2026-12-15
-total_pages: 516
+updated: 2026-12-16
+total_pages: 523
 sources: []
 status: active
 ---
@@ -27,6 +27,15 @@ status: active
 - **엔드게임(Chapter 6~7)**: [[concepts/llm-evaluation]], [[concepts/gen-ai-observability]], [[patterns/git-ai-workflow]]
 
 ## Concepts
+
+### 2026-12-16 데일리 ingest
+- [[concepts/google-gemini-decision-2]] — Gemini Decision 2 — 질문 1,000개를 한 번에 채점하는 멀티모달 결정 모델, 입력 $0.10/1M (2026-12-16)
+- [[concepts/nvidia-nemotron-3-5-decision]] — Nemotron 3.5 Decision — 내려받아 돌리는 결정 모델, 8.49B·18ms·OpenMDW 1.1 (2026-12-16)
+- [[concepts/anthropic-agent-team-scaling-43000]] — Anthropic 에이전트 팀 스케일링 — 43,000개 에이전트와 팀 스케일링 팩터라는 새 자 (2026-12-16)
+- [[concepts/gpt-6-cyber-dynamic-weird-machine]] — GPT-6 Cyber 동적 익스플로잇 — 공격이 스크립트에서 에이전트 작업으로 (2026-12-16)
+- [[concepts/deepseek-flash-local-64gb]] — DeepSeek Flash의 로컬 반전 — 511GB 모델이 하루 만에 64GB 장비로 내려온 방법 (2026-12-16)
+- [[concepts/codex-goal-persistent-spending-warnings]] — Codex /goal 상시 모드와 지출 경고 — 오래 도는 에이전트를 붙잡는 장치 3종 (2026-12-16)
+- [[journal/2026-12-16]] — 2026-12-16 학습 일지
 
 ### 2026-12-15 데일리 ingest
 - [[concepts/deepseek-v4-1-flash-1214-parallel-tool-calls]] — DeepSeek-V4.1-Flash-1214 — 병렬 도구 호출로 빨라진 MIT 오픈웨이트, 단 511GB (2026-12-15)

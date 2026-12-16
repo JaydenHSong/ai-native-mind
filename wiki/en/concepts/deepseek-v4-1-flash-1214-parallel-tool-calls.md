@@ -3,12 +3,13 @@ title: "DeepSeek-V4.1-Flash-1214 — Faster Through Parallel Tool Calls, MIT Ope
 category: concepts
 tags: [deepseek, v4-1-flash, open-weights, mit, parallel-tool-calls, computer-use]
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-16
 sources:
   - "raw/articles/2026-12-15-deepseek-v4-1-flash-1214.md"
 related:
   - "[[concepts/aleph-alpha-bienenelfe-mini]]"
   - "[[concepts/mozilla-gpt-6-cyber-firefox-bug-hunt]]"
+  - "[[concepts/deepseek-flash-local-64gb]]"
 status: draft
 confidence: medium
 ---
@@ -17,7 +18,7 @@ confidence: medium
 
 ## Start here
 
-When an AI calls its tools one at a time, most of the time is spent waiting. This model calls several tools at once, cutting total task time. It is published for anyone to download (MIT licence), but at roughly 511GB the weights will not run on a home machine — a hosted server is the practical route.
+When an AI calls its tools one at a time, most of the time is spent waiting. This model calls several tools at once, cutting total task time. It is published for anyone to download (MIT licence), but at roughly 511GB the full-precision weights will not run on a home machine — a hosted server is the practical route. **(2026-12-16 update: quantized and streaming builds opened a 64GB local path within a day — see [[concepts/deepseek-flash-local-64gb]])**
 
 ## One-line definition
 

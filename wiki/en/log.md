@@ -3,7 +3,7 @@ title: "Wiki Log"
 category: meta
 tags: [log, history]
 created: 2026-04-06
-updated: 2026-12-15
+updated: 2026-12-16
 sources: []
 status: active
 ---
@@ -19,6 +19,25 @@ This page records only **what changed** by date. For concept explanations, see t
 - World-map hub: [[campaign-map|Campaign Map]]
 - Navigation guide: [[overview|Overview]]
 - Full catalog: [[index|Index]]
+
+## [2026-12-16] ingest | Daily AI news scrape — 6 raw sources + ko refinement + en sync
+
+- **Raw collected** (raw/articles/, 6):
+  - `raw/articles/2026-12-16-google-gemini-decision-2.md`
+  - `raw/articles/2026-12-16-nvidia-nemotron-3-5-decision.md`
+  - `raw/articles/2026-12-16-anthropic-43000-agents-scaling-report.md`
+  - `raw/articles/2026-12-16-gpt-6-cyber-nginx-dynamic-exploit.md`
+  - `raw/articles/2026-12-16-deepseek-flash-local-64gb-unsloth-magnitude.md`
+  - `raw/articles/2026-12-16-codex-claude-code-dec15-framework-watch.md`
+- **Pages created (ko+en)**: 6 concepts + journal 2026-12-16
+  - `concepts/google-gemini-decision-2.md`
+  - `concepts/nvidia-nemotron-3-5-decision.md`
+  - `concepts/anthropic-agent-team-scaling-43000.md`
+  - `concepts/gpt-6-cyber-dynamic-weird-machine.md`
+  - `concepts/deepseek-flash-local-64gb.md`
+  - `concepts/codex-goal-persistent-spending-warnings.md`
+- **Pages updated**: `index.md` (ko/en), `log.md` (ko/en), `concepts/deepseek-v4-1-flash-1214-parallel-tool-calls.md` (ko/en — follow-up note and cross-reference for the local reversal)
+- **Notes**: Two more decision models on the same day — Gemini Decision 2 (multimodal, up to 1,000 questions, $0.10/1M input and $0 output, Decision Index 79) and NVIDIA Nemotron 3.5 Decision (8.49B open weights, OpenMDW 1.1, the 18 ms figure is NVIDIA's claim, index score reported at 66 — three decision models in three days after [[concepts/cloudflare-clef-2-open-weight-decision-model]]), Anthropic's agent-team scaling report (about 43,000 concurrent agents vs about 5,300 employees, team share 1% to 72%, team scaling factor 0.38 to 0.91, a 61,435-permission-request busywork loop — all Anthropic-reported), GPT-6 Cyber's dynamic exploits (hardcoded exploit failed every run, adaptive agent succeeded every run; OpenAI's own tests, confidence low), DeepSeek Flash's local reversal (Unsloth 1-bit GGUF at about 250GB, Magnitude streaming at 27 tok/s on an RTX 5090 + 64GB — flipping yesterday's "not locally runnable" verdict within a day, flagged as a follow-up note on the existing page), and the Dec 15 framework watch (Codex 0.178 /goal and /persistent with 70/85% spending warnings, Claude Code 2.1.348 hook attachments and fixes for the prior day's regressions). Exclusions: Ideogram 4.6 open weights actually shipped December 9, outside the 24-hour window; NVIDIA's halt of export-compliant China chip shipments (Reuters exclusive) deferred to the next round under the 6-item cap with details unconfirmed. Gmail: no AI newsletter in the last 24 hours (GitHub claude[bot] notifications and an X subscription mail only). Remaining translation gaps: none (7 new pages created in ko and en together). Total pages 516 to 523.
 
 ## [2026-12-15] ingest | Daily AI news scrape — 6 raw sources + ko refinement + en sync
 

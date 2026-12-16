@@ -3,8 +3,8 @@ title: "Wiki Index"
 category: meta
 tags: [index, catalog]
 created: 2026-04-06
-updated: 2026-12-15
-total_pages: 516
+updated: 2026-12-16
+total_pages: 523
 sources: []
 status: active
 ---
@@ -27,6 +27,15 @@ If you want to move through the wiki like a game, open [[campaign-map|Campaign M
 - **Endgame (Chapters 6–7)**: [[concepts/llm-evaluation]], [[concepts/gen-ai-observability]], [[patterns/git-ai-workflow]]
 
 ## Concepts
+
+### 2026-12-16 daily ingest
+- [[concepts/google-gemini-decision-2]] — Gemini Decision 2 — A Multimodal Decision Model Scoring 1,000 Questions at Once, $0.10/1M Input (2026-12-16)
+- [[concepts/nvidia-nemotron-3-5-decision]] — Nemotron 3.5 Decision — A Downloadable Decision Model, 8.49B, 18ms, OpenMDW 1.1 (2026-12-16)
+- [[concepts/anthropic-agent-team-scaling-43000]] — Anthropic Agent-Team Scaling — 43,000 Agents and the Team Scaling Factor (2026-12-16)
+- [[concepts/gpt-6-cyber-dynamic-weird-machine]] — GPT-6 Cyber's Dynamic Exploits — Attack Moves from Script to Agent Work (2026-12-16)
+- [[concepts/deepseek-flash-local-64gb]] — DeepSeek Flash's Local Reversal — How a 511GB Model Reached 64GB Machines in a Day (2026-12-16)
+- [[concepts/codex-goal-persistent-spending-warnings]] — Codex /goal Persistent Mode and Spending Warnings — Three Handles on Long-Running Agents (2026-12-16)
+- [[journal/2026-12-16]] — 2026-12-16 Learning Journal
 
 ### 2026-12-15 daily ingest
 - [[concepts/deepseek-v4-1-flash-1214-parallel-tool-calls]] — DeepSeek-V4.1-Flash-1214 — Faster Through Parallel Tool Calls, MIT Open Weights, but 511GB (2026-12-15)
