@@ -52,6 +52,7 @@ const i18n = {
     updatedLabel: "최종 수정일:",
     confidenceLabel: "신뢰도",
     statusLabel: "상태",
+    filterLabels: { all: "전체", concepts: "개념", tools: "도구", patterns: "패턴", comparisons: "비교", journal: "기록" },
     recentTitle: "최근에 들어온 이야기",
     startHere: "처음 오셨나요? 징검다리 첫 돌부터 시작하기",
     // 홈(도서관 로비) — 리벰프 1단계
@@ -124,6 +125,7 @@ const i18n = {
     updatedLabel: "Updated:",
     confidenceLabel: "Confidence",
     statusLabel: "Status",
+    filterLabels: { all: "All", concepts: "Concepts", tools: "Tools", patterns: "Patterns", comparisons: "Comparisons", journal: "Journal" },
     recentTitle: "Recently added stories",
     startHere: "New here? Start with the first stepping stone",
     // Home (library lobby) — revamp phase 1
@@ -422,6 +424,17 @@ function updateUILanguage() {
   if (confidenceEl && t.confidenceLabel) confidenceEl.setAttribute("title", t.confidenceLabel);
   const statusEl = document.getElementById("doc-status");
   if (statusEl && t.statusLabel) statusEl.setAttribute("title", t.statusLabel);
+
+  // 2.4. 카테고리 필터 칩 번역 (2026-12-16): '전체'만 한국어이고 나머지는
+  // 영어 고유명으로 정적 고정이라, 한국어로 바꿔도 영어 칩이 남고 영어로
+  // 바꿔도 '전체'가 남던 문제. 칩 라벨 span만 현재 언어로 교체한다.
+  if (t.filterLabels) {
+    document.querySelectorAll(".filter-chip").forEach(chip => {
+      const label = chip.querySelector(".filter-chip-label");
+      const text = t.filterLabels[chip.getAttribute("data-category")];
+      if (label && text) label.textContent = text;
+    });
+  }
 
   // 3. 문서 목록 헤더 번역
   const listHeader = document.querySelector(".nav-section-title span:first-child");
